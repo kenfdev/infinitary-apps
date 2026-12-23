@@ -6,7 +6,12 @@ import { WARM_TABLE_COLUMNS, type WarmableTable } from "../storage/queryIndexes"
 import { savedWorkPage } from "../storage/savedWork";
 import { SessionTurnsReader } from "../storage/sessionTurns";
 import { TaskStore } from "../storage/taskRecords";
-import { registerTaskSearch, selectClosedTasks, selectTasks } from "../storage/taskSelection";
+import {
+  matchTasks,
+  registerTaskSearch,
+  selectClosedTasks,
+  selectTasks,
+} from "../storage/taskSelection";
 import { RECORDED_USAGE_NAMES, UsageStore } from "../storage/usageStore";
 import { usageWrapped } from "../storage/usageWrapped";
 import type { RecordAnswer, RecordChild, RecordParent, RecordRead } from "./protocol";
@@ -93,6 +98,8 @@ export class RecordReadEngine {
         return selectClosedTasks(this.db, request.input);
       case "cards":
         return selectCardSlice(this.db, request.input);
+      case "taskMatches":
+        return { matches: matchTasks(this.db, request.input) };
       case "placed":
         return {
           data: data
