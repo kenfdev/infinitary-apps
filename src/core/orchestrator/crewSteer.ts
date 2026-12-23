@@ -523,7 +523,7 @@ export class CrewSteer {
       !this.core.facts.laneHeld(taskId)
     ) {
       void this.core.sessions
-        .resumeTask(taskId)
+        .resumeTask(taskId, "lane-resume")
         .then((resumed) => this.core.turns.deliverPendingToTask(resumed))
         .catch(() => {
           // The rows are durable; the next first mate message or Start delivers them.
@@ -1242,7 +1242,7 @@ export class CrewSteer {
     // (`CrewFacts.keepRestingQuiet`); the captain's and the first mate's words always open it.
     if (sentByHost && this.core.facts.keptToTimeline(taskId, resumeId)) return "recorded-held";
     const resumed = this.core.sessions
-      .resumeTask(record.id)
+      .resumeTask(record.id, "lane-resume")
       .then((runtime): SteerDelivery => {
         this.recordSteer(taskId, message, source, "mid-turn", resumeId);
         this.core.turns.deliverPendingToTask(runtime);
