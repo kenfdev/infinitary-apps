@@ -53,7 +53,8 @@ export type RecordRead =
   | { kind: "savedWork"; input: { after: number; limit: number } }
   | { kind: "sessionTurns"; input: { path: string } }
   | { kind: "warmTask"; input: { taskId: string } }
-  | { kind: "warmTable"; input: WarmTableInput };
+  | { kind: "warmTable"; input: WarmTableInput }
+  | { kind: "indexStep"; input: Record<string, never> };
 export type RecordAnswer =
   | TaskSelection
   | ClosedTaskSearch
@@ -69,7 +70,8 @@ export type RecordAnswer =
   | SavedWorkPage
   | SessionTurnsRead
   | WarmTaskAnswer
-  | WarmTableAnswer;
+  | WarmTableAnswer
+  | { more: boolean };
 export type RecordParent =
   | { type: "open"; path: string }
   | { type: "batch"; reads: { id: number; request: RecordRead }[] };

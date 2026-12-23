@@ -49,8 +49,9 @@ type Pending = {
 };
 
 /**
- * One read-only process, shared by concurrent starts and the agents' and
- * window's searches; never a synchronous fallback. It starts on the first
+ * One process that reads the record and writes only its word index, shared
+ * by concurrent starts and the agents' and window's searches; never a
+ * synchronous fallback. It starts on the first
  * read and goes once it has had nothing to answer for `idleMs`.
  */
 export class RecordReader {
@@ -146,6 +147,13 @@ export class RecordReader {
   /** Reads a task's own rows so a by-key read of it finds them in memory (`warmTaskRows`). */
   async warmTask(taskId: string): Promise<void> {
     await this.read({ kind: "warmTask", input: { taskId } });
+  }
+
+  /** One step of the word index's writer (`TaskSearchIndex.step`); answers whether more is left. */
+  indexStep(): Promise<boolean> {
+    return (this.read({ kind: "indexStep", input: {} }) as Promise<{ more: boolean }>).then(
+      (answer) => answer.more,
+    );
   }
 
   /** Reads one rowid-bounded slice of a table so deferred index creation hits warm pages. */
