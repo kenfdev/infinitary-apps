@@ -6,10 +6,10 @@ import { HERE, PLACE_SAID } from "@shared/deviceNames";
 import { englishOf, said, saidLine } from "@shared/i18n/said";
 import type { LeftoversReport } from "@shared/leftoverPrograms";
 import { AUTOMATIC_COMPUTER, type ComputerMove } from "@shared/placement";
-import type { MoveEnding, StayHold } from "@shared/workStay";
 import { agoWords, leftBehindLine, moveOutOfReach } from "@shared/recordBar";
 import { RUNS_ON_THIS_MAC } from "@shared/repos";
 import type { MoveDestination, MoveOptions, TaskView } from "@shared/tasks";
+import type { MoveEnding, StayHold } from "@shared/workStay";
 import { seatTool } from "../axi/appToolWords";
 import { computerBehind } from "../connection/contractChanges";
 import {
@@ -110,9 +110,15 @@ export class ComputerMoves {
       resend: (computer) => void options.moveChangedLine?.(computer),
       goesOn: (id) => this.goesOn(id),
     });
-    this.confirmations = new SourceConfirmations(options, host, look, this.eligibility, (id, end) => {
-      if (options.tasks.placement.writeMoveEnding(id, end)) this.movedPlaces.moveEnded(id, end);
-    });
+    this.confirmations = new SourceConfirmations(
+      options,
+      host,
+      look,
+      this.eligibility,
+      (id, end) => {
+        if (options.tasks.placement.writeMoveEnding(id, end)) this.movedPlaces.moveEnded(id, end);
+      },
+    );
   }
 
   isCrossing(taskId: string): boolean {
@@ -1134,11 +1140,7 @@ export function movesHoldStay(hold: StayHold): boolean {
 }
 
 /** The move's one ending (`MoveEnding`), as the step that ends it writes it. */
-function endingOf(
-  move: ComputerMove,
-  outcome: MoveEnding["outcome"],
-  reason?: string,
-): MoveEnding {
+function endingOf(move: ComputerMove, outcome: MoveEnding["outcome"], reason?: string): MoveEnding {
   return {
     move: move.at,
     outcome,
