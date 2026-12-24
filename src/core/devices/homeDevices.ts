@@ -32,7 +32,6 @@ import {
   remoteAllowed,
   someRemoteAllowed,
 } from "@shared/remoteAccess";
-import { RUNS_ON_THIS_MAC } from "@shared/repos";
 import type { ComputerResourcesView } from "@shared/resources";
 import type { SystemPackageKind } from "@shared/workUpdate";
 import { interfacesFromAddresses } from "../connection/addresses";
@@ -82,7 +81,7 @@ import {
 import { restClock } from "../restClock";
 import type { StandIns } from "../standIns";
 import { keptLoadRunOf } from "../tasks/keptLoadRuns";
-import { movingOffLine } from "../tasks/movingOffLine";
+import { homeLineLeaves, movingOffLine } from "../tasks/movingOffLine";
 import { TaskService } from "../tasks/taskService";
 import { TEMP_DIR_NAME } from "../tasks/taskTemp";
 import { linuxUpdateCommand, readLinuxInstallation } from "../update/linuxInstall";
@@ -297,7 +296,7 @@ export async function startHomeDevices(options: {
     crewCeiling: crewWatch.ceiling,
     crew: crewWatch.crew,
     overridden: loadOverridden,
-    moving: () => new Set(movingOffLine(tasks, RUNS_ON_THIS_MAC)),
+    ...homeLineLeaves(tasks),
     // Waiting runs start by their task's priority, then join time (docs/heavy-runs.md).
     priority: (taskId) => tasks.get(taskId)?.priority,
     // A place an app restart ended goes when its task closes (docs/heavy-runs.md).
