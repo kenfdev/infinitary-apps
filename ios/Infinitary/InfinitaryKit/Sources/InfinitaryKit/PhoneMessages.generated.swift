@@ -5674,6 +5674,10 @@ public enum PhoneMessages {
     public static func `secretsBringCannotNotText`() -> String { PhoneWords.format("secretsBringCannotNotText", []) }
     public static func `secretsBringCannotTooLarge`() -> String { PhoneWords.format("secretsBringCannotTooLarge", []) }
     public static func `secretsBringNote`() -> String { PhoneWords.format("secretsBringNote", []) }
+    public static func `secretsBringPageBeside`() -> String { PhoneWords.format("secretsBringPageBeside", []) }
+    public static func `secretsBringPageFine`() -> String { PhoneWords.format("secretsBringPageFine", []) }
+    public static func `secretsBringPageFrame`() -> String { PhoneWords.format("secretsBringPageFrame", []) }
+    public static func `secretsBringPageTitle`() -> String { PhoneWords.format("secretsBringPageTitle", []) }
     public static func `secretsBringPicks`() -> String { PhoneWords.format("secretsBringPicks", []) }
     public static func `secretsBringReplaces`(`version`: String) -> String { PhoneWords.format("secretsBringReplaces", [`version`]) }
     public static func `secretsConfirmBackup`(`home`: String) -> String { PhoneWords.format("secretsConfirmBackup", [`home`]) }
@@ -15315,6 +15319,10 @@ extension PhoneWords {
         "secretsBringCannotNotText": [],
         "secretsBringCannotTooLarge": [],
         "secretsBringNote": [],
+        "secretsBringPageBeside": [],
+        "secretsBringPageFine": [],
+        "secretsBringPageFrame": [],
+        "secretsBringPageTitle": [],
         "secretsBringPicks": [],
         "secretsBringReplaces": ["version"],
         "secretsConfirmBackup": ["home"],
