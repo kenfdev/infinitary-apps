@@ -39,7 +39,8 @@ class CardsTurnPlaceJourney : CardLayoutJourney() {
         val problems = mutableListOf<String>()
 
         // The legend comes into view from below, with several screens of body above it, so the view's top stands in the body.
-        if (CardNodes.reveal(device) { inScroller(card) { words(LEGEND) } } == null) fail("The question's legend never showed\n${dump()}")
+        // `reveal` gets the question's bounds while it is part way in: asked for it whole, it only steps by half a view, which a question this tall can straddle.
+        if (CardNodes.reveal(device) { words(LEGEND) } == null) fail("The question's legend never showed\n${dump()}")
         problems += kept(card, "the question's legend, read in the body", "body", body().hasDescendant(By.text(WORDS))) { words(LEGEND) }
 
         settle(card, up = true)
