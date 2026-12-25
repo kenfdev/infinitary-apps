@@ -6422,6 +6422,9 @@ public enum PhoneMessages {
     public static func `settingsDevicesExpiredLink`() -> String { PhoneWords.format("settingsDevicesExpiredLink", []) }
     public static func `settingsDevicesExpiredPhone`() -> String { PhoneWords.format("settingsDevicesExpiredPhone", []) }
     public static func `settingsDevicesExpiredPhoneReady`() -> String { PhoneWords.format("settingsDevicesExpiredPhoneReady", []) }
+    public static func `settingsDevicesFirewallHere`() -> String { PhoneWords.format("settingsDevicesFirewallHere", []) }
+    public static func `settingsDevicesFirewallNixos`() -> String { PhoneWords.format("settingsDevicesFirewallNixos", []) }
+    public static func `settingsDevicesFirewallRunOnce`() -> String { PhoneWords.format("settingsDevicesFirewallRunOnce", []) }
     public static func `settingsDevicesFixIt`() -> String { PhoneWords.format("settingsDevicesFixIt", []) }
     public static func `settingsDevicesFixItNamed`(`device`: String) -> String { PhoneWords.format("settingsDevicesFixItNamed", [`device`]) }
     public static func `settingsDevicesHeldLine`(`device`: String) -> String { PhoneWords.format("settingsDevicesHeldLine", [`device`]) }
@@ -6438,6 +6441,12 @@ public enum PhoneMessages {
     public static func `settingsDevicesLabel`() -> String { PhoneWords.format("settingsDevicesLabel", []) }
     public static func `settingsDevicesLastAbilityAsk`(`device`: String) -> String { PhoneWords.format("settingsDevicesLastAbilityAsk", [`device`]) }
     public static func `settingsDevicesLeaveAndAdd`() -> String { PhoneWords.format("settingsDevicesLeaveAndAdd", []) }
+    public static func `settingsDevicesLinkPaste`() -> String { PhoneWords.format("settingsDevicesLinkPaste", []) }
+    public static func `settingsDevicesLinkRouteLocal`() -> String { PhoneWords.format("settingsDevicesLinkRouteLocal", []) }
+    public static func `settingsDevicesLinkRoutePrivate`() -> String { PhoneWords.format("settingsDevicesLinkRoutePrivate", []) }
+    public static func `settingsDevicesLinkScan`() -> String { PhoneWords.format("settingsDevicesLinkScan", []) }
+    public static func `settingsDevicesLinkStays`() -> String { PhoneWords.format("settingsDevicesLinkStays", []) }
+    public static func `settingsDevicesLinkStaysPhone`() -> String { PhoneWords.format("settingsDevicesLinkStaysPhone", []) }
     public static func `settingsDevicesListMode`() -> String { PhoneWords.format("settingsDevicesListMode", []) }
     public static func `settingsDevicesLivesHere`() -> String { PhoneWords.format("settingsDevicesLivesHere", []) }
     public static func `settingsDevicesLivesThere`() -> String { PhoneWords.format("settingsDevicesLivesThere", []) }
@@ -6680,7 +6689,23 @@ public enum PhoneMessages {
     public static func `settingsDevicesTryAgainNamed`(`device`: String) -> String { PhoneWords.format("settingsDevicesTryAgainNamed", [`device`]) }
     public static func `settingsDevicesUpdate`() -> String { PhoneWords.format("settingsDevicesUpdate", []) }
     public static func `settingsDevicesUpdateFailed`() -> String { PhoneWords.format("settingsDevicesUpdateFailed", []) }
+    public static func `settingsDevicesVersionApp`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionApp", [`version`]) }
+    public static func `settingsDevicesVersionAppNewer`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionAppNewer", [`version`]) }
+    public static func `settingsDevicesVersionAppOlder`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionAppOlder", [`version`]) }
+    public static func `settingsDevicesVersionAppPhone`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionAppPhone", [`version`]) }
+    public static func `settingsDevicesVersionAppPhoneUnsaid`() -> String { PhoneWords.format("settingsDevicesVersionAppPhoneUnsaid", []) }
+    public static func `settingsDevicesVersionAppSame`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionAppSame", [`version`]) }
+    public static func `settingsDevicesVersionAppTooOld`() -> String { PhoneWords.format("settingsDevicesVersionAppTooOld", []) }
+    public static func `settingsDevicesVersionHasNewer`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionHasNewer", [`version`]) }
+    public static func `settingsDevicesVersionHasOlder`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionHasOlder", [`version`]) }
+    public static func `settingsDevicesVersionHasOther`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionHasOther", [`version`]) }
+    public static func `settingsDevicesVersionInstallThere`() -> String { PhoneWords.format("settingsDevicesVersionInstallThere", []) }
     public static func `settingsDevicesVersionMark`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionMark", [`version`]) }
+    public static func `settingsDevicesVersionNewer`() -> String { PhoneWords.format("settingsDevicesVersionNewer", []) }
+    public static func `settingsDevicesVersionNoWork`() -> String { PhoneWords.format("settingsDevicesVersionNoWork", []) }
+    public static func `settingsDevicesVersionOlder`() -> String { PhoneWords.format("settingsDevicesVersionOlder", []) }
+    public static func `settingsDevicesVersionOther`() -> String { PhoneWords.format("settingsDevicesVersionOther", []) }
+    public static func `settingsDevicesVersionWorkSame`(`version`: String) -> String { PhoneWords.format("settingsDevicesVersionWorkSame", [`version`]) }
     public static func `settingsDevicesWayCount`(`count`: Int) -> String { PhoneWords.format("settingsDevicesWayCount", [`count`]) }
     public static func `settingsDevicesWaysCopyCommand`() -> String { PhoneWords.format("settingsDevicesWaysCopyCommand", []) }
     public static func `settingsDevicesWaysCopyLink`() -> String { PhoneWords.format("settingsDevicesWaysCopyLink", []) }
@@ -16072,6 +16097,9 @@ extension PhoneWords {
         "settingsDevicesExpiredLink": [],
         "settingsDevicesExpiredPhone": [],
         "settingsDevicesExpiredPhoneReady": [],
+        "settingsDevicesFirewallHere": [],
+        "settingsDevicesFirewallNixos": [],
+        "settingsDevicesFirewallRunOnce": [],
         "settingsDevicesFixIt": [],
         "settingsDevicesFixItNamed": ["device"],
         "settingsDevicesHeldLine": ["device"],
@@ -16088,6 +16116,12 @@ extension PhoneWords {
         "settingsDevicesLabel": [],
         "settingsDevicesLastAbilityAsk": ["device"],
         "settingsDevicesLeaveAndAdd": [],
+        "settingsDevicesLinkPaste": [],
+        "settingsDevicesLinkRouteLocal": [],
+        "settingsDevicesLinkRoutePrivate": [],
+        "settingsDevicesLinkScan": [],
+        "settingsDevicesLinkStays": [],
+        "settingsDevicesLinkStaysPhone": [],
         "settingsDevicesListMode": [],
         "settingsDevicesLivesHere": [],
         "settingsDevicesLivesThere": [],
@@ -16330,7 +16364,23 @@ extension PhoneWords {
         "settingsDevicesTryAgainNamed": ["device"],
         "settingsDevicesUpdate": [],
         "settingsDevicesUpdateFailed": [],
+        "settingsDevicesVersionApp": ["version"],
+        "settingsDevicesVersionAppNewer": ["version"],
+        "settingsDevicesVersionAppOlder": ["version"],
+        "settingsDevicesVersionAppPhone": ["version"],
+        "settingsDevicesVersionAppPhoneUnsaid": [],
+        "settingsDevicesVersionAppSame": ["version"],
+        "settingsDevicesVersionAppTooOld": [],
+        "settingsDevicesVersionHasNewer": ["version"],
+        "settingsDevicesVersionHasOlder": ["version"],
+        "settingsDevicesVersionHasOther": ["version"],
+        "settingsDevicesVersionInstallThere": [],
         "settingsDevicesVersionMark": ["version"],
+        "settingsDevicesVersionNewer": [],
+        "settingsDevicesVersionNoWork": [],
+        "settingsDevicesVersionOlder": [],
+        "settingsDevicesVersionOther": [],
+        "settingsDevicesVersionWorkSame": ["version"],
         "settingsDevicesWayCount": ["count"],
         "settingsDevicesWaysCopyCommand": [],
         "settingsDevicesWaysCopyLink": [],

@@ -6416,6 +6416,9 @@ settingsDevicesExpiredComputerReady
 settingsDevicesExpiredLink		
 settingsDevicesExpiredPhone		
 settingsDevicesExpiredPhoneReady		
+settingsDevicesFirewallHere		
+settingsDevicesFirewallNixos		
+settingsDevicesFirewallRunOnce		
 settingsDevicesFixIt		
 settingsDevicesFixItNamed	device	
 settingsDevicesHeldLine	device	
@@ -6432,6 +6435,12 @@ settingsDevicesKeepsCopyOnly
 settingsDevicesLabel		
 settingsDevicesLastAbilityAsk	device	
 settingsDevicesLeaveAndAdd		
+settingsDevicesLinkPaste		
+settingsDevicesLinkRouteLocal		
+settingsDevicesLinkRoutePrivate		
+settingsDevicesLinkScan		
+settingsDevicesLinkStays		
+settingsDevicesLinkStaysPhone		
 settingsDevicesListMode		
 settingsDevicesLivesHere		
 settingsDevicesLivesThere		
@@ -6674,7 +6683,23 @@ settingsDevicesTryAgainFailed
 settingsDevicesTryAgainNamed	device	
 settingsDevicesUpdate		
 settingsDevicesUpdateFailed		
+settingsDevicesVersionApp	version	
+settingsDevicesVersionAppNewer	version	
+settingsDevicesVersionAppOlder	version	
+settingsDevicesVersionAppPhone	version	
+settingsDevicesVersionAppPhoneUnsaid		
+settingsDevicesVersionAppSame	version	
+settingsDevicesVersionAppTooOld		
+settingsDevicesVersionHasNewer	version	
+settingsDevicesVersionHasOlder	version	
+settingsDevicesVersionHasOther	version	
+settingsDevicesVersionInstallThere		
 settingsDevicesVersionMark	version	
+settingsDevicesVersionNewer		
+settingsDevicesVersionNoWork		
+settingsDevicesVersionOlder		
+settingsDevicesVersionOther		
+settingsDevicesVersionWorkSame	version	
 settingsDevicesWayCount	count	count
 settingsDevicesWaysCopyCommand		
 settingsDevicesWaysCopyLink		
