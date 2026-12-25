@@ -94,7 +94,7 @@ export const LEDGER: Ledger = {
 
   "settings/DevicesTabView.tsx": [
     ...olderHandover,
-    { count: 6, kind: "window" },
+    { count: 5, kind: "window" },
   ],
   "settings/ownComputerNames.ts": [{ count: 2, kind: "window" }],
 };
