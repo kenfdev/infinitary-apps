@@ -762,7 +762,7 @@ struct PhonePaneClip: Shape {
 
     /// Scrolls by `moved` points, never past the words' top or end.
     private func scroll(_ scroller: UIScrollView, by moved: CGFloat) {
-        guard moved != 0 else { return }
+        guard lastTop == nil, moved != 0 else { return }
         let lowest = -scroller.adjustedContentInset.top
         let highest = max(lowest, scroller.contentSize.height + scroller.adjustedContentInset.bottom - scroller.bounds.height)
         scroller.contentOffset.y = min(max(scroller.contentOffset.y + moved, lowest), highest)

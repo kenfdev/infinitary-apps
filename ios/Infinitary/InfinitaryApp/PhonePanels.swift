@@ -387,14 +387,12 @@ struct PhonePanelsColumn: View {
             .padding(.horizontal, PhoneTheme.space4).padding(.top, PhoneTheme.space2).padding(.bottom, PhoneTheme.space5)
             .frame(maxWidth: PhoneColumn.inside + 2 * PhoneTheme.space4).frame(maxWidth: .infinity)
         }
-        .contentMargins(.top, top.margin, for: .automatic)
         // The captain's full-screen reading: the column's scroll steps the top bar aside (`PhoneMessageContext.panelsScrolled`).
         .onScrollGeometryChange(for: [Double].self) { geometry in
             [geometry.fromTop, geometry.travel, geometry.contentInsets.top]
         } action: { _, reading in messageContext?.panelsScrolled(offset: reading[0], travel: reading[1], inset: reading[2]) }
         .onScrollPhaseChange { _, phase in if phase == .interacting, messageContext?.panelsBarHidden != true { top.dragBegan() } }
         .accessibilityIdentifier("panels-list")
-        .ignoresSafeArea(.container, edges: .top)
         .background {
             GeometryReader { geometry in
                 let reading = [geometry.size.width, geometry.size.height, geometry.safeAreaInsets.top]
