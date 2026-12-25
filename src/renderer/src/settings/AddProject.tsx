@@ -495,6 +495,7 @@ export function AddProject({
               id={`${ids}-key`}
               mono
               value={taskKey}
+              wordHint
               placeholder={TASK_KEY_WORDS.placeholder}
               onChange={(event) => {
                 setTaskKey(taskKeyTyped(event.target.value));
