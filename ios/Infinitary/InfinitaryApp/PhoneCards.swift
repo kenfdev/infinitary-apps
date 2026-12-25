@@ -664,7 +664,7 @@ extension ScrollGeometry {
     /// How far the words are scrolled from their top.
     var fromTop: Double { contentOffset.y + contentInsets.top }
     /// The furthest they scroll.
-    var travel: Double { contentSize.height - containerSize.height }
+    var travel: Double { contentSize.height + contentInsets.top + contentInsets.bottom - containerSize.height }
     var voiceScroll: PhoneVoiceScroll {
         PhoneVoiceScroll(offset: contentOffset.y, top: -contentInsets.top, end: max(travel, 0) - contentInsets.top,
                          room: containerSize.height)
