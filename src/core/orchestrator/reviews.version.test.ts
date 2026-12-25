@@ -974,7 +974,7 @@ describe("a review bound to the version it read (INF-3141)", () => {
         `<span class="inf-foot-k">Review</span> <span class="${SETTLE_FACT_VALUE_CLASS}">${REVIEW_EARLIER_WORDS}</span>`,
       );
       expect(body).toContain(
-        `Passed ${OLD.slice(0, 7)} · risk low. It does not cover ${NEW.slice(0, 7)}, the version on offer.`,
+        `Passed ${OLD.slice(0, 7)}, risk low. It does not cover ${NEW.slice(0, 7)}, the version on offer.`,
       );
     } finally {
       h.repo.dispose();

@@ -1,3 +1,4 @@
+import { FACT_GAP } from "@shared/factGap";
 import * as m from "@shared/i18n/messages.generated";
 import type { KeySystem } from "@shared/platform";
 import {
@@ -1134,7 +1135,7 @@ export function TaskBrowserView({
     // Navigation belongs to whoever has control; watching is not control.
     captain && offWords !== null ? (
       // Its label says why, as a watcher's says who drives.
-      <IconButton label={`${label} · ${offWords}`} off style={{ flexShrink: 0 }}>
+      <IconButton label={`${label}${FACT_GAP}${offWords}`} off style={{ flexShrink: 0 }}>
         {glyph}
       </IconButton>
     ) : captain ? (
@@ -1156,7 +1157,7 @@ export function TaskBrowserView({
       </IconButton>
     ) : (
       // Marked off, so the keyboard reaches who has control as the pointer does.
-      <IconButton label={`${label} · ${who}`} off style={{ flexShrink: 0 }}>
+      <IconButton label={`${label}${FACT_GAP}${who}`} off style={{ flexShrink: 0 }}>
         {glyph}
       </IconButton>
     );
@@ -1651,7 +1652,8 @@ export function TaskBrowserView({
               {m.cardBrowserRecord()}
             </button>
             <span data-browser-sign-ins="" style={{ color: "var(--fg-3)", whiteSpace: "nowrap" }}>
-              · {signInCaption(fact, captain, signInPlace(fact, place))}
+              {FACT_GAP}
+              {signInCaption(fact, captain, signInPlace(fact, place))}
             </span>
           </div>
           {(refusal || saveWarning || (captain && offNote)) && (

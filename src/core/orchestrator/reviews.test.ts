@@ -1168,7 +1168,7 @@ describe("the reviewed tier (delivery rigor phase 2)", () => {
         `<span class="inf-foot-k">Review</span> <span class="${SETTLE_FACT_VALUE_CLASS}">${REVIEW_WORDS.pass}</span>`,
       );
       // The review risk note remains; retired findings counts do not ride it.
-      expect(card?.body).toContain('title="Passed 0123456 · risk low. one test file changed."');
+      expect(card?.body).toContain('title="Passed 0123456, risk low. one test file changed."');
       expect(
         await supervisor.settling.settle.settleTask(builderId, "merge-pr", undefined, "captain"),
       ).toContain("Change #55");

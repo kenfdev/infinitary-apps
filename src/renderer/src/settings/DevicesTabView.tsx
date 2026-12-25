@@ -6,6 +6,7 @@ import {
   ownNameOf,
   wordedDeviceLabel,
 } from "@shared/devices";
+import { FACT_GAP } from "@shared/factGap";
 import { type MoveLeave, moveCandidates, runFixedFor } from "@shared/firstMateRoles";
 import { formatNumber } from "@shared/i18n/format";
 import * as m from "@shared/i18n/messages.generated";
@@ -266,7 +267,7 @@ export function DevicesTabView(
           <div className="fm-devices-say" data-devices-remote-policy="" role="status">
             {given.policyFailed
               ? m.settingsPolicyUnreadable()
-              : `${m.settingsPolicyHeading()} · ${m.settingsPolicyRemote()}: ${m.settingsPolicyRemoteOff()}`}
+              : `${m.settingsPolicyHeading()}${FACT_GAP}${m.settingsPolicyRemote()}: ${m.settingsPolicyRemoteOff()}`}
           </div>
         )}
         {problem && <SettingError error={here(problem)} surface="devices" />}
@@ -518,7 +519,9 @@ export function DevicesTabView(
               key={device.id}
               onClick={() => select(device.id)}
             >
-              {wordedDeviceLabel(device)} · {m.settingsDevicesShowProgress()}
+              {wordedDeviceLabel(device)}
+              {FACT_GAP}
+              {m.settingsDevicesShowProgress()}
             </button>
           ))}
         {props.adding

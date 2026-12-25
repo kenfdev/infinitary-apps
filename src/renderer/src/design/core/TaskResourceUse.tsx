@@ -1,4 +1,5 @@
 import { HERE } from "@shared/deviceNames";
+import { FACT_GAP } from "@shared/factGap";
 import * as m from "@shared/i18n/messages.generated";
 import { loadRunWords } from "@shared/load";
 import {
@@ -56,7 +57,7 @@ export function TaskResourceUse({ taskId }: { taskId: string }) {
       if (reading.status !== "fresh" || reading.observation.processes?.status !== "sampled")
         return [];
       const share = reading.observation.processes.tasks.find((task) => task.taskId === taskId);
-      return share ? [`${computer.label} · ${taskResourceWords(share)}`] : [];
+      return share ? [`${computer.label}${FACT_GAP}${taskResourceWords(share)}`] : [];
     }) ?? [];
   const runs =
     view?.computers.flatMap((computer) => {

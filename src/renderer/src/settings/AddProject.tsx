@@ -1,4 +1,5 @@
 import { type DeviceView, deviceRunsWork, wordedDeviceLabel } from "@shared/devices";
+import { FACT_GAP } from "@shared/factGap";
 import { forgeOf } from "@shared/forge";
 import type { ForgeProject, ForgesView } from "@shared/forges";
 import { formatList } from "@shared/i18n/format";
@@ -348,9 +349,7 @@ export function AddProject({
         <span
           style={{
             color: "var(--fg-3)",
-            fontSize: "var(--text-xs)",
-            letterSpacing: "var(--tracking-label)",
-            textTransform: "uppercase",
+            fontSize: "var(--text-sm)",
           }}
         >
           {into ? m.settingsAddRepositoryTitle() : m.settingsAddProjectLabel()}
@@ -684,7 +683,7 @@ export function AddProject({
                                 <span
                                   style={{ color: "var(--fg-3)", fontFamily: "var(--font-ui)" }}
                                 >
-                                  {" "}
+                                  {FACT_GAP}
                                   {m.settingsAddProjectPrivate()}
                                 </span>
                               )}

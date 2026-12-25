@@ -133,7 +133,7 @@ class CrewSummaryFooterTest(language: String) : PhoneScreenFixture() {
     private fun besideLabel(): String {
         val name = node("crew-summary-model").size.width
         // The merged tree leaves out the floor's hidden copy of the label, whose semantics the footer clears.
-        val label = ceil(laid(compose.onNodeWithText(PhoneMessages.`uiTaskFactsModel`().uppercase()).fetchSemanticsNode()).multiParagraph.intrinsics.maxIntrinsicWidth).toInt()
+        val label = ceil(laid(compose.onNodeWithText(PhoneMessages.`uiTaskFactsModel`()).fetchSemanticsNode()).multiParagraph.intrinsics.maxIntrinsicWidth).toInt()
         return if (name >= label) AT_LEAST_ITS_LABEL else "$name px, under its label's $label px"
     }
 

@@ -5,6 +5,7 @@ import type {
   PanelTaskRow,
 } from "@infinitary/contracts";
 import {
+  FACT_GAP,
   Disclosure,
   focusWithRing,
   Row,
@@ -451,7 +452,7 @@ export default function BatchesPanel({
                   toneLabel={short}
                   // The folded header's words: what is happening and for how long.
                   trailing={short}
-                  ariaLabel={`${title} · ${short}`}
+                  ariaLabel={`${title}, ${short}`}
                   onClick={() => details({ repoId: repo.repoId, batch: "open" })}
                   {...rowStop(`open:${repo.repoId}`)}
                 />
@@ -592,7 +593,7 @@ export default function BatchesPanel({
                 )}
                 {repo.line.length > 0 && (
                   <div className="fm-batches-panel-detail" data-batches-line-practice="">
-                    <span>{practiceSummary(repo, true, now).join(" · ")}</span>
+                    <span>{practiceSummary(repo, true, now).join(FACT_GAP)}</span>
                   </div>
                 )}
                 {can.some((which) => which === "start-now" || which === "pause" || which === "resume") && (
@@ -669,7 +670,7 @@ export default function BatchesPanel({
                         {short}
                       </span>
                     }
-                    ariaLabel={`${taskName(entry)} · ${m.batchesPanelLeftOut()} · ${short} · ${said}`}
+                    ariaLabel={`${taskName(entry)}, ${m.batchesPanelLeftOut()}, ${short}, ${said}`}
                     rest={said}
                     onClick={() => (card ? showCard(card) : openTask(entry.taskId))}
                     {...rowStop(`left:${repo.repoId}:${entry.taskId}`)}
@@ -807,7 +808,7 @@ function OpenDetail({ open, now }: { open: NonNullable<PanelBatchRepo["open"]>; 
   }
   if (checks.running === 0) return null;
   const counts = checksCounts(checks, now);
-  const said = counts.map((count) => count.text).join(" · ");
+  const said = counts.map((count) => count.text).join(FACT_GAP);
   return (
     <div className="fm-batches-panel-detail" data-batches-checks="">
       <span className="fm-batches-panel-bar" role="img" aria-label={said}>
@@ -822,7 +823,7 @@ function OpenDetail({ open, now }: { open: NonNullable<PanelBatchRepo["open"]>; 
       <span data-batches-checks-said="">
         {counts.map((count, at) => (
           <span key={count.kind} data-batches-count={count.kind}>
-            {at > 0 && " · "}
+            {at > 0 && FACT_GAP}
             <span className={count.kind === "failed" ? "fm-batches-panel-count-failed" : undefined}>
               {count.text}
             </span>

@@ -245,14 +245,14 @@
     <string name="accountsCustomApiHttpPublic">暗号化されていない HTTP で送信します。ネットワーク経路上の誰でも、キー、プロンプト、プロジェクトのコード、返信を読んだり、%1$s での作業を指示する返信を書き換えたりできます。これには公衆インターネットも含まれます。信頼できるサーバーとネットワーク経路でだけ使ってください。</string>
     <string name="accountsCustomApiHttpToSave">このアドレスを保存するには、暗号化されていない HTTP を承認してください。</string>
     <string name="accountsCustomApiIncompatible">%1$s はテストのツール呼び出しを完了しませんでした。Infinitary の作業にはツール呼び出しが必要です。別のモデルか、もう一方の API プロトコルを試してください。</string>
-    <string name="accountsCustomApiIssuer">発行者：%2$s · %1$s – %3$s</string>
+    <string name="accountsCustomApiIssuer">発行者：%2$s\u2003%1$s – %3$s</string>
     <string name="accountsCustomApiKeepConnection">接続を残す</string>
     <string name="accountsCustomApiKeyEmpty">サーバーで不要なら空欄のまま</string>
     <string name="accountsCustomApiKeyFormat">キーは前後に空白を入れず、1行のプレーンテキストで入力してください。</string>
     <string name="accountsCustomApiKeyGoesTo">%2$s に1回だけ送られます。%1$s にはコピーが残りません。</string>
     <string name="accountsCustomApiKeyLabel">API キー</string>
     <string name="accountsCustomApiKeyNeeded">このサーバーにはキーが必要です。</string>
-    <string name="accountsCustomApiKeyOptional">· 任意</string>
+    <string name="accountsCustomApiKeyOptional">任意</string>
     <string name="accountsCustomApiKeyRefused">サーバーがこのキーを拒否しました。</string>
     <string name="accountsCustomApiLimits">このサーバーはこのモデルのサイズを公開していません。コンテキストと出力のトークン数を入力してください。</string>
     <string name="accountsCustomApiListFailed">カスタム接続を読み取れませんでした。</string>
@@ -313,9 +313,9 @@
     <string name="accountsCustomApiReasoningDetail">保存時の推論設定の送信方法</string>
     <string name="accountsCustomApiReasoningFollows">選んだ推論レベルに従う</string>
     <string name="accountsCustomApiReasoningFor">%1$s の推論プロファイル</string>
-    <string name="accountsCustomApiReasoningOff">モデルの既定値 · 何も送信しない</string>
+    <string name="accountsCustomApiReasoningOff">モデルの既定値、何も送信しない</string>
     <string name="accountsCustomApiReasoningSwitch">すべてのレベルで推論がオン</string>
-    <string name="accountsCustomApiReasoningUnseen">レベルを送信 · 推論は表示されない</string>
+    <string name="accountsCustomApiReasoningUnseen">レベルを送信、推論は表示されない</string>
     <string name="accountsCustomApiReasoningWayChatTemplate">チャットテンプレートの切り替え</string>
     <string name="accountsCustomApiReasoningWayDeepSeek">DeepSeek の切り替え</string>
     <string name="accountsCustomApiReasoningWayEffort">推論の強度フィールド</string>
@@ -350,7 +350,7 @@
     <plurals name="accountsCustomApiSavePlanSome">
         <item quantity="other">「保存」で%1$s個のモデルをチェックします。残るチェック：%2$s。</item>
     </plurals>
-    <string name="accountsCustomApiSavedKeyKept">保存したキーを保持 · 入力すると置き換え</string>
+    <string name="accountsCustomApiSavedKeyKept">保存したキーを保持。入力すると置き換え</string>
     <string name="accountsCustomApiSavedReasoning">保存済みの推論設定</string>
     <string name="accountsCustomApiSavedValueKept">保存した値を保持。入力すると置き換えます</string>
     <string name="accountsCustomApiSaving">保存中…</string>
@@ -368,7 +368,7 @@
     <string name="accountsCustomApiStatusChecked">チェック済み</string>
     <string name="accountsCustomApiStatusNotChecked">未チェック</string>
     <string name="accountsCustomApiStatusPaused">一時停止中</string>
-    <string name="accountsCustomApiStatusPausedNotChecked">一時停止中 · 未チェック</string>
+    <string name="accountsCustomApiStatusPausedNotChecked">一時停止中、未チェック</string>
     <string name="accountsCustomApiStatusReady">準備完了</string>
     <string name="accountsCustomApiStopAndDisconnect">作業を停止して接続を解除</string>
     <string name="accountsCustomApiStorage">このサーバーの保存に関する既定の動作を許可します。許可しない場合、リクエストは応答を保存しないようサーバーに求めます。許可すると、サーバーが応答を保持することがあります。サーバーに保存された会話は使いません。</string>
@@ -453,7 +453,7 @@
         <item quantity="other">%1$s件が継続中</item>
     </plurals>
     <string name="automationPanelKeptHeading">継続中のジョブ</string>
-    <string name="automationPanelKeptRow">%2$s · %1$s · 設定で開く</string>
+    <string name="automationPanelKeptRow">%2$s、%1$s、設定で開く</string>
     <string name="automationPanelListLabel">自動化</string>
     <plurals name="automationPanelPausedCount">
         <item quantity="other">%1$s件が一時停止中</item>
@@ -501,7 +501,7 @@
     <string name="batchesControlStopUnread">%1$s を閉じるよう依頼しましたが、プロジェクトの置き場所で読み返せなかったため、閉じたかどうかわかりません。新しい一括プルリクエストは一時停止中で、次の確認時にもう一度読み取ります。</string>
     <string name="batchesPanelAfter">#%1$s の後</string>
     <plurals name="batchesPanelBatchTitle">
-        <item quantity="other">一括プルリクエスト #%2$s · 変更%1$s件</item>
+        <item quantity="other">一括プルリクエスト #%2$s\u2003変更%1$s件</item>
     </plurals>
     <string name="batchesPanelChangeClashesTrial">#%1$s の先行実行で競合</string>
     <string name="batchesPanelChangeClashesWith">%1$s と競合</string>
@@ -541,7 +541,7 @@
     <string name="batchesPanelCountQueuedFor">CI のキューで %1$s 待機中</string>
     <string name="batchesPanelCountRunning">実行中 %1$s</string>
     <string name="batchesPanelEmpty">このプロジェクトに一括プルリクエストはありません</string>
-    <string name="batchesPanelEndedTook">%1$s · 所要時間 %2$s</string>
+    <string name="batchesPanelEndedTook">%1$s\u2003所要時間 %2$s</string>
     <string name="batchesPanelFailedNames">失敗したチェック：%1$s</string>
     <string name="batchesPanelFix">修正：%1$s</string>
     <string name="batchesPanelFixRunFailed">承認前の修正 %1$s を含めたチェックが失敗</string>
@@ -580,7 +580,7 @@
     </plurals>
     <string name="batchesPanelNeedsYou">あなたの対応待ち %1$s</string>
     <plurals name="batchesPanelNewBatchTitle">
-        <item quantity="other">新しい一括プルリクエスト · 変更%1$s件</item>
+        <item quantity="other">新しい一括プルリクエスト\u2003変更%1$s件</item>
     </plurals>
     <string name="batchesPanelNext">次は %1$s</string>
     <string name="batchesPanelNextAfter">%1$s の後</string>
@@ -742,12 +742,12 @@
     <plurals name="cardAfterMergeWait">
         <item quantity="other">%2$s もマージされたら開始します</item>
     </plurals>
-    <string name="cardAnnotationKeys">Enter で追加 · %1$s で追加して送信 · 空のとき Esc で閉じる</string>
+    <string name="cardAnnotationKeys">Enter で追加\u2003%1$s で追加して送信\u2003空のとき Esc で閉じる</string>
     <string name="cardAnswerDone">完了</string>
-    <string name="cardAnswerDoneRest">完了 · %1$s を回答済みとして閉じます。回答は記録に残ります</string>
-    <string name="cardAnswersChanged">%2$s · %1$s件変更</string>
+    <string name="cardAnswerDoneRest">完了\u2003%1$s を回答済みとして閉じます。回答は記録に残ります</string>
+    <string name="cardAnswersChanged">%2$s、%1$s件変更</string>
     <plurals name="cardAnswersDefaults">
-        <item quantity="other">%2$s · 既定 %1$s件</item>
+        <item quantity="other">%2$s、既定 %1$s件</item>
     </plurals>
     <string name="cardAnswersPicked">%1$s/%2$s 選択済み</string>
     <plurals name="cardAnswersToAnswer">
@@ -782,7 +782,7 @@
     <string name="cardAskedShowAll">すべて表示</string>
     <string name="cardAskedShowLess">表示を減らす</string>
     <plurals name="cardAskedThrough">
-        <item quantity="other">· %1$s件のタスク経由</item>
+        <item quantity="other">%1$s件のタスク経由</item>
     </plurals>
     <string name="cardAskedYouAsked">あなたの依頼</string>
     <string name="cardAskedYouChose">あなたの選択</string>
@@ -867,7 +867,7 @@
     <string name="cardBrowserOpenOverHttp">http で開く</string>
     <string name="cardBrowserPageWatching">%1$s のページ（乗組員のブラウザの表示）</string>
     <string name="cardBrowserPageYours">%1$s のページ（あなたが操作中）</string>
-    <string name="cardBrowserPageYoursOff">%2$s のページ（あなたが操作中） · %1$s</string>
+    <string name="cardBrowserPageYoursOff">%2$s のページ（あなたが操作中）、%1$s</string>
     <string name="cardBrowserQuitLead">このブラウザは Infinitary の終了時に停止しました。</string>
     <string name="cardBrowserRecord">タスクの記録</string>
     <string name="cardBrowserReload">再読み込み</string>
@@ -993,7 +993,7 @@
     <string name="cardDecline">お断り</string>
     <string name="cardEndedClose">閉じる</string>
     <string name="cardEndedCloseCard">カードを閉じる</string>
-    <string name="cardEndedCloseRest">閉じる · このカードであなたを待っているものはありません</string>
+    <string name="cardEndedCloseRest">閉じる\u2003このカードであなたを待っているものはありません</string>
     <string name="cardEndedLineCrewmate">担当の乗組員がこのカードを終了しました。このカードであなたを待っているものはありません。</string>
     <string name="cardEndedLineCrewmateReason">担当の乗組員がこのカードを終了しました: %1$s。このカードであなたを待っているものはありません。</string>
     <string name="cardEndedLineFirstmate">一等航海士がこのカードを終了しました。このカードであなたを待っているものはありません。</string>
@@ -1036,8 +1036,8 @@
     <string name="cardGateStripHeading">%1$s で、止められたこの呼び出しを一度だけ実行します</string>
     <string name="cardGateStripNote">クリックするまで何も実行されません。同じ呼び出しをもう一度行うには、改めて許可が必要です。</string>
     <string name="cardGotIt">了解</string>
-    <string name="cardGotItRest">了解 · お知らせは保存されたままです</string>
-    <string name="cardGotItRestRecord">了解 · お知らせは %1$s の記録に残ります</string>
+    <string name="cardGotItRest">了解\u2003お知らせは保存されたままです</string>
+    <string name="cardGotItRestRecord">了解\u2003お知らせは %1$s の記録に残ります</string>
     <string name="cardHeadMoreProjects">+%1$s</string>
     <plurals name="cardHeadMoreProjectsLabel">
         <item quantity="other">ほか%1$s件のプロジェクト</item>
@@ -1066,11 +1066,11 @@
     <string name="cardLastPartWaiting">待機中</string>
     <string name="cardLastPartWays">今すぐ開始 で開始します。待たせておく ではそのままにし、後で別のパートが終わったときだけこのカードが戻ります。変更や取りやめは、ここに返信してください。</string>
     <string name="cardLeaveAside">脇に置く</string>
-    <string name="cardLeaveAsideDecisionRest">脇に置く · あなたの返答待ちのまま；お断りで終了</string>
-    <string name="cardLeaveAsideRest">脇に置く · タスクで待機し、変化があると戻ります</string>
+    <string name="cardLeaveAsideDecisionRest">脇に置く\u2003あなたの返答待ちのまま；お断りで終了</string>
+    <string name="cardLeaveAsideRest">脇に置く\u2003タスクで待機し、変化があると戻ります</string>
     <string name="cardLeaveHide">隠す</string>
-    <string name="cardLeaveHidePanelRest">隠す · ビューは引き続き使えます</string>
-    <string name="cardLeaveHideRest">隠す · タスクは続行します</string>
+    <string name="cardLeaveHidePanelRest">隠す\u2003ビューは引き続き使えます</string>
+    <string name="cardLeaveHideRest">隠す\u2003タスクは続行します</string>
     <string name="cardLinkInputEmpty">リンクからはまだ何も届いていません。</string>
     <string name="cardLinkInputLead">リンクを持つ人が書いたものです。名前は本人が入力したもので、確認されていません。</string>
     <string name="cardLinkInputOpen">リンクから: %1$s</string>
@@ -1096,7 +1096,7 @@
     </plurals>
     <string name="cardMergeDiscard">破棄</string>
     <string name="cardMergeDiscardConfirm">マージせずにタスクを終了しますが、作業内容は保存されます。</string>
-    <string name="cardModelAndEffort">%2$s · 推論：%1$s</string>
+    <string name="cardModelAndEffort">%2$s\u2003推論：%1$s</string>
     <string name="cardModelCreditsMove">それまで一等航海士を %1$s に移動しますか？</string>
     <string name="cardModelCreditsOthers">ほかのモデルにはまだ利用枠があり、メッセージは保存されています。</string>
     <string name="cardModelCreditsSpent">%2$s には追加使用量が必要ですが、%1$s はそれを使い切りました</string>
@@ -1121,12 +1121,12 @@
     <string name="cardNoteEditUnavailable">このビューでは編集できません</string>
     <string name="cardNoteEmpty">コメントなし</string>
     <string name="cardNoteLabel">%2$sを指し示し：「%1$s」</string>
-    <string name="cardNoteMarkHintBox">ドラッグで枠、クリックで一点 · 矢印キーで枠を移動、Shift で大きさ変更、Enter でメモを書く</string>
-    <string name="cardNoteMarkHintLine">画像の上に線を描く · 線にはポインターが必要</string>
+    <string name="cardNoteMarkHintBox">ドラッグで枠、クリックで一点。矢印キーで枠を移動、Shift で大きさ変更、Enter でメモを書く。</string>
+    <string name="cardNoteMarkHintLine">画像の上に線を描く。線にはポインターが必要。</string>
     <string name="cardNoteMarkLabel">%2$sのマーク %3$s を指し示し：「%1$s」</string>
     <string name="cardNoteMarkedPicture">マーク付きの画像</string>
     <string name="cardNoteNotSent">未送信</string>
-    <string name="cardNotePageHint">ページは静止中 · クリックで一点、ドラッグで枠、または線を描く · 矢印キーでページ内を移動、Enter でメモを書く</string>
+    <string name="cardNotePageHint">ページは静止中。クリックで一点、ドラッグで枠、または線を描く。矢印キーでページ内を移動、Enter でメモを書く。</string>
     <string name="cardNotePagePicture">送信される画像</string>
     <string name="cardNotePageShows">送信すると、このページの画像が乗組員に見えます。</string>
     <string name="cardNotePicturesFull">1 件のメッセージに付けられる画像は %1$s 枚までです。先にメモを送信するか、1 つ削除してください。</string>
@@ -1220,7 +1220,7 @@
     <string name="cardRecordNotLoaded">未読み込み</string>
     <string name="cardRecordPartOf">所属</string>
     <string name="cardRecordParts">パート</string>
-    <string name="cardRecordProjectRepository">%1$s · %2$s</string>
+    <string name="cardRecordProjectRepository">%1$s\u2003%2$s</string>
     <string name="cardRecordRunsOn">実行先</string>
     <string name="cardRecordSpend">費用</string>
     <string name="cardRecordStillStarting">まだ開始中です。作業を続けられます。</string>
@@ -1311,7 +1311,7 @@
     <string name="cardRunRowUnsafe">このタスクは信頼できない外部データを読みます。その言葉は慎重に扱ってください。</string>
     <string name="cardRunSend">選択を送信</string>
     <string name="cardRunSendWords">各行の選択を、尋ねたタスクに送ります。</string>
-    <string name="cardRunTitle">%1$s · %2$s</string>
+    <string name="cardRunTitle">%1$s\u2003%2$s</string>
     <string name="cardRunUnnamed">自動化</string>
     <plurals name="cardRunWaiting">
         <item quantity="other">あと %1$s 件が次の回を待っています</item>
@@ -1397,10 +1397,10 @@
     <string name="cardShareUnhide">もう一度表示</string>
     <string name="cardShareUpdate">リンクを更新</string>
     <string name="cardSignInAgainNotNow">今はしない</string>
-    <string name="cardSinceSeenApproved">以前のバージョンを承認しました · %1$s</string>
-    <string name="cardSinceSeenChose">「%1$s」を選択しました · %2$s</string>
-    <string name="cardSinceSeenSaw">前に見たカードから · %1$s</string>
-    <string name="cardSkipStripCallLine">%2$s の %1$s · スカッシュ · スキップ</string>
+    <string name="cardSinceSeenApproved">以前のバージョンを承認しました\u2003%1$s</string>
+    <string name="cardSinceSeenChose">「%1$s」を選択しました\u2003%2$s</string>
+    <string name="cardSinceSeenSaw">前に見たカードから\u2003%1$s</string>
+    <string name="cardSkipStripCallLine">%2$s の %1$s\u2003スカッシュ\u2003スキップ</string>
     <plurals name="cardSkipStripExempt">
         <item quantity="other">%3$s によると、あなたのサインインはルールセット %2$s の適用を免除されているため、そのルールはこのマージに一切適用されません。</item>
     </plurals>
@@ -1447,7 +1447,7 @@
     <string name="cardThreadCard">カード</string>
     <string name="cardThreadCardUpdated">更新</string>
     <string name="cardThreadCollapse">スレッドを折りたたむ</string>
-    <string name="cardThreadCount">スレッド · %1$s</string>
+    <string name="cardThreadCount">スレッド\u2003%1$s</string>
     <string name="cardThreadCue">スレッドを表示、%1$s</string>
     <string name="cardThreadCueWorking">スレッドを表示、作成者が作業中</string>
     <string name="cardThreadFromCommand">%1$s から</string>
@@ -1468,7 +1468,7 @@
     <string name="cardThreadSettingAsProposed">提案どおり</string>
     <string name="cardThreadSettingChanged">変更</string>
     <plurals name="cardThreadSettingsCount">
-        <item quantity="other">設定 · %1$s項目</item>
+        <item quantity="other">設定\u2003%1$s項目</item>
     </plurals>
     <string name="cardThreadSettingsNote">参考として作成者に送られます。返信で作成が承認されることはありません。</string>
     <string name="cardThreadSettingsSent">%1$s に返信と一緒に設定を送信</string>
@@ -1657,7 +1657,7 @@
     <string name="commandNoticeRestart">再起動</string>
     <string name="commandNoticeStartHere">ここで起動</string>
     <string name="commandNoticeStarting">一等航海士はまだ起動中です</string>
-    <string name="commandNoticeStep">ステップ %2$s/%1$s · %3$s</string>
+    <string name="commandNoticeStep">ステップ %2$s/%1$s\u2003%3$s</string>
     <string name="commandNoticeStepAccountWarm">アカウントを準備中</string>
     <string name="commandNoticeStepConnected">応答を待っています</string>
     <string name="commandNoticeStepCrewPlugins">プラグインを読み込み中</string>
@@ -1677,7 +1677,7 @@
     <string name="commandNoticeStepStoresQuota">利用枠を確認中</string>
     <string name="commandNoticeStepTaskChannel">タスクのメッセージを開いています</string>
     <string name="commandNoticeStopping">一等航海士を停止しています。停止したら、このウインドウでここで開始します。</string>
-    <string name="commandNoticeTime">このステップで %1$s 秒 · 合計 %2$s 秒</string>
+    <string name="commandNoticeTime">このステップで %1$s 秒\u2003合計 %2$s 秒</string>
     <string name="commandNoticeTitle">Infinitary が応答しません</string>
     <string name="commandNoticeUnreachable">起動は完了しましたが、このウインドウから接続できません。セキュリティソフトで Infinitary のローカル接続が許可されているか確認してください。</string>
     <string name="commandNoticeWait">そのままお待ちください。このウインドウが自動的に接続します。</string>
@@ -1796,7 +1796,7 @@
     <string name="composerFolderNotProject">そのフォルダをプロジェクトとして追加できませんでした。</string>
     <string name="composerFolderProject">そのフォルダはすでにプロジェクトに入っています。</string>
     <string name="composerHintFeedback">%1$s：Infinitary の開発者に問題やアイデアを伝えます</string>
-    <string name="composerHintReplaces">置き換え ·</string>
+    <string name="composerHintReplaces">置き換え</string>
     <string name="composerHintSendsAsNew">新しく送信</string>
     <plurals name="composerLines">
         <item quantity="other">%1$s行</item>
@@ -1937,7 +1937,7 @@
     <string name="crewmateNoOutput">出力なし</string>
     <string name="crewmateNoResult">結果なし</string>
     <string name="crewmateOpen">開く</string>
-    <string name="crewmatePaused">一時停止中 · ブラウザはあなたが操作中</string>
+    <string name="crewmatePaused">一時停止中、ブラウザはあなたが操作中</string>
     <string name="crewmatePicture">乗組員の呼び出しが返した画像</string>
     <string name="crewmatePictureLarger">拡大</string>
     <string name="crewmatePictureSmaller">縮小</string>
@@ -2082,10 +2082,10 @@
     <string name="devicesHomeKeepsRunning">停止しました。一等航海士は %1$s で動き続けます。</string>
     <string name="devicesHomeKeyWay">そちらのリモートログインは別のファイルから鍵を読んでいるかもしれません。代わりにコマンドで準備してください。</string>
     <plurals name="devicesHomeLeftNothing">
-        <item quantity="other">残り %2$s ステップは未開始 · %1$s では何も変わっていません</item>
+        <item quantity="other">残り %2$s ステップは未開始\u2003%1$s では何も変わっていません</item>
     </plurals>
     <plurals name="devicesHomeLeftRunning">
-        <item quantity="other">残り %2$s ステップは未開始 · 一等航海士は %1$s で動き続けます</item>
+        <item quantity="other">残り %2$s ステップは未開始\u2003一等航海士は %1$s で動き続けます</item>
     </plurals>
     <string name="devicesHomeLinger">再起動後も一等航海士を動かし続けるには、管理者が %1$s でこれを一度実行します:</string>
     <string name="devicesHomeNoPrivate">%1$s にはプライベートネットワーク上のアドレスがないため、このコンピューターから接続できません。</string>
@@ -2181,7 +2181,7 @@
     <string name="devicesMovePanelFootStopped">一等航海士は最後のコピーのために止まったので、移動はもうキャンセルできません。どちらかのコンピュータがスリープしている間、移動は一時停止します。</string>
     <string name="devicesMovePanelLeft">一等航海士が一時停止するまで約 %1$s</string>
     <string name="devicesMovePanelLeftLater">残り時間はコピー開始の 1 分後に表示されます</string>
-    <string name="devicesMovePanelPausedAt">%2$s に開始 · %1$s から一時停止中</string>
+    <string name="devicesMovePanelPausedAt">%2$s に開始、%1$s から一時停止中</string>
     <string name="devicesMovePanelPausedFor">一時停止 %1$s</string>
     <string name="devicesMovePanelPausedSoFar">一時停止して %1$s</string>
     <string name="devicesMovePanelSecretsStay">シークレットを %1$s 用に封をできなかったため、このコンピューターに残ります。</string>
@@ -2289,10 +2289,10 @@
     <string name="devicesRemoteBack">%1$s と連絡がつきました</string>
     <string name="devicesRemoteChangesOff">変更できません</string>
     <string name="devicesRemoteControlling">%1$s を操作中</string>
-    <string name="devicesRemoteLineCatchingUp">· 追いつき中</string>
+    <string name="devicesRemoteLineCatchingUp">追いつき中</string>
     <string name="devicesRemoteLineOutOfReach">と連絡がつきません</string>
-    <string name="devicesRemoteLineOutOfReachSince">と連絡がつきません · 最終</string>
-    <string name="devicesRemoteLineReadOnly">· 閲覧のみ</string>
+    <string name="devicesRemoteLineOutOfReachSince">と連絡がつきません、最終</string>
+    <string name="devicesRemoteLineReadOnly">閲覧のみ</string>
     <string name="devicesRemoteOutOfReach">%1$s と連絡がつきません</string>
     <string name="devicesRestart">Infinitary を再起動</string>
     <string name="devicesRestartBusy">%1$s は今、アップデート、移動、または削除の途中です。</string>
@@ -2457,14 +2457,14 @@
     <string name="feedBuildRowNotFiled">「%1$s」は登録しませんでした。</string>
     <string name="feedBuildRowStarted">「%2$s」を %1$s として登録し、開始しました。</string>
     <string name="feedBuiltInPlace">その場で作成</string>
-    <string name="feedByCaptain">船長 ·\u0020</string>
-    <string name="feedByCaptainInPanel">船長（%1$s パネル）·\u0020</string>
-    <string name="feedByFirstMate">一等航海士 ·\u0020</string>
+    <string name="feedByCaptain">船長\u2003</string>
+    <string name="feedByCaptainInPanel">船長（%1$s パネル）\u2003</string>
+    <string name="feedByFirstMate">一等航海士\u2003</string>
     <string name="feedCaptainImage">船長：画像</string>
     <string name="feedCaptainSaid">船長：%1$s</string>
-    <string name="feedCaptainSet">船長 · %1$s</string>
-    <string name="feedCaptainSetInPanel">船長（%1$s パネル）· %2$s</string>
-    <string name="feedCardView">%3$s%1$s · %2$s</string>
+    <string name="feedCaptainSet">船長\u2003%1$s</string>
+    <string name="feedCaptainSetInPanel">船長（%1$s パネル）\u2003%2$s</string>
+    <string name="feedCardView">%3$s%1$s\u2003%2$s</string>
     <string name="feedCareQuick">クイック</string>
     <string name="feedCareReviewed">慎重</string>
     <string name="feedCareStandard">標準</string>
@@ -2511,21 +2511,21 @@
     <string name="feedDirectionRetiredAtClose">このタスクの完了まで保っていた方針を終了しました：%1$s</string>
     <string name="feedDiscarded">破棄</string>
     <string name="feedDiscardedSaved">破棄。作業は保存されています。タスクの記録で「もう一度開始」を選ぶと復元できます。</string>
-    <string name="feedDiskFilling">ディスクの空き容量が減少中 · %1$s</string>
-    <string name="feedDiskLow">ディスクの空き容量が不足 · %1$s</string>
+    <string name="feedDiskFilling">ディスクの空き容量が減少中\u2003%1$s</string>
+    <string name="feedDiskLow">ディスクの空き容量が不足\u2003%1$s</string>
     <string name="feedDiskWriterPaused">%1$s を一時停止：空き容量不足</string>
     <string name="feedDropped">取りやめ：%1$s</string>
     <string name="feedFailed">失敗：%1$s</string>
-    <string name="feedFileSettingsApplied">プロジェクト %2$s · %1$s 時点の .infinitary/settings.json の設定を使うようになりました。</string>
-    <string name="feedFileSettingsCleared">プロジェクト %2$s · %1$s 時点の .infinitary/settings.json は何も設定していないため、プロジェクトに保存された設定が再び適用されます。</string>
-    <string name="feedFileSettingsWaiting">プロジェクト %2$s · .infinitary/settings.json が、あなたがマージしていない変更の %1$s で変わりました。設定 → プロジェクトで適用してください。</string>
+    <string name="feedFileSettingsApplied">プロジェクト %2$s：%1$s 時点の .infinitary/settings.json の設定を使うようになりました。</string>
+    <string name="feedFileSettingsCleared">プロジェクト %2$s：%1$s 時点の .infinitary/settings.json は何も設定していないため、プロジェクトに保存された設定が再び適用されます。</string>
+    <string name="feedFileSettingsWaiting">プロジェクト %2$s：.infinitary/settings.json が、あなたがマージしていない変更の %1$s で変わりました。設定 → プロジェクトで適用してください。</string>
     <string name="feedFinished">完了</string>
     <string name="feedFirstMateMovedKeptConversation">一等航海士が %2$s (%1$s) に移りました。会話はそのまま続きます。</string>
     <string name="feedFirstMateMovedNewConversation">一等航海士が %2$s (%1$s) に移りました。そこで新しい会話を始めます。</string>
-    <string name="feedFirstMateProblem">一等航海士 · 問題：%1$s</string>
+    <string name="feedFirstMateProblem">一等航海士\u2003問題：%1$s</string>
     <string name="feedFirstMateRenewedInstructions">一等航海士の指示が変わったため、%2$s (%1$s) の新しい会話で続けます。</string>
     <string name="feedFirstMateSaid">一等航海士：%1$s</string>
-    <string name="feedFirstMateSet">一等航海士 · %1$s</string>
+    <string name="feedFirstMateSet">一等航海士\u2003%1$s</string>
     <string name="feedFirstmateStepFiled">%1$s のマージ時に、マージカードの記載どおり一等航海士の作業として登録</string>
     <string name="feedFirstmateStepFiledWhy">%1$s のマージ時に、マージカードの記載どおり一等航海士の作業として登録: %2$s</string>
     <string name="feedGuidanceKeepsPlace">「%1$s」のマージは保たれ、その変更は順番を失いません。担当の乗組員があなたの新しい言葉で承認済みの作業は変わらないと答えると、マージされます。</string>
@@ -2541,30 +2541,30 @@
     <string name="feedModelCreditsRanOut">このモデルには追加使用量が必要ですが、使い切っています - 追加使用量に余裕が戻るか、プランがリセットされると再開します</string>
     <string name="feedMoved">より強力なモデルに移行：%1$s として続行</string>
     <string name="feedMovedOnTier">より強力なモデルに移行：%2$s。%1$s として続行</string>
-    <string name="feedNoChecksEnded">プロジェクト %3$s · プルリクエストのチェックを再び必須にしました：%1$sで%2$sが実行されました。</string>
-    <string name="feedNoChecksRecorded">プロジェクト %1$s · %2$sの乗組員が確認したとおり、プルリクエストのチェックを実行しません。変更はチェックを待たずにマージされます。</string>
+    <string name="feedNoChecksEnded">プロジェクト %3$s：プルリクエストのチェックを再び必須にしました：%1$sで%2$sが実行されました。</string>
+    <string name="feedNoChecksRecorded">プロジェクト %1$s：%2$sの乗組員が確認したとおり、プルリクエストのチェックを実行しません。変更はチェックを待たずにマージされます。</string>
     <string name="feedNoted">メモ：%1$s</string>
-    <string name="feedPersonalized">一等航海士 · パーソナライズ：%1$s</string>
+    <string name="feedPersonalized">一等航海士\u2003パーソナライズ：%1$s</string>
     <string name="feedProblem">問題：%1$s</string>
     <string name="feedProblemFirstMateTold">問題が発生しました - 一等航海士に伝えました</string>
     <string name="feedProblemNamedFirstMateTold">%1$s - 一等航海士に伝えました</string>
     <string name="feedProblemRetriedOnItsOwn">%1$s - アプリが自動的にもう一度試します</string>
     <string name="feedProblemRetryStopped">%1$s - アプリは再試行をやめました。一等航海士が対応を決めています</string>
     <string name="feedProblemUnnamed">問題が発生しました</string>
-    <string name="feedProgramParts">%1$s/%3$s パート完了 · %2$s</string>
-    <string name="feedProgramPartsStopped">%1$s/%4$s パート完了 · %2$s件停止 · %3$s</string>
-    <string name="feedProjectCloned">%2$sプロジェクト %1$s · クローン済み</string>
-    <string name="feedProjectCreated">%2$sプロジェクト %1$s · 作成済み</string>
+    <string name="feedProgramParts">%1$s/%3$s パート完了\u2003%2$s</string>
+    <string name="feedProgramPartsStopped">%1$s/%4$s パート完了\u2003%2$s件停止\u2003%3$s</string>
+    <string name="feedProjectCloned">%2$sプロジェクト %1$s\u2003クローン済み</string>
+    <string name="feedProjectCreated">%2$sプロジェクト %1$s\u2003作成済み</string>
     <string name="feedProjectFolderBack">プロジェクトのフォルダが戻りました。%1$s にあり、未コミットの変更はありません。</string>
     <string name="feedProjectFolderUpToDate">プロジェクトのフォルダは最新です。%1$s にあり、未コミットの変更はありません。</string>
-    <string name="feedProjectLinked">%2$sプロジェクト %1$s · リンク済み</string>
-    <string name="feedProjectRemoved">%2$sプロジェクト %1$s · 削除済み</string>
-    <string name="feedProjectRepositoryAdded">%3$sプロジェクト %2$s · %1$s を追加</string>
-    <string name="feedProjectSettings">%4$sプロジェクト %3$s · 設定：%1$s、%2$s</string>
-    <string name="feedProjectSettingsCare">%5$sプロジェクト %4$s · 設定：%2$s、%3$s、慎重さ：%1$s</string>
+    <string name="feedProjectLinked">%2$sプロジェクト %1$s\u2003リンク済み</string>
+    <string name="feedProjectRemoved">%2$sプロジェクト %1$s\u2003削除済み</string>
+    <string name="feedProjectRepositoryAdded">%3$sプロジェクト %2$s\u2003%1$s を追加</string>
+    <string name="feedProjectSettings">%4$sプロジェクト %3$s\u2003設定：%1$s、%2$s</string>
+    <string name="feedProjectSettingsCare">%5$sプロジェクト %4$s\u2003設定：%2$s、%3$s、慎重さ：%1$s</string>
     <string name="feedPullOpened">プルリクエストを作成しました</string>
     <string name="feedReleased">このタスクの外でリリース済み</string>
-    <string name="feedRemembered">一等航海士 · 記憶：%1$s</string>
+    <string name="feedRemembered">一等航海士\u2003記憶：%1$s</string>
     <plurals name="feedRepairsCapped">
         <item quantity="other">%1$s回修正してもチェックに合格しませんでした - どうするかは一等航海士がお尋ねします</item>
     </plurals>
@@ -2589,7 +2589,7 @@
     <string name="feedRunsOnFromHere">%2$s は今後%3$s実行されます。次のタスクはそちらで開始し、現在%1$s実行中のタスクは%1$s完了します。</string>
     <string name="feedRunsOnHere">%3$s は今後 %1$s で実行されます。次のタスクは%2$s開始します。</string>
     <string name="feedRunsOnThere">%1$s は今後%2$s実行されます。次のタスクはそちらで開始し、実行中のタスクは開始した場所で完了します。</string>
-    <string name="feedServerReason">%1$s · サーバーの説明：%2$s</string>
+    <string name="feedServerReason">%1$s\u2003サーバーの説明：%2$s</string>
     <string name="feedSignedOff">あなたの返信を受けて、担当の乗組員が回答を締めくくりました</string>
     <string name="feedStarted">開始</string>
     <string name="feedStopped">停止</string>
@@ -2661,7 +2661,7 @@
     <string name="fseventsdOffChanged">Computer cleanup がまたオンになったので、Infinitary は自動再起動をそのままにしました。</string>
     <string name="fseventsdOffThere">管理者の確認画面は %1$s にのみ表示されます。その Mac の Infinitary で「自動再起動をオフにする」を押してください。</string>
     <string name="fseventsdOffer">再起動すると、このメモリの大半が解放される見込みです。macOS が管理者の承認を求め、Infinitary は先に 10 秒間の診断サンプルを保存します。ファイルを監視するアプリは開き直しが必要な場合があります。</string>
-    <string name="fseventsdPressureLine">%1$s · fseventsd のメモリ使用量：%2$s GB</string>
+    <string name="fseventsdPressureLine">%1$s\u2003fseventsd のメモリ使用量：%2$s GB</string>
     <string name="fseventsdReadingChanged">測定値が変わりました。Infinitary は再起動を要求していません。</string>
     <string name="fseventsdRecovered">%1$s で %2$s を解放しました</string>
     <string name="fseventsdReplaced">%1$s のファイル変更サービスが再起動しました</string>
@@ -3073,21 +3073,21 @@
     <plurals name="knowledgePanelCheckCount">
         <item quantity="other">検証%1$s件</item>
     </plurals>
-    <string name="knowledgePanelCheckHead">%3$s · 改訂 %2$s · %1$s · %4$s</string>
+    <string name="knowledgePanelCheckHead">%3$s\u2003改訂 %2$s\u2003%1$s\u2003%4$s</string>
     <string name="knowledgePanelCheckNoEvidence">根拠を挙げていないため、何も検証していません。</string>
     <string name="knowledgePanelChecks">検証</string>
-    <string name="knowledgePanelClaimDetail">%1$s · 記録された主張 · %2$s</string>
-    <string name="knowledgePanelClaimKindLine">記録された主張 · %1$s</string>
-    <string name="knowledgePanelCompareChanged">%1$s · 変更あり</string>
+    <string name="knowledgePanelClaimDetail">%1$s\u2003記録された主張\u2003%2$s</string>
+    <string name="knowledgePanelClaimKindLine">記録された主張\u2003%1$s</string>
+    <string name="knowledgePanelCompareChanged">%1$s\u2003変更あり</string>
     <string name="knowledgePanelCompareExplanation">説明</string>
     <string name="knowledgePanelCompareHeading">最新の改訂との比較</string>
     <string name="knowledgePanelCompareName">名前</string>
     <string name="knowledgePanelCompareNote">これは改訂 %2$s です。最新の改訂は %1$s で、どちらを読んでも何も変わりません。</string>
-    <string name="knowledgePanelCompareSourcesChanged">保存した出典 · 変更あり</string>
+    <string name="knowledgePanelCompareSourcesChanged">保存した出典\u2003変更あり</string>
     <string name="knowledgePanelCompareSourcesCounts">改訂 %4$s の出典は%3$s件、改訂 %1$s は%2$s件です。</string>
-    <string name="knowledgePanelCompareSourcesSame">保存した出典 · 同じ</string>
+    <string name="knowledgePanelCompareSourcesSame">保存した出典\u2003同じ</string>
     <string name="knowledgePanelCompareStatement">述べていること</string>
-    <string name="knowledgePanelCompareUnchanged">%1$s · 変更なし</string>
+    <string name="knowledgePanelCompareUnchanged">%1$s\u2003変更なし</string>
     <string name="knowledgePanelConceptColumn">概念</string>
     <plurals name="knowledgePanelConceptCount">
         <item quantity="other">概念%1$s件</item>
@@ -3110,25 +3110,25 @@
     <string name="knowledgePanelConnectionMissing">このつながりはもう記録されていません。</string>
     <string name="knowledgePanelConnections">つながり</string>
     <string name="knowledgePanelConnectionsFor">%1$s のつながり</string>
-    <string name="knowledgePanelContextDetail">%1$s · 併せて読む</string>
-    <string name="knowledgePanelContextKindLine">併せて読む · 主張ではありません</string>
+    <string name="knowledgePanelContextDetail">%1$s\u2003併せて読む</string>
+    <string name="knowledgePanelContextKindLine">併せて読む、主張ではありません</string>
     <string name="knowledgePanelContextNoEvidence">併せて読むリンクが持つのは理由であり、根拠ではありません。根拠はそれぞれの概念が持っています。</string>
     <string name="knowledgePanelContextNoUse">作業が使用を申告するのは概念と知見であり、リンクではありません。</string>
-    <string name="knowledgePanelCounts">%1$s · %2$s</string>
-    <string name="knowledgePanelCountsWithDirections">%1$s · %3$s · %2$s</string>
+    <string name="knowledgePanelCounts">%1$s\u2003%2$s</string>
+    <string name="knowledgePanelCountsWithDirections">%1$s\u2003%3$s\u2003%2$s</string>
     <string name="knowledgePanelCurrentShownHere">最新の改訂（ここに表示中）</string>
     <string name="knowledgePanelDeclaredUseNote">使用の申告であり、推論が正しかったことの証明ではありません。</string>
     <plurals name="knowledgePanelDirectionCount">
         <item quantity="other">方針%1$s件</item>
     </plurals>
-    <string name="knowledgePanelDirectionDates">%1$s · %2$s に更新</string>
-    <string name="knowledgePanelDirectionEyebrow">方針 · 改訂 %1$s</string>
+    <string name="knowledgePanelDirectionDates">%1$s\u2003%2$s に更新</string>
+    <string name="knowledgePanelDirectionEyebrow">方針\u2003改訂 %1$s</string>
     <string name="knowledgePanelDirectionHistoryNote">ナレッジで行った編集は、改訂ごとに文言、出どころ、プロジェクトを保持します。</string>
-    <string name="knowledgePanelDirectionLabel">%1$s · ナレッジを開く</string>
+    <string name="knowledgePanelDirectionLabel">%1$s、ナレッジを開く</string>
     <string name="knowledgePanelDirectionNote">この方針はナレッジから提供されます。指示となるのはあなたの言葉だけで、記録が許可を与えることはありません。</string>
     <string name="knowledgePanelDirectionRetiredRevision">この改訂は、新しい文言なしで記録を廃止しました。</string>
-    <string name="knowledgePanelDirectionRevisionHead">改訂 %2$s · %1$s · %3$s</string>
-    <string name="knowledgePanelDirectionScopedLabel">%2$s · %1$s · ナレッジを開く</string>
+    <string name="knowledgePanelDirectionRevisionHead">改訂 %2$s\u2003%1$s\u2003%3$s</string>
+    <string name="knowledgePanelDirectionScopedLabel">%2$s、%1$s、ナレッジを開く</string>
     <string name="knowledgePanelDirectionsEverywhere">一等航海士のみ</string>
     <string name="knowledgePanelDirectionsLabel">方針</string>
     <string name="knowledgePanelDirectionsNote">ナレッジは毎回の応答でこれらの方針を提供します。読んでも何も変わらず、許可も与えません。</string>
@@ -3152,8 +3152,8 @@
     <plurals name="knowledgePanelFindingCount">
         <item quantity="other">知見%1$s件</item>
     </plurals>
-    <string name="knowledgePanelFindingEarlierEyebrow">知見 · 改訂 %2$s（最新は %1$s）</string>
-    <string name="knowledgePanelFindingEyebrow">知見 · 改訂 %1$s</string>
+    <string name="knowledgePanelFindingEarlierEyebrow">知見\u2003改訂 %2$s（最新は %1$s）</string>
+    <string name="knowledgePanelFindingEyebrow">知見\u2003改訂 %1$s</string>
     <string name="knowledgePanelFindingsColumn">知見</string>
     <string name="knowledgePanelFindingsLabel">知見</string>
     <string name="knowledgePanelFocusNearby">近くに絞る</string>
@@ -3164,9 +3164,9 @@
         <item quantity="other">つながり%1$s件中%2$s件</item>
     </plurals>
     <string name="knowledgePanelGraphLabel">概念の 3D 表示</string>
-    <string name="knowledgePanelGraphLegend">実線の矢印：記録された主張 · 破線：併せて読む · 奥行きは配置のみ</string>
+    <string name="knowledgePanelGraphLegend">実線の矢印：記録された主張\u2003破線：併せて読む\u2003奥行きは配置のみ</string>
     <plurals name="knowledgePanelGraphLink">
-        <item quantity="other">グラフ · 概念%1$s件</item>
+        <item quantity="other">グラフ\u2003概念%1$s件</item>
     </plurals>
     <string name="knowledgePanelHeardCard">カード「%1$s」で聞きました</string>
     <string name="knowledgePanelHeardStanding">%1$s での有効な返信で聞きました</string>
@@ -3208,7 +3208,7 @@
     <string name="knowledgePanelNone">なし</string>
     <string name="knowledgePanelNotHeard">あなたから聞いていないため、これだけでは何も承認しません</string>
     <string name="knowledgePanelNothingRecorded">まだ何も記録されていません</string>
-    <string name="knowledgePanelObservedBy">観察による · %1$s</string>
+    <string name="knowledgePanelObservedBy">観察による\u2003%1$s</string>
     <string name="knowledgePanelOpLink">リンク</string>
     <string name="knowledgePanelOpPublish">記録</string>
     <string name="knowledgePanelOpRestore">復元</string>
@@ -3222,10 +3222,10 @@
     <string name="knowledgePanelOriginArticleBy">保存した記事：%2$s（%3$s）、%1$s</string>
     <string name="knowledgePanelOriginArticleByOn">保存した記事：%3$s（%4$s）、%1$s、%2$s 公開</string>
     <string name="knowledgePanelOriginArticleOn">保存した記事：%2$s（%3$s）、%1$s 公開</string>
-    <string name="knowledgePanelOriginCrewmateReport">乗組員の報告 · %1$s</string>
+    <string name="knowledgePanelOriginCrewmateReport">乗組員の報告\u2003%1$s</string>
     <string name="knowledgePanelOriginFile">%2$s、%1$s</string>
-    <string name="knowledgePanelOriginFileKept">%3$s、%2$s · コミット %1$s の時点で保存</string>
-    <string name="knowledgePanelOriginFileKeptDirty">%3$s、%2$s · コミット %1$s の時点で保存（未コミットの変更あり）</string>
+    <string name="knowledgePanelOriginFileKept">%3$s、%2$s\u2003コミット %1$s の時点で保存</string>
+    <string name="knowledgePanelOriginFileKeptDirty">%3$s、%2$s\u2003コミット %1$s の時点で保存（未コミットの変更あり）</string>
     <string name="knowledgePanelOriginLine">%1$s行目</string>
     <string name="knowledgePanelOriginLines">%1$s–%2$s行目</string>
     <string name="knowledgePanelOriginQuote">%1$s からの引用</string>
@@ -3243,7 +3243,7 @@
     <string name="knowledgePanelReading">読み込み中…</string>
     <string name="knowledgePanelReadingCurrent">最新の改訂を読み込み中…</string>
     <string name="knowledgePanelReadingSuggestionNote">これは読み方の提案であり、関係や因果関係の証明ではありません。</string>
-    <string name="knowledgePanelReasonedBy">推論による · %1$s</string>
+    <string name="knowledgePanelReasonedBy">推論による\u2003%1$s</string>
     <string name="knowledgePanelRecordUnavailable">この記録はここでは表示できません。</string>
     <string name="knowledgePanelRecordedClaim">記録された主張</string>
     <string name="knowledgePanelRecordedOrigin">記録された出どころ</string>
@@ -3256,7 +3256,7 @@
     <string name="knowledgePanelRelationshipClaimed">主張している関係</string>
     <string name="knowledgePanelResetView">表示をリセット</string>
     <string name="knowledgePanelRetired">廃止</string>
-    <string name="knowledgePanelRevisionHead">改訂 %3$s · %2$s：%1$s · %4$s</string>
+    <string name="knowledgePanelRevisionHead">改訂 %3$s\u2003%2$s：%1$s\u2003%4$s</string>
     <string name="knowledgePanelRevisionLabel">改訂 %1$s</string>
     <string name="knowledgePanelRevisions">改訂履歴</string>
     <string name="knowledgePanelSaidAskReady">これについての質問をメッセージ欄に用意しました。何も送信していません。</string>
@@ -3281,7 +3281,7 @@
     <string name="knowledgePanelSomeConcept">ある概念</string>
     <string name="knowledgePanelSourceChanged">保存時から変更あり</string>
     <string name="knowledgePanelSourceChangedNote">引用している出典が、保存後に変更されました。</string>
-    <string name="knowledgePanelSourceCheckLine">%1$s · %2$s に保存</string>
+    <string name="knowledgePanelSourceCheckLine">%1$s\u2003%2$s に保存</string>
     <plurals name="knowledgePanelSourceCount">
         <item quantity="other">出典%1$s件</item>
     </plurals>
@@ -3303,7 +3303,7 @@
     <string name="knowledgePanelTabFindings">知見</string>
     <string name="knowledgePanelTabGraph">グラフ</string>
     <string name="knowledgePanelUnreadableSummary">読み取れません</string>
-    <string name="knowledgePanelUseHead">%1$s · 改訂 %2$s · %3$s</string>
+    <string name="knowledgePanelUseHead">%1$s\u2003改訂 %2$s\u2003%3$s</string>
     <string name="knowledgePanelVerdictContradicts">矛盾している</string>
     <string name="knowledgePanelVerdictInconclusive">結論なし</string>
     <string name="knowledgePanelVerdictSupports">裏付けている</string>
@@ -3518,7 +3518,7 @@
     <plurals name="modelWhyUnplaced">
         <item quantity="other">ほかに提供されたモデル%1$s個にはレベルがありません</item>
     </plurals>
-    <string name="noticeAskInProject">%1$s · %2$s</string>
+    <string name="noticeAskInProject">%1$s\u2003%2$s</string>
     <string name="noticeReadyToMerge">マージの準備完了</string>
     <string name="noticeReply">返信</string>
     <string name="nowPanelAllTags">すべてのタグ</string>
@@ -3546,11 +3546,11 @@
     <string name="nowPanelBoardDropAsks">「タスクを取りやめ」は一度だけ確認します。キャンセルしても何も書き込まれません。</string>
     <string name="nowPanelBoardDropChanged">%1$s が変更されました。ドロップする前にもう一度確認してください。</string>
     <plurals name="nowPanelBoardDroppedToggle">
-        <item quantity="other">取りやめ · %1$s</item>
+        <item quantity="other">取りやめ\u2003%1$s</item>
     </plurals>
     <string name="nowPanelBoardEarlierCapped">検索は最新の一致で止まります。キーやタイトルをもっと入力して絞り込んでください。</string>
     <string name="nowPanelBoardEarlierReading">以前のタスクを探しています…</string>
-    <string name="nowPanelBoardEarlierUnavailable">以前の結果は現在利用できません。「完了 · 7日」には今週の分が引き続き表示されます。</string>
+    <string name="nowPanelBoardEarlierUnavailable">以前の結果は現在利用できません。「完了、過去7日間」には今週の分が引き続き表示されます。</string>
     <string name="nowPanelBoardEmptyBacklog">バックログは空です</string>
     <string name="nowPanelBoardEmptyDropped">今週取りやめたものはありません</string>
     <string name="nowPanelBoardEmptyEarlier">一致する以前のタスクはありません</string>
@@ -3564,7 +3564,7 @@
     <string name="nowPanelBoardKeyList">%1$s と %2$s</string>
     <string name="nowPanelBoardLabel">タスクボード</string>
     <string name="nowPanelBoardLandedAsks">タイルをドロップしました。一度だけ確認します。キャンセルすると元に戻ります。</string>
-    <string name="nowPanelBoardLaneDropped">取りやめ · 7日</string>
+    <string name="nowPanelBoardLaneDropped">取りやめ、過去7日間</string>
     <string name="nowPanelBoardLaneEarlier">以前の該当タスク</string>
     <plurals name="nowPanelBoardListLabel">
         <item quantity="other">%2$s、%1$s件のタスク</item>
@@ -3573,13 +3573,13 @@
     <string name="nowPanelBoardMenuContinueDetail">止まったところから作業を再開</string>
     <string name="nowPanelBoardMenuDropDetail">一度だけ確認</string>
     <string name="nowPanelBoardMenuOpenRecord">記録を開く</string>
-    <string name="nowPanelBoardMenuQueueAskDetail">すぐに開始する場合あり · 一度だけ確認</string>
-    <string name="nowPanelBoardMenuQueueBlockedDetail">%1$s が終わると自動で開始 · すぐに反映</string>
-    <string name="nowPanelBoardMenuQueueHeldDetail">保留が解けると自動で開始 · すぐに反映</string>
+    <string name="nowPanelBoardMenuQueueAskDetail">すぐに開始する場合あり\u2003一度だけ確認</string>
+    <string name="nowPanelBoardMenuQueueBlockedDetail">%1$s が終わると自動で開始\u2003すぐに反映</string>
+    <string name="nowPanelBoardMenuQueueHeldDetail">保留が解けると自動で開始\u2003すぐに反映</string>
     <string name="nowPanelBoardMenuShowCard">カードを表示</string>
-    <string name="nowPanelBoardMenuStartDetail">一度だけ確認 · 記録の「開始」と同じ</string>
-    <string name="nowPanelBoardMenuStopDetail">ターンを止め、作業は残す · すぐに反映</string>
-    <string name="nowPanelBoardMenuUnqueueDetail">再びあなたの指示を待つ · すぐに反映</string>
+    <string name="nowPanelBoardMenuStartDetail">一度だけ確認\u2003記録の「開始」と同じ</string>
+    <string name="nowPanelBoardMenuStopDetail">ターンを止め、作業は残す\u2003すぐに反映</string>
+    <string name="nowPanelBoardMenuUnqueueDetail">再びあなたの指示を待つ\u2003すぐに反映</string>
     <string name="nowPanelBoardMoveAlreadyHere">すでにここにあります。並び順は優先度と経過時間で決まるため、このドロップでは何も変わりません。</string>
     <string name="nowPanelBoardMoveAlreadyQueued">すでに自動で開始するよう待機しています。ドラッグで強制的に開始することはできません。</string>
     <string name="nowPanelBoardMoveAlreadyStarted">すでに開始しています。</string>
@@ -3617,7 +3617,7 @@
     <plurals name="nowPanelBoardPartsFinished">
         <item quantity="other">パート%2$s件中%1$s件が完了</item>
     </plurals>
-    <string name="nowPanelBoardPinDetail">タスクの先頭に固定 · すぐに反映</string>
+    <string name="nowPanelBoardPinDetail">タスクの先頭に固定\u2003すぐに反映</string>
     <string name="nowPanelBoardPrevious">前へ</string>
     <string name="nowPanelBoardPreviousPage">%1$s の前のページ</string>
     <string name="nowPanelBoardQueueLabel">待機させる</string>
@@ -3634,12 +3634,12 @@
     <string name="nowPanelBoardTileFoundOn">%1$s で発見</string>
     <string name="nowPanelBoardTilePartOf">%1$s のパート</string>
     <string name="nowPanelBoardTileVerdict">一等航海士：%1$s</string>
-    <string name="nowPanelBoardUnpinDetail">タスクで再び状態ごとに表示 · すぐに反映</string>
+    <string name="nowPanelBoardUnpinDetail">タスクで再び状態ごとに表示\u2003すぐに反映</string>
     <string name="nowPanelBoardUnqueueLabel">バックログに戻す</string>
     <string name="nowPanelBoardViewBacklog">バックログ</string>
     <string name="nowPanelBoardViewBoard">ボード</string>
     <string name="nowPanelBoardViewEarlier">以前の該当タスク</string>
-    <string name="nowPanelBoardViewLanded">完了 · 7日</string>
+    <string name="nowPanelBoardViewLanded">完了、過去7日間</string>
     <string name="nowPanelBoardViews">タスクボードの表示</string>
     <string name="nowPanelBoardWaitRecorded">%1$s に待ちを記録</string>
     <string name="nowPanelBoardWaitingNote">あなたを待っているカード</string>
@@ -3785,7 +3785,7 @@
     <string name="panelCommandRecording">録音中です</string>
     <string name="panelCouldNotOpen">このパネルを開けませんでした。%1$s</string>
     <string name="panelExpand">%1$s を展開</string>
-    <string name="panelExpandFolded">%1$s を展開 · スペースが足りないため折りたたみ中</string>
+    <string name="panelExpandFolded">%1$s を展開、スペースが足りないため折りたたみ中</string>
     <string name="panelFailingAsk">一等航海士に聞く</string>
     <string name="panelFailingAsked">聞きました</string>
     <string name="panelFailingClears">自動でもう一度試し、読み込みが一度成功するとこの表示は消えます。</string>
@@ -3876,7 +3876,7 @@
     <string name="pastEndingTaskRetired">タスクの終了とともに取り下げられました</string>
     <string name="pastEndingUnknown">閉じました</string>
     <string name="pastEndingYouChose">「%1$s」を選びました</string>
-    <string name="pastedFileMeta">ファイル · %2$s · %1$s KB</string>
+    <string name="pastedFileMeta">ファイル\u2003%2$s\u2003%1$s KB</string>
     <string name="pastedFileRemove">ファイルを削除（%1$s）</string>
     <string name="pastedFileRemoveNamed">%1$s を削除</string>
     <string name="phoneActivityEmpty">アクティビティはまだありません</string>
@@ -3935,9 +3935,9 @@
     <string name="phoneAskedChoseOn">「%1$s」で選択</string>
     <string name="phoneAskedDateTime">%1$s %2$s</string>
     <string name="phoneAskedFrom">%1$s から</string>
-    <string name="phoneAskedLabel">%1$s · %2$s</string>
+    <string name="phoneAskedLabel">%1$s\u2003%2$s</string>
     <plurals name="phoneAskedLabelThrough">
-        <item quantity="other">%2$s · %3$s · %1$s件のタスク経由</item>
+        <item quantity="other">%2$s\u2003%3$s\u2003%1$s件のタスク経由</item>
     </plurals>
     <string name="phoneAskedPicture">画像</string>
     <string name="phoneAskedReplied">あなたの返信</string>
@@ -4011,7 +4011,7 @@
     <string name="phoneCardsSwipeStillLoading">読み込み中</string>
     <string name="phoneCardsSwipeTakesATap">タップが必要です</string>
     <string name="phoneCardsSwipeUndo">取り消す</string>
-    <string name="phoneCardsSwipeUndoChoice">取り消す · %1$s</string>
+    <string name="phoneCardsSwipeUndoChoice">取り消す\u2003%1$s</string>
     <string name="phoneCardsTakePhoto">写真を撮る</string>
     <string name="phoneCardsTaskKeyHint">記録を開きます</string>
     <string name="phoneCharacterFirstMate">一等航海士</string>
@@ -4070,7 +4070,7 @@
     <string name="phoneComputerShowHint">このコンピューターを表示します</string>
     <string name="phoneComputerTitle">コンピューター</string>
     <string name="phoneCrewSummaryOpenTask">タスクを開く</string>
-    <string name="phoneFilterCounts">%2$s件があなた待ち · %3$s件が作業中 · %1$s件がアイドル</string>
+    <string name="phoneFilterCounts">%2$s件があなた待ち\u2003%3$s件が作業中\u2003%1$s件がアイドル</string>
     <string name="phoneFilterProject">プロジェクト</string>
     <string name="phoneFilterTitle">フィルタ</string>
     <plurals name="phoneFilterWaitingElsewhere">
@@ -4233,7 +4233,7 @@
     <string name="phoneRecordCardAside">脇に置いています</string>
     <string name="phoneRecordCardClosed">終了</string>
     <string name="phoneRecordCardDecision">判断</string>
-    <string name="phoneRecordCardEnded">%2$s · %1$s</string>
+    <string name="phoneRecordCardEnded">%2$s\u2003%1$s</string>
     <string name="phoneRecordCardNote">お知らせ</string>
     <string name="phoneRecordCardOnStage">ホームに表示中</string>
     <string name="phoneRecordChecks">チェック</string>
@@ -4342,12 +4342,12 @@
         <item quantity="other">残りの%1$s文字は表示されていません。</item>
     </plurals>
     <plurals name="phoneRecordResultLines">
-        <item quantity="other">%1$s行 · %2$s</item>
+        <item quantity="other">%1$s行\u2003%2$s</item>
     </plurals>
     <string name="phoneRecordReview">レビュー</string>
     <string name="phoneRecordRunsOn">実行先</string>
     <string name="phoneRecordShowCardRefused">%1$s はカードを表示できませんでした。</string>
-    <string name="phoneRecordShowEarlier">以前の項目を表示 · %1$s</string>
+    <string name="phoneRecordShowEarlier">以前の項目を表示\u2003%1$s</string>
     <string name="phoneRecordStartChecking">開始したか確認中</string>
     <string name="phoneRecordStartFailed">開始できませんでした。%1$s</string>
     <string name="phoneRecordStartSlow">まだ開始中です。作業を続けられます。</string>
@@ -4358,9 +4358,9 @@
     <string name="phoneRecordWaitDueRead">次回の取得は %1$s の予定でした</string>
     <string name="phoneRecordWaitDueReset">リセットは %1$s の予定でした</string>
     <string name="phoneRecordWaitDueStart">開始は %1$s の予定でした</string>
-    <string name="phoneRecordWaitLabelRecorded">%1$s · %2$s に待機を記録</string>
-    <string name="phoneRecordWaitLine">%2$s · %1$s</string>
-    <string name="phoneRecordWaitLineRecorded">%2$s · %1$s · %3$s に待機を記録</string>
+    <string name="phoneRecordWaitLabelRecorded">%1$s\u2003%2$s に待機を記録</string>
+    <string name="phoneRecordWaitLine">%2$s\u2003%1$s</string>
+    <string name="phoneRecordWaitLineRecorded">%2$s\u2003%1$s\u2003%3$s に待機を記録</string>
     <string name="phoneRecordWaitNextCheckBack">再確認 %1$s</string>
     <string name="phoneRecordWaitNextOther">%1$s %2$s</string>
     <string name="phoneRecordWaitNextRead">次回の取得 %1$s</string>
@@ -4403,7 +4403,7 @@
     <string name="phoneReviewBlocked">ブロック</string>
     <string name="phoneReviewFindings">指摘あり</string>
     <string name="phoneReviewPassed">合格</string>
-    <string name="phoneReviewWithRisk">%2$s · リスク %1$s</string>
+    <string name="phoneReviewWithRisk">%2$s、リスク %1$s</string>
     <string name="phoneRowMoveAlreadyHere">すでにここにあります。並び順は優先度と経過時間で決まるため、このドロップでは何も変わりません。</string>
     <string name="phoneRowMoveAlreadyQueued">すでに自動で開始するよう待機しています。ドラッグで強制的に開始することはできません。</string>
     <string name="phoneRowMoveAlreadyStarted">すでに開始しています。</string>
@@ -4430,21 +4430,21 @@
     <string name="phoneRowMovePartsQueue">作業の実体はパートです。親タスクではなく、パートを待機させてください。</string>
     <string name="phoneRowMovePartsStart">パートはすでに計画されています。親タスクではなく、パートを開始してください。</string>
     <string name="phoneRowMoveQueueAsk">自動で開始しますか？%1$s はすぐに始まる場合があり、プランの利用枠を消費します。</string>
-    <string name="phoneRowMoveQueueAskDetail">すぐに開始する場合あり · 一度だけ確認</string>
-    <string name="phoneRowMoveQueueBlockedDetail">%1$s が終わると自動で開始 · すぐに反映</string>
-    <string name="phoneRowMoveQueueHeldDetail">保留が解けると自動で開始 · すぐに反映</string>
+    <string name="phoneRowMoveQueueAskDetail">すぐに開始する場合あり\u2003一度だけ確認</string>
+    <string name="phoneRowMoveQueueBlockedDetail">%1$s が終わると自動で開始\u2003すぐに反映</string>
+    <string name="phoneRowMoveQueueHeldDetail">保留が解けると自動で開始\u2003すぐに反映</string>
     <string name="phoneRowMoveQueuedBlockedDone">%1$s を「待機中」に移動しました。%2$s が終わると自動で開始します。</string>
     <string name="phoneRowMoveQueuedBlockedText">すぐに待機中にしました。%1$s が終わると自動で開始します。</string>
     <string name="phoneRowMoveQueuedHeldDone">%1$s を「待機中」に移動しました。保留が解けると自動で開始します。</string>
     <string name="phoneRowMoveQueuedHeldText">すぐに待機中にしました。保留が解けると自動で開始します。</string>
-    <string name="phoneRowMoveRowStartDetail">すぐに反映 · 記録の「開始」と同じ</string>
+    <string name="phoneRowMoveRowStartDetail">すぐに反映\u2003記録の「開始」と同じ</string>
     <string name="phoneRowMoveShowCard">カードを表示</string>
     <string name="phoneRowMoveStartAgainAsk">%1$s を再び開始しますか？担当の乗組員が同じ会話で続け、プランの利用枠を消費します。</string>
     <string name="phoneRowMoveStartAsk">%1$s を今すぐ開始しますか？プランの利用枠を消費します。待っている対象は先に改めて確認されます。</string>
-    <string name="phoneRowMoveStartDetail">一度だけ確認 · 記録の「開始」と同じ</string>
+    <string name="phoneRowMoveStartDetail">一度だけ確認\u2003記録の「開始」と同じ</string>
     <string name="phoneRowMoveStartedBacklogDone">%1$s をバックログに移動しました。作業は保持され、「開始」で再開します。</string>
-    <string name="phoneRowMoveStopDetail">ターンを止め、作業は残す · すぐに反映</string>
-    <string name="phoneRowMoveUnqueueDetail">再びあなたの指示を待つ · すぐに反映</string>
+    <string name="phoneRowMoveStopDetail">ターンを止め、作業は残す\u2003すぐに反映</string>
+    <string name="phoneRowMoveUnqueueDetail">再びあなたの指示を待つ\u2003すぐに反映</string>
     <string name="phoneRowMoveWaitingNeedsDecision">タスクが「あなた待ち」に入るのは、判断の準備ができたときだけです。</string>
     <string name="phoneRowMoveWaitsForYou">あなたを待っています。記録を開いてください。移動しても、その待ちには答えられません。</string>
     <string name="phoneSSHKeyStorageFailed">このスマートフォンのキーを読み込むか保存することができませんでした。スマートフォンのロックを解除して、もう一度お試しください。</string>
@@ -4533,7 +4533,7 @@
     <string name="phoneSettingsBackTo">%1$s に戻る</string>
     <string name="phoneSettingsCapabilityFull">%1$s 上のカードに答え、メッセージを送信し、タスクを操作します。</string>
     <string name="phoneSettingsCapabilityRead">カード、アクティビティ、タスクを読み込みます。%1$s</string>
-    <string name="phoneSettingsComputerSummary">%1$s · %2$s</string>
+    <string name="phoneSettingsComputerSummary">%1$s\u2003%2$s</string>
     <string name="phoneSettingsConversationStays">会話は %1$s に残ります。</string>
     <string name="phoneSettingsCrewGrouping">乗組員のアニメーションのまとめ方</string>
     <string name="phoneSettingsCrewGroupingScope">この %1$s でのみ設定されます。コンピューターやほかのデバイスはそれぞれの選択を保ちます。</string>
@@ -4548,7 +4548,7 @@
     <string name="phoneSettingsLanguageOpen">設定で変更</string>
     <string name="phoneSettingsLanguageScope">この %2$s の設定にある Infinitary のページで設定します。%1$s は独自の言語を保ち、乗組員はその言語で書きます。</string>
     <plurals name="phoneSettingsMoreComputers">
-        <item quantity="other">%2$s · ほかに %1$s 台のコンピューター</item>
+        <item quantity="other">%2$s\u2003ほかに %1$s 台のコンピューター</item>
     </plurals>
     <string name="phoneSettingsNotifications">通知</string>
     <string name="phoneSettingsNotificationsNeedPlay">オフ：通知には Google Play 開発者サービスが必要ですが、この %1$s にはありません。</string>
@@ -4675,7 +4675,7 @@
     <string name="phoneTakeOverUnreachable">このスマートフォンからも連絡がつきません。</string>
     <string name="phoneTaskChangeRefused">%1$s はこの変更を行えませんでした。</string>
     <string name="phoneTaskFactsAnswerReady">回答の準備完了</string>
-    <string name="phoneTaskFactsAnswerReadyWaiting">回答の準備完了 · %1$s待機中</string>
+    <string name="phoneTaskFactsAnswerReadyWaiting">回答の準備完了、%1$s待機中</string>
     <string name="phoneTaskFactsAwayConnecting">接続中：%1$s</string>
     <string name="phoneTaskFactsAwayNoNewWork">新しい作業を受け付けていません：%1$s</string>
     <string name="phoneTaskFactsAwayOutOfReach">連絡がつきません：%1$s</string>
@@ -4720,7 +4720,7 @@
     <string name="phoneTaskFactsProviderStuck">プロバイダーで停滞中</string>
     <string name="phoneTaskFactsReasoningCapped">このモデルで可能な最大の推論レベルです。</string>
     <string name="phoneTaskFactsReasoningQuick">慎重さが「クイック」のため、推論を1段階下げています。</string>
-    <string name="phoneTaskFactsStartedInBacklog">開始済み · 作業は「開始」を待っています</string>
+    <string name="phoneTaskFactsStartedInBacklog">開始済み。作業は「開始」を待っています</string>
     <string name="phoneTaskFactsStartsOnStart">「開始」を押すと開始</string>
     <string name="phoneTaskFactsStartsWhenReady">準備ができると自動で開始</string>
     <string name="phoneTaskFactsStatusBacklog">バックログ</string>
@@ -5045,7 +5045,7 @@
     <string name="projectsSetupWorkLead">「開始」をクリックすると %1$s がプロジェクトに追加され、乗組員が作業を始めます。「開始」をクリックするまで、何も変更されません。</string>
     <string name="projectsSetupWorkLeadInto">「開始」をクリックするとリポジトリ %2$s が %3$s（キー %1$s）に追加され、乗組員が作業を始めます。「開始」をクリックするまで、何も変更されません。</string>
     <string name="projectsSetupWorkStart">開始</string>
-    <string name="projectsSetupWorkSuggested">提案された設定 · %3$s · %1$s · %2$s</string>
+    <string name="projectsSetupWorkSuggested">提案された設定\u2003%3$s\u2003%1$s\u2003%2$s</string>
     <string name="projectsSetupWorkTitleClone">%1$s のクローンで「%2$s」を始めますか？</string>
     <string name="projectsSetupWorkTitleFolder">%1$s で「%2$s」を始めますか？</string>
     <string name="projectsSetupWorkTitleNew">新しいプロジェクトで「%1$s」を始めますか？</string>
@@ -5665,7 +5665,7 @@
     <string name="recordNoteTaskUpdated">更新：%1$s</string>
     <string name="recordNoteTaskValidation">実地検証：%1$s</string>
     <string name="recordNoteTaskValidationAnswered">あなたが実地検証の依頼に回答しました</string>
-    <string name="recordNoteTaskValidationConsent">実地検証：%2$s · %1$s</string>
+    <string name="recordNoteTaskValidationConsent">実地検証：%2$s\u2003%1$s</string>
     <string name="recordNoteTaskValidationDecision">判断</string>
     <string name="recordNoteTaskValidationEffectState">効果の状態</string>
     <string name="recordNoteTaskValidationPlan">計画</string>
@@ -5738,7 +5738,7 @@
     <string name="recordReviewSameFilesHere">このバージョンと同じファイル</string>
     <string name="recordShowCard">カードを表示</string>
     <plurals name="recordShowEarlier">
-        <item quantity="other">以前の項目を表示 · %1$s</item>
+        <item quantity="other">以前の項目を表示\u2003%1$s</item>
     </plurals>
     <string name="recordSourceGone">この過去の出典はもう利用できません。</string>
     <string name="recordStart">開始</string>
@@ -5768,7 +5768,7 @@
     <string name="recordToldCrewmate">乗組員に伝えました：%1$s</string>
     <string name="recordToldCrewmateSomething">乗組員に何かを伝えました。</string>
     <string name="recordTryAgain">もう一度試す</string>
-    <string name="recordUndated">日付なし · %1$s</string>
+    <string name="recordUndated">日付なし\u2003%1$s</string>
     <string name="recordUnlinkedBlockedBy">「%1$s」の待ちを解除</string>
     <string name="recordUnlinkedDiscoveredFrom">「%1$s」はフォローアップではなくなりました</string>
     <string name="recordUnlinkedRelated">「%1$s」との関連を解除</string>
@@ -5776,7 +5776,7 @@
     <string name="recordUnreadable">この記録を読み取れませんでした。</string>
     <string name="recordUseConcept">概念</string>
     <string name="recordUseCurrentRevision">改訂%1$sを使用（現在の改訂）</string>
-    <string name="recordUseEarlierRevision">改訂%2$sを使用 · 現在は改訂%1$s</string>
+    <string name="recordUseEarlierRevision">改訂%2$sを使用、現在は改訂%1$s</string>
     <string name="recordUseFinding">知見</string>
     <string name="recordUseRetired">その後廃止</string>
     <plurals name="recordUsesMore">
@@ -6141,7 +6141,7 @@
         <item quantity="other">%1$s件のアカウント</item>
     </plurals>
     <plurals name="settingsAccountsWaiting">
-        <item quantity="other">%1$s · %2$s件はサインインが必要</item>
+        <item quantity="other">%1$s\u2003%2$s件はサインインが必要</item>
     </plurals>
     <string name="settingsAddProjectAccount">アカウント</string>
     <string name="settingsAddProjectAccountAutomatic">開けるアカウント</string>
@@ -6175,7 +6175,7 @@
     <string name="settingsAddProjectOrPasteLink">または %1$s のリンクを貼り付け</string>
     <string name="settingsAddProjectOtherHost">ほかのホストについては、一等航海士に頼んでください。</string>
     <string name="settingsAddProjectPasteLink">%1$s のリンクを貼り付け</string>
-    <string name="settingsAddProjectPrivate">· 非公開</string>
+    <string name="settingsAddProjectPrivate">非公開</string>
     <string name="settingsAddProjectReading">リポジトリを読み込み中...</string>
     <string name="settingsAddProjectSignIn">%1$s にサインイン</string>
     <string name="settingsAddProjectSomeAccountsUnconfirmed">%2$s を追加しました。%1$s のアクセスを確認できませんでした。設定 → インテリジェンスで使用先を確認してください。</string>
@@ -6321,18 +6321,18 @@
     <string name="settingsAutomationInsertScheduledTime">予定時刻</string>
     <string name="settingsAutomationInsertTimeZone">タイムゾーン</string>
     <string name="settingsAutomationKeptCheck">確認</string>
-    <string name="settingsAutomationKeptCheckUnfinished">確認が終わりませんでした · %1$s</string>
+    <string name="settingsAutomationKeptCheckUnfinished">確認が終わりませんでした\u2003%1$s</string>
     <string name="settingsAutomationKeptDescription">あなたの依頼で乗組員が設定し、タスクが閉じたあとや別のコンピューターへ移ったあとも動き続けるジョブです。Infinitary を閉じていても、そのコンピューター上で動きます。</string>
     <string name="settingsAutomationKeptForget">忘れる（%1$s ではまだ動いている可能性があります）</string>
-    <string name="settingsAutomationKeptFrom">%2$s · %1$s · %3$s で設定</string>
+    <string name="settingsAutomationKeptFrom">%2$s\u2003%1$s\u2003%3$s で設定</string>
     <string name="settingsAutomationKeptList">継続中のジョブ</string>
-    <string name="settingsAutomationKeptNotRunning">停止中 · %1$s に確認</string>
-    <string name="settingsAutomationKeptOutOfReach">%1$s と連絡がつきませんでした · %2$s</string>
+    <string name="settingsAutomationKeptNotRunning">停止中\u2003%1$s に確認</string>
+    <string name="settingsAutomationKeptOutOfReach">%1$s と連絡がつきませんでした\u2003%2$s</string>
     <string name="settingsAutomationKeptRemove">削除</string>
     <string name="settingsAutomationKeptRemoveAsk">削除すると、乗組員が記録した削除コマンドを %1$s で実行します。</string>
     <string name="settingsAutomationKeptRemoveForGood">完全に削除</string>
-    <string name="settingsAutomationKeptRemoveUnfinished">削除が終わらなかったため、ジョブは一覧に残っています · %1$s</string>
-    <string name="settingsAutomationKeptRunning">動作中 · %1$s に確認</string>
+    <string name="settingsAutomationKeptRemoveUnfinished">削除が終わらなかったため、ジョブは一覧に残っています\u2003%1$s</string>
+    <string name="settingsAutomationKeptRunning">動作中\u2003%1$s に確認</string>
     <string name="settingsAutomationKeptTitle">継続中のジョブ</string>
     <string name="settingsAutomationKeptUnreadable">継続中のジョブを今は読み込めません。</string>
     <string name="settingsAutomationKindDaily">毎日</string>
@@ -6370,8 +6370,8 @@
     <string name="settingsAutomationNoteRetrying">一等航海士がまだ受け取れませんでした。もう一度試しています。</string>
     <string name="settingsAutomationNoteWaiting">一等航海士はまだ対応していません。</string>
     <string name="settingsAutomationNotes">メモ</string>
-    <string name="settingsAutomationNotesByCrew">第 %2$s 版 · %1$s · 乗組員が作成</string>
-    <string name="settingsAutomationNotesByYou">第 %2$s 版 · %1$s · あなた</string>
+    <string name="settingsAutomationNotesByCrew">第 %2$s 版\u2003%1$s\u2003乗組員が作成</string>
+    <string name="settingsAutomationNotesByYou">第 %2$s 版\u2003%1$s\u2003あなた</string>
     <string name="settingsAutomationNotesClear">メモを消去</string>
     <string name="settingsAutomationNotesCount">%1$s / %2$s 文字</string>
     <string name="settingsAutomationNotesEarlier">以前の版</string>
@@ -6459,7 +6459,7 @@
     <string name="settingsAutomationWritePrompt">一等航海士に伝える内容を書いてください。</string>
     <string name="settingsAutomationZoneNote">このコンピューターがどこにあっても、選んだタイムゾーンのこの時刻に実行します。自動化は Infinitary が開いていてコンピューターがスリープしていない間だけ実行されます。その間に逃した実行は、復帰時に1回行われます。</string>
     <string name="settingsAutomationZoneNoteThere">選んだタイムゾーンのこの時刻に実行します。自動化は %1$s で、そこで Infinitary が開いていてスリープしていない間だけ実行されます。その間に逃した実行は、復帰時に1回行われます。</string>
-    <string name="settingsAutomationZoneThisComputer">%1$s · このコンピューター</string>
+    <string name="settingsAutomationZoneThisComputer">%1$s\u2003このコンピューター</string>
     <string name="settingsBudgetAllFree">この接続のモデルはすべて「無料」なので、予算で数えるものがありません。</string>
     <string name="settingsBudgetAmount">米ドル</string>
     <string name="settingsBudgetAmountWrong">25 や 12.50 のように米ドルで金額を入力してください。</string>
@@ -6506,7 +6506,7 @@
     <string name="settingsCommandStopping">停止中...</string>
     <string name="settingsControllingAway">%1$s と連絡がつかないため、そちらで削除するまで、このコンピューターはそちらの一覧に残ります。</string>
     <string name="settingsControllingCarriedOn">%1$s はこのコンピューターを 1 行にまとめました。作業を実行している行です。このウインドウはその行で続けるので、ここでは何も変わりません。</string>
-    <string name="settingsControllingJoined">%2$s に参加 · %1$s</string>
+    <string name="settingsControllingJoined">%2$s に参加\u2003%1$s</string>
     <string name="settingsControllingLabel">操作中</string>
     <string name="settingsControllingLeave">%1$s から離脱しますか？このコンピューターはそれを操作しなくなります。</string>
     <string name="settingsControllingLeaveButton">離脱</string>
@@ -6621,20 +6621,20 @@
     <string name="settingsDecisionsAnswerUnsure">判断できず</string>
     <string name="settingsDecisionsAnswerUsualPick">いつもの選択</string>
     <string name="settingsDecisionsAnswerWith">%1$s で判断に応答</string>
-    <string name="settingsDecisionsAuto">自動 · レベル内で最も安いモデル</string>
+    <string name="settingsDecisionsAuto">自動、レベル内で最も安いモデル</string>
     <string name="settingsDecisionsAutoName">自動</string>
     <string name="settingsDecisionsAutoNote">レベル内で最も安いモデルが答えます</string>
     <string name="settingsDecisionsCannotAnswer">Infinitary の質問に答えられません</string>
-    <string name="settingsDecisionsCheckBusy">%1$s は現在混み合っています · 変更なし</string>
-    <string name="settingsDecisionsCheckNoCredit">%1$s アカウントのクレジットが残っていません · 変更なし</string>
-    <string name="settingsDecisionsCheckRateLimited">%1$s が現在リクエストを制限しています · 変更なし</string>
-    <string name="settingsDecisionsCheckRefused">%1$s は Infinitary の質問に答えられません · 変更なし</string>
-    <string name="settingsDecisionsCheckSignIn">%1$s がサインインを拒否しました · 変更なし</string>
-    <string name="settingsDecisionsCheckTimeout">%1$s が時間内に答えませんでした · 変更なし</string>
-    <string name="settingsDecisionsCheckUnreachable">%1$s に接続できませんでした · 変更なし</string>
+    <string name="settingsDecisionsCheckBusy">%1$s は現在混み合っています。変更なし。</string>
+    <string name="settingsDecisionsCheckNoCredit">%1$s アカウントのクレジットが残っていません。変更なし。</string>
+    <string name="settingsDecisionsCheckRateLimited">%1$s が現在リクエストを制限しています。変更なし。</string>
+    <string name="settingsDecisionsCheckRefused">%1$s は Infinitary の質問に答えられません。変更なし。</string>
+    <string name="settingsDecisionsCheckSignIn">%1$s がサインインを拒否しました。変更なし。</string>
+    <string name="settingsDecisionsCheckTimeout">%1$s が時間内に答えませんでした。変更なし。</string>
+    <string name="settingsDecisionsCheckUnreachable">%1$s に接続できませんでした。変更なし。</string>
     <string name="settingsDecisionsChecking">%1$s にテスト用の質問を1つ送信中</string>
-    <string name="settingsDecisionsChosenFallback">選んだモデルを利用できません · レベル内で最も安いモデルを使用中</string>
-    <string name="settingsDecisionsChosenHeld">選んだモデルを利用できません · 判断に応答がありません</string>
+    <string name="settingsDecisionsChosenFallback">選んだモデルを利用できません、レベル内で最も安いモデルを使用中</string>
+    <string name="settingsDecisionsChosenHeld">選んだモデルを利用できません、判断に応答がありません</string>
     <string name="settingsDecisionsConnect">%1$s を接続</string>
     <string name="settingsDecisionsDisclosureChoice">あなたの選択</string>
     <string name="settingsDecisionsDisclosureCost">費用</string>
@@ -6649,15 +6649,15 @@
     <string name="settingsDecisionsKeyPlaceholder">%1$s のキー</string>
     <string name="settingsDecisionsKeySaving">キーを保管しています…</string>
     <string name="settingsDecisionsKeysFrom">キーは %1$s で取得できます</string>
-    <string name="settingsDecisionsLastAnswerSaid">前回の応答 · %3$s：%1$s · %2$sトークン</string>
-    <string name="settingsDecisionsLastAnswerTokens">前回の応答 · %1$sトークン</string>
-    <string name="settingsDecisionsLastAnswerUse">前回の応答 · %2$s · %1$sトークン</string>
-    <string name="settingsDecisionsLineNative">%1$s · %2$s · オン</string>
+    <string name="settingsDecisionsLastAnswerSaid">前回の応答\u2003%3$s：%1$s\u2003%2$sトークン</string>
+    <string name="settingsDecisionsLastAnswerTokens">前回の応答\u2003%1$sトークン</string>
+    <string name="settingsDecisionsLastAnswerUse">前回の応答\u2003%2$s\u2003%1$sトークン</string>
+    <string name="settingsDecisionsLineNative">%1$s\u2003%2$s\u2003オン</string>
     <string name="settingsDecisionsLiveVoiceKeyApart">ライブ音声の Gemini キーは別に保管されます。判断ではここで追加したキーだけを使います</string>
     <plurals name="settingsDecisionsModelCount">
         <item quantity="other">判断用モデル %1$s 個</item>
     </plurals>
-    <string name="settingsDecisionsModelPrice">%1$s · 入力100万トークンあたり $%2$s</string>
+    <string name="settingsDecisionsModelPrice">%1$s\u2003入力100万トークンあたり $%2$s</string>
     <string name="settingsDecisionsNativeAbout">あなた自身の %1$s キーで答えます</string>
     <string name="settingsDecisionsNeedKey">判断用にシークレットに保管した %1$s API キーが必要です</string>
     <string name="settingsDecisionsNeedSignIn">%1$s のサインインが必要です</string>
@@ -6672,7 +6672,7 @@
     <string name="settingsDecisionsReplaceKey">%1$s キーを置き換える</string>
     <string name="settingsDecisionsSpecificName">特定のモデル</string>
     <string name="settingsDecisionsSpecificNote">レベル内のモデルのひとつ</string>
-    <string name="settingsDecisionsSpecificPicked">%1$s · レベル内のモデルのひとつ</string>
+    <string name="settingsDecisionsSpecificPicked">%1$s、レベル内のモデルのひとつ</string>
     <string name="settingsDecisionsStateKeyKept">キーを保管済み</string>
     <string name="settingsDecisionsStateKeyRejected">キーが拒否されました</string>
     <string name="settingsDecisionsStateLocked">未接続</string>
@@ -6689,11 +6689,11 @@
     <string name="settingsDecisionsUsesNeedsApproval">オンにすると、%1$s について一度だけ承認を求めます。</string>
     <string name="settingsDecisionsUsesTurnOn">オンにする</string>
     <string name="settingsDecisionsUsesTurnOnNamed">%1$s をオンにする</string>
-    <string name="settingsDecisionsWaitsApproval">あなたが選んだのは %1$s · オンにするまでレベル内で最も安いモデルが答えます</string>
-    <string name="settingsDecisionsWaitsKey">あなたが選んだのは %1$s · キーを追加するまでレベル内で最も安いモデルが答えます</string>
-    <string name="settingsDecisionsWaitsKeyRejected">あなたが選んだのは %1$s · キーを差し替えるまでレベル内で最も安いモデルが答えます</string>
-    <string name="settingsDecisionsWaitsListed">あなたが選んだのは %1$s · %2$s がまた載せるまでレベル内で最も安いモデルが答えます</string>
-    <string name="settingsDecisionsWaitsSignIn">あなたが選んだのは %1$s · %2$s にサインインするまでレベル内で最も安いモデルが答えます</string>
+    <string name="settingsDecisionsWaitsApproval">あなたが選んだのは %1$s。オンにするまでレベル内で最も安いモデルが答えます。</string>
+    <string name="settingsDecisionsWaitsKey">あなたが選んだのは %1$s。キーを追加するまでレベル内で最も安いモデルが答えます。</string>
+    <string name="settingsDecisionsWaitsKeyRejected">あなたが選んだのは %1$s。キーを差し替えるまでレベル内で最も安いモデルが答えます。</string>
+    <string name="settingsDecisionsWaitsListed">あなたが選んだのは %1$s。%2$s がまた載せるまでレベル内で最も安いモデルが答えます。</string>
+    <string name="settingsDecisionsWaitsSignIn">あなたが選んだのは %1$s。%2$s にサインインするまでレベル内で最も安いモデルが答えます。</string>
     <string name="settingsDecisionsWhyNoModels">%1$s は今、あなたのサインインで使える判断用モデルを載せていません。</string>
     <string name="settingsDecisionsWhyPaused">%1$s のサインインは「インテリジェンス」でオフになっています。</string>
     <string name="settingsDecisionsWhySignedOut">%1$s のサインインはサインアウトされています。「インテリジェンス」でもう一度サインインしてください。</string>
@@ -6748,7 +6748,7 @@
     <string name="settingsDevicesAddedRemoveFailed">そのアドレスを削除できませんでした。もう一度お試しください。</string>
     <string name="settingsDevicesAddedRemoveNamed">%1$s を削除</string>
     <string name="settingsDevicesAddedSay">デバイスは %1$s のアドレスの後にこれらを試します。%1$s はこれらで待ち受けません。それぞれ、転送したポートなどの中継を通じて届きます。</string>
-    <string name="settingsDevicesAddingDetail">コンピューター · %1$s</string>
+    <string name="settingsDevicesAddingDetail">コンピューター\u2003%1$s</string>
     <string name="settingsDevicesAddressAddSay">SSH で接続するときのアドレスです。%1$s</string>
     <string name="settingsDevicesAddressAddSayAs">%2$s として SSH で接続するときのアドレスです。%1$s</string>
     <string name="settingsDevicesAddressChange">変更</string>
@@ -6844,7 +6844,7 @@
     <string name="settingsDevicesMapLive">接続済み</string>
     <string name="settingsDevicesMapMode">マップ</string>
     <string name="settingsDevicesMapNext">次へ</string>
-    <string name="settingsDevicesMapNoNewWork">接続済み・新規作業は不可</string>
+    <string name="settingsDevicesMapNoNewWork">接続済み、新規作業は不可</string>
     <string name="settingsDevicesMapNoTailscale">Tailscaleなし</string>
     <string name="settingsDevicesMapPage">%2$s ページ中 %1$s ページ目</string>
     <string name="settingsDevicesMapPrevious">前へ</string>
@@ -6855,7 +6855,7 @@
     <string name="settingsDevicesMapTrying">接続を試行中</string>
     <string name="settingsDevicesMapUpdating">更新中</string>
     <string name="settingsDevicesMapWaitingForWork">作業からの応答待ち</string>
-    <string name="settingsDevicesMapWorkNotReady">ウインドウ接続済み・作業の準備中</string>
+    <string name="settingsDevicesMapWorkNotReady">ウインドウ接続済み、作業の準備中</string>
     <string name="settingsDevicesMatch">合わせる</string>
     <string name="settingsDevicesMatchNamed">%1$s をこのコンピュータに合わせる</string>
     <string name="settingsDevicesMoveCancel">移動をキャンセル</string>
@@ -6902,7 +6902,7 @@
     <string name="settingsDevicesNoSignIns">サインインはまだありません</string>
     <string name="settingsDevicesOtherAddress">その他のアドレス</string>
     <string name="settingsDevicesOwnNamePart">本来の名前 %1$s</string>
-    <string name="settingsDevicesPanelCommandLabel">新しいコマンド · 別のコンピューター</string>
+    <string name="settingsDevicesPanelCommandLabel">新しいコマンド\u2003別のコンピューター</string>
     <string name="settingsDevicesPanelCommandNetwork">このコンピューターから Infinitary を取得するため、両方が同じネットワークにある必要があります。</string>
     <string name="settingsDevicesPanelCommandRun">相手のコンピューターの「ターミナル」で、作業を実行するユーザーとして一度だけ実行してください。</string>
     <string name="settingsDevicesPanelControlOnly">一等航海士を操作でき、作業は引き受けないコンピューターを追加します。</string>
@@ -6914,11 +6914,11 @@
     <string name="settingsDevicesPanelPhoneAppStore">iPhone・iPad 版の Infinitary は App Store で入手できます。</string>
     <string name="settingsDevicesPanelPhoneGooglePlay">Android スマートフォン版の Infinitary は Google Play で入手できます。</string>
     <string name="settingsDevicesPanelPhoneHaveApp">アプリを入手済み</string>
-    <string name="settingsDevicesPanelPhoneLabel">新しいリンク · スマートフォン</string>
+    <string name="settingsDevicesPanelPhoneLabel">新しいリンク\u2003スマートフォン</string>
     <string name="settingsDevicesPanelPhoneStepApp">アプリを入手</string>
     <string name="settingsDevicesPanelPhoneStepJoin">接続</string>
     <string name="settingsDevicesPanelPhoneSteps">スマートフォンを追加する手順</string>
-    <string name="settingsDevicesPanelUserCommandLabel">新しいコマンド · 別のユーザーとして実行</string>
+    <string name="settingsDevicesPanelUserCommandLabel">新しいコマンド\u2003別のユーザーとして実行</string>
     <string name="settingsDevicesPanelUserCommandLogIn">作業を実行するユーザーでログインし、「ターミナル」でこれを一度だけ実行してください。</string>
     <string name="settingsDevicesPanelUserCommandLogInWindows">作業を実行するユーザーで Windows にサインインし、そこで Infinitary をインストールしてから、PowerShell でこれを一度だけ実行してください。</string>
     <string name="settingsDevicesPanelUserCommandSwitchBack">参加したと表示されたら、元のユーザーに戻ってください。</string>
@@ -7017,7 +7017,7 @@
     <string name="settingsDevicesStandbyAway">%1$s 時点のコピー</string>
     <string name="settingsDevicesStandbyAwayNone">まだコピーはありません</string>
     <plurals name="settingsDevicesStandbyCatchingUp">
-        <item quantity="other">コピーを同期中 · 変更%1$s件</item>
+        <item quantity="other">コピーを同期中\u2003変更%1$s件</item>
     </plurals>
     <string name="settingsDevicesStandbyClose">閉じる</string>
     <string name="settingsDevicesStandbyCopying">一等航海士の完全なコピーを作成しています</string>
@@ -7118,7 +7118,7 @@
     <string name="settingsDevicesWorkOtherHome">作業を開始できません。%1$s はすでに別の一等航海士の作業を実行しています。</string>
     <string name="settingsDevicesWorkRemovalUnfinished">まだ作業を開始できません。%1$s で以前の削除が完了していません。</string>
     <string name="settingsDevicesWorkStarting">%1$s の作業を開始しています。</string>
-    <string name="settingsDevicesWorksOnce">1回だけ有効 · 残り %1$s</string>
+    <string name="settingsDevicesWorksOnce">1回だけ有効\u2003残り %1$s</string>
     <string name="settingsFirstMatesLabel">一等航海士</string>
     <string name="settingsFirstMatesListedAsWork">%1$s はこのコンピュータを作業を実行するものとして記載していますが、ここでは何も実行されません</string>
     <string name="settingsFirstMatesRunsWork">このコンピューターがその作業を引き受けています</string>
@@ -7184,10 +7184,10 @@
     <string name="settingsForgeSignInTo">%1$s にサインイン</string>
     <string name="settingsForgeSignOut">サインアウト</string>
     <string name="settingsForgeSignedIn">サインイン済み</string>
-    <string name="settingsForgeSignedInChecking">サインイン済み · 確認中</string>
-    <string name="settingsForgeSignedInUnreachable">サインイン済み · %1$s に接続できませんでした</string>
+    <string name="settingsForgeSignedInChecking">サインイン済み、確認中</string>
+    <string name="settingsForgeSignedInUnreachable">サインイン済み、%1$s に接続できませんでした</string>
     <string name="settingsForgeStarting">開始中...</string>
-    <string name="settingsForgeThisMacRole">このコンピューター · プルリクエストの作成、チェック、マージ</string>
+    <string name="settingsForgeThisMacRole">このコンピューター\u2003プルリクエストの作成、チェック、マージ</string>
     <string name="settingsForgeTryAgain">再試行</string>
     <string name="settingsForgeUnreachable">%1$s に接続できませんでした - もう一度お試しください。</string>
     <string name="settingsGeneralCustomApi">カスタム API</string>
@@ -7331,7 +7331,7 @@
     <string name="settingsHooksCallsWrite">新しいファイル</string>
     <string name="settingsHooksChangedNote">このフックは、オンにした後で変更されました。もう一度オンにするまでは、下に示す承認済みのコピーが引き続き実行されます。</string>
     <string name="settingsHooksDescription">乗組員の呼び出しの前後に、自分の Claude Code フックをどのモデルでも実行します。フックは呼び出しを止めたり、その結果を失敗にしたりできます。下でフックをオンにするまで、何も実行されません。</string>
-    <string name="settingsHooksFile">%2$s · %1$s</string>
+    <string name="settingsHooksFile">%2$s\u2003%1$s</string>
     <string name="settingsHooksFileNotText">このファイルはテキストではありません。</string>
     <string name="settingsHooksFileUnreadable">このファイルを読めませんでした。</string>
     <string name="settingsHooksFoundIn">%2$s（%1$s）</string>
@@ -7563,14 +7563,14 @@
     <string name="settingsKeyboardOwnJobTab">Tab はコントロール間の移動に使われ、その役割は変えられません</string>
     <string name="settingsKeyboardPlaceMainMessage">メインのメッセージ欄</string>
     <string name="settingsKeyboardPlaceMessageField">メインのメッセージ欄とカードの返信</string>
-    <string name="settingsKeyboardPlacePanel">%1$s · ウインドウのどこでも</string>
+    <string name="settingsKeyboardPlacePanel">%1$s\u2003ウインドウのどこでも</string>
     <string name="settingsKeyboardPlaceWindow">ウインドウのどこでも</string>
     <string name="settingsKeyboardPrefix">プレフィックス</string>
     <string name="settingsKeyboardPrefixAlone">%1$s がプレフィックスです。続くキーを押してください</string>
     <string name="settingsKeyboardPrefixCancel">キャンセル</string>
     <string name="settingsKeyboardPrefixDescription">すべての Tmux キーの最初に押すキーです。たとえば %1$s のあとに N で次のカードへ移ります。入力中も含め、どこでも使えます。ここで変更すると、このキーで始まるすべてのキーが変わります。</string>
     <string name="settingsKeyboardPrefixFree">すべての Tmux キーがこのキーで始まります。</string>
-    <string name="settingsKeyboardPrefixKeys">Enter で保存 · Esc でキャンセル</string>
+    <string name="settingsKeyboardPrefixKeys">Enter で保存\u2003Esc でキャンセル</string>
     <string name="settingsKeyboardPrefixPress">すべての Tmux キーの最初に押したいキーを押してください。</string>
     <string name="settingsKeyboardPrefixRecord">記録</string>
     <string name="settingsKeyboardPrefixRecordLabel">プレフィックスのキーを記録</string>
@@ -7585,8 +7585,8 @@
     <string name="settingsKeyboardPress">使いたいキーを押してください。</string>
     <string name="settingsKeyboardRecord">記録</string>
     <string name="settingsKeyboardRecordLabel">%1$s のキーを記録</string>
-    <string name="settingsKeyboardRecorderKeys">Enter で保存 · %1$s でほかのキーに追加 · Esc でキャンセル</string>
-    <string name="settingsKeyboardRecorderKeysSecond">Enter で保存 · %1$s でほかのキーに追加 · Esc でキャンセル · 続けて別のキーを押すと2つのキーの連続になります</string>
+    <string name="settingsKeyboardRecorderKeys">Enter で保存\u2003%1$s でほかのキーに追加\u2003Esc でキャンセル</string>
+    <string name="settingsKeyboardRecorderKeysSecond">Enter で保存\u2003%1$s でほかのキーに追加\u2003Esc でキャンセル\u2003続けて別のキーを押すと2つのキーの連続になります</string>
     <string name="settingsKeyboardRecordingLabel">%1$s のキーを記録中</string>
     <string name="settingsKeyboardRecordingWait">記録中…</string>
     <string name="settingsKeyboardRefusalAccent">このキーはアクセントの入力を始めるため、ショートカットにできません</string>
@@ -7642,7 +7642,7 @@
     <string name="settingsLevelsAlwaysUseLabel">%1$s を優先して試す</string>
     <string name="settingsLevelsAlwaysUseNote">タスクにモデルを指定しない場合、Infinitary はレベルで選ぶ前に固定したモデルを試します。</string>
     <string name="settingsLevelsBoardHint">モデルを別のレベルへドラッグすると移動します。%1$s を押しながらドロップすると両方で使えます。モデルを選んでレベルを選ぶこともできます。</string>
-    <string name="settingsLevelsDefaultReasoning">標準の推論 · %1$s</string>
+    <string name="settingsLevelsDefaultReasoning">標準の推論\u2003%1$s</string>
     <string name="settingsLevelsDropAlready">すでに%1$sを担当</string>
     <string name="settingsLevelsDropAlso">%1$sにも使う</string>
     <string name="settingsLevelsDropMove">%1$sに移動</string>
@@ -7684,17 +7684,17 @@
     <string name="settingsLevelsTurnOffLabel">%1$s の固定を解除</string>
     <string name="settingsLevelsUsedAt">%1$sを担当します。</string>
     <string name="settingsLevelsUsedNone">未使用です。単独で選ばれることはありません。</string>
-    <string name="settingsLiveVoiceAbout">%1$s · %2$s</string>
+    <string name="settingsLiveVoiceAbout">%1$s\u2003%2$s</string>
     <string name="settingsLiveVoiceAddKey">Gemini キーを追加</string>
     <string name="settingsLiveVoiceCallsOff">通話オフ</string>
     <string name="settingsLiveVoiceCallsOffNote">声を選ぶまで、通話ボタンは何もしません</string>
     <string name="settingsLiveVoiceCannotCall">通話できません</string>
-    <string name="settingsLiveVoiceCheckLimited">%1$s は現在制限されています · 変更なし</string>
-    <string name="settingsLiveVoiceCheckNetwork">%1$s に接続できませんでした · 変更なし</string>
-    <string name="settingsLiveVoiceCheckNoAccount">現在 %1$s に届くサインインがありません · 変更なし</string>
-    <string name="settingsLiveVoiceCheckRefused">%1$s はテスト通話に応答しましたが、話すことも操作することもありませんでした · 通話できません</string>
-    <string name="settingsLiveVoiceCheckSignIn">%1$s がサインインを拒否しました · 変更なし</string>
-    <string name="settingsLiveVoiceCheckTimeout">%1$s がテスト通話に時間内に応答しませんでした · 変更なし</string>
+    <string name="settingsLiveVoiceCheckLimited">%1$s は現在制限されています。変更なし。</string>
+    <string name="settingsLiveVoiceCheckNetwork">%1$s に接続できませんでした。変更なし。</string>
+    <string name="settingsLiveVoiceCheckNoAccount">現在 %1$s に届くサインインがありません。変更なし。</string>
+    <string name="settingsLiveVoiceCheckRefused">%1$s はテスト通話に応答しましたが、話すことも操作することもありませんでした。通話できません。</string>
+    <string name="settingsLiveVoiceCheckSignIn">%1$s がサインインを拒否しました。変更なし。</string>
+    <string name="settingsLiveVoiceCheckTimeout">%1$s がテスト通話に時間内に応答しませんでした。変更なし。</string>
     <string name="settingsLiveVoiceChecking">%1$s と短いテスト通話中</string>
     <string name="settingsLiveVoiceChoice">いつでも別のモデルを選ぶか、通話をオフにできます。今の短いテスト通話1回を除き、通話を始めるまで何も送信されません。</string>
     <string name="settingsLiveVoiceCostBedrock">通話中はずっと、Amazon が AWS アカウントに各通話の料金を請求します。</string>
@@ -7711,11 +7711,11 @@
     <string name="settingsLiveVoiceKeyNotKept">シークレットが今キーを保管できませんでした。設定 → シークレットを開いてから、もう一度キーを追加してください。</string>
     <string name="settingsLiveVoiceKeyNote">Infinitary はキーをシークレットに保管し、Google にだけ送信します。ライブモデルの一覧を取得し、各通話を開くためです。</string>
     <string name="settingsLiveVoiceKeyPlaceholder">Gemini API キー</string>
-    <string name="settingsLiveVoiceKeyRejected">Google が Gemini キーを拒否しました · Gemini モデルを一覧するにはキーを置き換えてください</string>
+    <string name="settingsLiveVoiceKeyRejected">Google が Gemini キーを拒否しました。Gemini モデルを一覧するにはキーを置き換えてください。</string>
     <string name="settingsLiveVoiceKeySave">キーを保管</string>
     <string name="settingsLiveVoiceKeyTitle">ライブ音声用の Gemini キーを追加</string>
     <string name="settingsLiveVoiceKeysFrom">キーは %1$s で取得できます</string>
-    <string name="settingsLiveVoiceLine">%1$s · %2$s</string>
+    <string name="settingsLiveVoiceLine">%1$s\u2003%2$s</string>
     <string name="settingsLiveVoiceMovesAnswers">カードを移動して答えます。クリック待ちのボタンはクリックのままです</string>
     <string name="settingsLiveVoiceMovesFull">カードを移動して答え、クリック待ちのボタンも声で確定します</string>
     <string name="settingsLiveVoiceMovesTalks">話すだけです。操作は一等航海士が行います</string>
@@ -7725,7 +7725,7 @@
     <string name="settingsLiveVoiceNeedOpenai">%1$s への接続として保存した OpenAI API キーが必要です</string>
     <string name="settingsLiveVoiceNeedOpenrouter">OpenRouter のサインインが必要です</string>
     <string name="settingsLiveVoicePickFailed">%1$s を選べませんでした。もう一度お試しください。</string>
-    <string name="settingsLiveVoicePickGone">選択中の声 · サインインまたはキーがなくなりました</string>
+    <string name="settingsLiveVoicePickGone">選択中の声、サインインまたはキーがなくなりました</string>
     <string name="settingsLiveVoicePriceBedrock">Amazon が AWS アカウントに請求します</string>
     <string name="settingsLiveVoicePriceGemini">Google が Gemini キーのアカウントに請求します</string>
     <string name="settingsLiveVoicePriceGrok">Grok サブスクリプションの利用枠を使います</string>
@@ -7742,7 +7742,7 @@
     <string name="settingsLiveVoiceThrough">%2$s 経由の %1$s</string>
     <string name="settingsLiveVoiceTurnOn">オンにする</string>
     <string name="settingsLiveVoiceTurnOnTitle">%1$s で話す</string>
-    <string name="settingsLiveVoiceUnavailable">%1$s · 利用不可。別の声を選んでください。</string>
+    <string name="settingsLiveVoiceUnavailable">%1$s、利用不可。別の声を選んでください。</string>
     <string name="settingsLiveVoiceUnlockBedrock">Amazon Bedrock を接続</string>
     <string name="settingsLiveVoiceUnlockGrok">Grok にサインイン</string>
     <string name="settingsLiveVoiceUnlockOpenai">OpenAI キーを追加</string>
@@ -7803,12 +7803,12 @@
     <string name="settingsPanelsHeading">パネル</string>
     <string name="settingsPanelsHidden">非表示</string>
     <string name="settingsPanelsIntro">各パネルがパネル列のどこにあるかを、順番に示します。</string>
-    <string name="settingsPanelsKeysMove">移動 ·</string>
-    <string name="settingsPanelsKeysOpenOrCollapse">開く/折りたたむ ·</string>
-    <string name="settingsPanelsKeysOtherRail">反対のパネル列 ·</string>
-    <string name="settingsPanelsKeysProjects">プロジェクト ·</string>
+    <string name="settingsPanelsKeysMove">移動</string>
+    <string name="settingsPanelsKeysOpenOrCollapse">開く/折りたたむ</string>
+    <string name="settingsPanelsKeysOtherRail">反対のパネル列</string>
+    <string name="settingsPanelsKeysProjects">プロジェクト</string>
     <string name="settingsPanelsKeysRemove">削除</string>
-    <string name="settingsPanelsKeysShowOrHide">表示/非表示 ·</string>
+    <string name="settingsPanelsKeysShowOrHide">表示/非表示</string>
     <string name="settingsPanelsLeftBottom">左のパネル列、下</string>
     <string name="settingsPanelsLeftRail">左のパネル列</string>
     <string name="settingsPanelsLeftTop">左のパネル列、上</string>
@@ -7842,9 +7842,9 @@
     </plurals>
     <string name="settingsPhoneAutomationLead">スケジュールに沿って一等航海士に届くプロンプトです。</string>
     <plurals name="settingsPhoneAutomationPaused">
-        <item quantity="other">%1$s · %2$s件が一時停止中</item>
+        <item quantity="other">%1$s\u2003%2$s件が一時停止中</item>
     </plurals>
-    <string name="settingsPhoneAutomationUnreadable">%1$s · 読み取れません</string>
+    <string name="settingsPhoneAutomationUnreadable">%1$s、読み取れません</string>
     <string name="settingsPhoneAutomationsThere">自動化を作成、変更、削除するには、%1$s で「設定 → 自動化」を開いてください。</string>
     <string name="settingsPhoneByFirstMate">一等航海士が設定</string>
     <string name="settingsPhoneLastRan">前回の実行</string>
@@ -7858,7 +7858,7 @@
     <string name="settingsPhoneProjectsThere">プロジェクトの追加や削除、フォルダの変更をするには、%1$s で「設定 → プロジェクト」を開いてください。</string>
     <string name="settingsPhoneRunbooksLead">一等航海士と乗組員が従う手引きです。オフにすると、その手引きなしで作業します。</string>
     <plurals name="settingsPhoneRunbooksOff">
-        <item quantity="other">%2$s · %1$s件がオフ</item>
+        <item quantity="other">%2$s\u2003%1$s件がオフ</item>
     </plurals>
     <plurals name="settingsPhoneRunbooksOn">
         <item quantity="other">%1$s件がオン</item>
@@ -8285,7 +8285,7 @@
     <string name="settingsReasoningNone">なし</string>
     <string name="settingsReasoningPersistent">Persistent</string>
     <string name="settingsReasoningSaveFailed">推論を保存できませんでした。以前の選択が表示されたままです。もう一度お試しください。</string>
-    <string name="settingsReasoningSavedUnavailable">%1$s · 保存済み、利用不可</string>
+    <string name="settingsReasoningSavedUnavailable">%1$s、保存済み、利用不可</string>
     <string name="settingsReasoningUnavailable">推論の選択肢を利用できません</string>
     <string name="settingsRunbookArchitectureDescription">プロジェクトの部品、つながり、状態機械を図にし、変更がその図の上で何を動かすかを見ます。試験的な機能です。</string>
     <string name="settingsRunbookArchitectureName">高度なアーキテクチャ</string>
@@ -8335,7 +8335,7 @@
     <string name="settingsRunbooksFileFailed">ファイルを読み取れませんでした。フォルダを開き直して、もう一度お試しください。</string>
     <string name="settingsRunbooksFilesClose">ファイルを閉じる</string>
     <string name="settingsRunbooksFilesEmpty">このフォルダは空です。</string>
-    <string name="settingsRunbooksFilesOn">%1$s のファイル · 読み取り専用</string>
+    <string name="settingsRunbooksFilesOn">%1$s のファイル\u2003読み取り専用</string>
     <string name="settingsRunbooksFolder">ランブックのフォルダ</string>
     <string name="settingsRunbooksFolderHere">一等航海士が作成またはコピーしたランブックはここに保存されます。</string>
     <string name="settingsRunbooksFolderRemote">ランブックのフォルダは %1$s にあります。ランブックはそちらで開いて表示してください。</string>
@@ -8373,7 +8373,7 @@
     <string name="settingsRunsOnDescription">タスクを実行する場所です。そのコンピューターと連絡がつかない間、タスクは待機し、代わりにこのコンピューターで実行されることはありません。</string>
     <string name="settingsRunsOnLabel">実行先</string>
     <string name="settingsRunsOnNoSignIns">サインインはまだありません</string>
-    <string name="settingsRunsOnRemoved">別のコンピューター · 削除済み</string>
+    <string name="settingsRunsOnRemoved">別のコンピューター、削除済み</string>
     <string name="settingsRunsOnYourComputers">あなたのコンピューター</string>
     <string name="settingsSaveFailed">この設定を保存できませんでした。もう一度お試しください。</string>
     <string name="settingsSaveLoadFailed">この設定を読み込めませんでした。もう一度お試しください。</string>
@@ -8399,7 +8399,7 @@
     <string name="settingsSecretsAlwaysOnSaved">%1$s は「常に許可」になりました。</string>
     <string name="settingsSecretsAlwaysOnlyThere">%1$s の Infinitary で「常に許可」をオンにする</string>
     <string name="settingsSecretsAlwaysPolicyOff">組織がシークレットの「常に許可」をオフにしています。</string>
-    <string name="settingsSecretsAlwaysStatus">常に許可 · %1$s</string>
+    <string name="settingsSecretsAlwaysStatus">常に許可\u2003%1$s</string>
     <string name="settingsSecretsBackupNote">暗号化したコピーと、それとは別の復元キーを保存します。2つは別々に保管してください：両方を持つ人は誰でも保存された値を読めます。キーのリセットはできません。</string>
     <string name="settingsSecretsBroughtFrom">%1$s から取り込み</string>
     <string name="settingsSecretsCancel">キャンセル</string>
@@ -8611,10 +8611,10 @@
     <string name="settingsSpeedLastServed">%1$s はこの 1 日以内に、このモデルで最後に %2$s で応答しました。</string>
     <string name="settingsSpeedRepliesUnknown">%1$s は応答ごとに使った速度を伝えます。この 1 日、速い速度の依頼への応答はまだありません。</string>
     <string name="settingsSpeedSaveFailed">乗組員の速度を保存できませんでした。以前の選択が表示されたままです。もう一度お試しください。</string>
-    <string name="settingsSpeedSavedUnavailable">%1$s · 保存済み、利用不可</string>
+    <string name="settingsSpeedSavedUnavailable">%1$s、保存済み、利用不可</string>
     <string name="settingsSpeedScope">乗組員の作業とその会話の要約のみが対象です。一等航海士と意思決定は標準の速度のままです。</string>
     <string name="settingsSpeedShared">この速度を提供するアカウント間で共通です。それ以外の場合、作業は同じモデルとアカウントで標準の速度を使います。</string>
-    <string name="settingsSpeedUnavailable">%1$s · 利用不可</string>
+    <string name="settingsSpeedUnavailable">%1$s、利用不可</string>
     <string name="settingsSpeedUnknown">利用できるかどうかは不明です。アカウントが対応を確認するまで、作業は標準の速度を使います。</string>
     <string name="settingsSpendAddPrices">価格を追加</string>
     <string name="settingsSpendModelNoPrice">%1$sに価格がありません</string>
@@ -8652,9 +8652,9 @@
     <string name="settingsSubscriptionsComputers">コンピューター</string>
     <string name="settingsSubscriptionsConnecting">接続中...</string>
     <string name="settingsSubscriptionsCreditsClaudeAvailable">追加使用量オン</string>
-    <string name="settingsSubscriptionsCreditsClaudeAvailableUsed">追加使用量オン · 月間上限の%1$s%%を使用</string>
+    <string name="settingsSubscriptionsCreditsClaudeAvailableUsed">追加使用量オン、月間上限の%1$s%%を使用</string>
     <string name="settingsSubscriptionsCreditsClaudeInUse">現在、追加使用量で応答中</string>
-    <string name="settingsSubscriptionsCreditsClaudeInUseUsed">現在、追加使用量で応答中 · 月間上限の%1$s%%を使用</string>
+    <string name="settingsSubscriptionsCreditsClaudeInUseUsed">現在、追加使用量で応答中、月間上限の%1$s%%を使用</string>
     <string name="settingsSubscriptionsCreditsClaudeOff">追加使用量オフ</string>
     <string name="settingsSubscriptionsCreditsClaudeSpent">追加使用量を使い切りました</string>
     <string name="settingsSubscriptionsCreditsCodexAvailable">クレジットあり</string>
@@ -8669,11 +8669,11 @@
     <string name="settingsSubscriptionsCreditsRefusedHoldText">このサインインのクレジット残高が足りません。</string>
     <string name="settingsSubscriptionsCreditsWhere">%1$s で変更</string>
     <string name="settingsSubscriptionsCrewPreferredMarkTitle">乗組員の作業はこのアカウントを優先します</string>
-    <string name="settingsSubscriptionsDotNoReading">%1$s · 利用枠の読み取りなし</string>
+    <string name="settingsSubscriptionsDotNoReading">%1$s、利用枠の読み取りなし</string>
     <string name="settingsSubscriptionsDotNotSignedInYet">まだサインインしていません</string>
-    <string name="settingsSubscriptionsDotReading">%1$s · 読み取り中…</string>
+    <string name="settingsSubscriptionsDotReading">%1$s、読み取り中…</string>
     <string name="settingsSubscriptionsDotSignInAgain">もう一度サインイン</string>
-    <string name="settingsSubscriptionsDotStale">%1$s · 前回の読み取りは古くなっています</string>
+    <string name="settingsSubscriptionsDotStale">%1$s、前回の読み取りは古くなっています</string>
     <string name="settingsSubscriptionsEmptyIn">%1$s で使い切り</string>
     <string name="settingsSubscriptionsEmptyNotYet">利用枠はまだ読み取っていません。</string>
     <string name="settingsSubscriptionsEmptyNow">使い切りました</string>
@@ -8727,14 +8727,14 @@
     <string name="settingsSubscriptionsModelCheckSignedOut">確認できませんでした: 先にもう一度サインインしてください。</string>
     <string name="settingsSubscriptionsModelCheckTimedOut">確認に時間がかかりすぎました。後で自動的にもう一度確認します。</string>
     <string name="settingsSubscriptionsNoReader">Infinitary はこのプロバイダーの利用枠を読み取りません。</string>
-    <string name="settingsSubscriptionsNoReaderKey">%1$s 設定済み · Infinitary はこのプロバイダーの利用枠を読み取りません。</string>
+    <string name="settingsSubscriptionsNoReaderKey">%1$s 設定済み、Infinitary はこのプロバイダーの利用枠を読み取りません。</string>
     <string name="settingsSubscriptionsNotActive">非アクティブ</string>
     <string name="settingsSubscriptionsNotChosenYet">未選択</string>
     <string name="settingsSubscriptionsNotReady">準備中</string>
     <string name="settingsSubscriptionsOnPace">ペースどおり</string>
     <string name="settingsSubscriptionsOnPaceAll">ペースどおり ✓</string>
     <string name="settingsSubscriptionsOneAtATime">一度に1つ</string>
-    <string name="settingsSubscriptionsOneAtATimeNoneActive">一度に1つ · アクティブなし</string>
+    <string name="settingsSubscriptionsOneAtATimeNoneActive">一度に1つ、アクティブなし</string>
     <string name="settingsSubscriptionsPaused">一時停止中</string>
     <string name="settingsSubscriptionsPersonalResourcesDescription">新しい乗組員の会話では、一等航海士がいるコンピューターの全体の指示とスキルと、そこでオンにしたエージェントプラグインのスキルを使います。作業を実行するほかのコンピューターはその写しを持ち、変更されたときだけ送り直されます。届け方は乗組員のルールが決め、あなたのファイルは書き方と判断の指針になります。</string>
     <string name="settingsSubscriptionsPersonalResourcesTitle">全体の指示とスキル</string>
@@ -8760,7 +8760,7 @@
     <string name="settingsSubscriptionsRetrying">再試行中...</string>
     <string name="settingsSubscriptionsRowActions">%1$s の操作</string>
     <plurals name="settingsSubscriptionsSavedResets">
-        <item quantity="other">保存済みのリセット %1$s 回分 · %2$s で使用</item>
+        <item quantity="other">保存済みのリセット %1$s 回分\u2003%2$s で使用</item>
     </plurals>
     <string name="settingsSubscriptionsSentThrough">%1$s 経由で送信</string>
     <string name="settingsSubscriptionsSignIn">サインイン</string>
@@ -8833,7 +8833,7 @@
     <string name="settingsUsageConnectionEdit">編集</string>
     <string name="settingsUsageConnectionEmailLine">このコンピュータに Claude Code のサインインがあれば、各記録にそのメールアドレスが含まれ、人ごとの表示であなたの作業が数えられます。</string>
     <string name="settingsUsageConnectionFailed">接続を保存できませんでした。もう一度お試しください。</string>
-    <string name="settingsUsageConnectionHeaderKept">シークレットに保管済み・入力すると置き換え</string>
+    <string name="settingsUsageConnectionHeaderKept">シークレットに保管済み。入力すると置き換え</string>
     <string name="settingsUsageConnectionHeaderName">ヘッダー名</string>
     <string name="settingsUsageConnectionHeaderValue">ヘッダーの値</string>
     <string name="settingsUsageConnectionHeaders">ヘッダー</string>
@@ -8916,7 +8916,7 @@
     <string name="settingsUsageCostTasks">タスク</string>
     <string name="settingsUsageCostTooFew">この選択では完了したタスクが少なすぎて中央値を描けません。各点には少なくとも 5 件必要です。</string>
     <string name="settingsUsageCostTooFewCell">タスクが少なすぎます</string>
-    <string name="settingsUsageCostUnit">%1$s · タスクあたりの中央値</string>
+    <string name="settingsUsageCostUnit">%1$s\u2003タスクあたりの中央値</string>
     <string name="settingsUsageCostUp">%1$s%% 増加</string>
     <string name="settingsUsageCostValues">値</string>
     <string name="settingsUsageCoverageUnavailable">対象範囲を取得できません</string>
@@ -8924,7 +8924,7 @@
     <string name="settingsUsageDailyChartTokens">選択した期間の日別トークン合計</string>
     <string name="settingsUsageDailyChartUsd">選択した期間の日別推定ドル合計</string>
     <string name="settingsUsageDailyHeading">日別の使用量</string>
-    <string name="settingsUsageDailyPartial">%1$s · 今日はまだ途中です</string>
+    <string name="settingsUsageDailyPartial">%1$s\u2003今日はまだ途中です</string>
     <string name="settingsUsageDailyValues">日別の値</string>
     <string name="settingsUsageDayValue">%1$s：%2$s</string>
     <string name="settingsUsageEmptyLead">一等航海士か乗組員がモデルの応答を1回終えると、使用量が表示されます。</string>
@@ -8957,11 +8957,11 @@
     <string name="settingsUsageMilestoneNone">完了したタスクはまだありません</string>
     <string name="settingsUsageMilestoneNote">保存されているすべての履歴です。進み具合は完了した作業で決まり、トークンの量では決まりません。</string>
     <string name="settingsUsageMilestoneReached">%1$s件に到達</string>
-    <string name="settingsUsageMilestoneTitle">%1$s · %2$s</string>
-    <string name="settingsUsageModelBreakdownTokens">%1$s · トークンの内訳</string>
-    <string name="settingsUsageModelBreakdownUsd">%1$s · 推定ドルの内訳</string>
+    <string name="settingsUsageMilestoneTitle">%1$s\u2003%2$s</string>
+    <string name="settingsUsageModelBreakdownTokens">%1$s\u2003トークンの内訳</string>
+    <string name="settingsUsageModelBreakdownUsd">%1$s\u2003推定ドルの内訳</string>
     <string name="settingsUsageModelDetails">%1$s の詳細</string>
-    <string name="settingsUsageModelLineRecorded">%1$s · 記録されたモデル</string>
+    <string name="settingsUsageModelLineRecorded">%1$s\u2003記録されたモデル</string>
     <string name="settingsUsageModelNotRecorded">モデルの記録なし</string>
     <string name="settingsUsageModelsTokens">モデル別のトークン</string>
     <string name="settingsUsageModelsUsd">モデル別の推定ドル</string>
@@ -8975,8 +8975,8 @@
     <string name="settingsUsagePeriod7d">過去7日間</string>
     <string name="settingsUsagePeriodAll">記録されたすべての期間</string>
     <string name="settingsUsagePeriodLabel">期間</string>
-    <string name="settingsUsagePeriodRange">%1$s–%2$s · 現地の日付</string>
-    <string name="settingsUsagePeriodSince">%1$s 以降 · 現地の日付</string>
+    <string name="settingsUsagePeriodRange">%1$s–%2$s\u2003現地の日付</string>
+    <string name="settingsUsagePeriodSince">%1$s 以降\u2003現地の日付</string>
     <string name="settingsUsagePriceClaude">推定は Claude 自身が応答ごとに出したものです。</string>
     <string name="settingsUsagePriceListed">推定には、各応答を記録した時点でのモデルの公表価格を使っています。</string>
     <string name="settingsUsagePriceReported">推定には、プロバイダーが応答ごとに報告した費用を使っています。</string>
@@ -8990,10 +8990,10 @@
     <string name="settingsUsageProviderNotRecorded">プロバイダーの記録なし</string>
     <string name="settingsUsageReadFailed">現在、使用量を読み取れませんでした。</string>
     <string name="settingsUsageReading">記録された使用量を読み取り中…</string>
-    <string name="settingsUsageReadoutEstimate">推定値 · 米ドル</string>
+    <string name="settingsUsageReadoutEstimate">推定値\u2003米ドル</string>
     <string name="settingsUsageReadoutFinished">完了したタスク</string>
     <string name="settingsUsageReadoutFinishedNote">この期間と作業の範囲</string>
-    <string name="settingsUsageReadoutKnownEstimate">判明している推定 · 米ドル</string>
+    <string name="settingsUsageReadoutKnownEstimate">判明している推定\u2003米ドル</string>
     <string name="settingsUsageReadoutModelsNote">選択した作業全体</string>
     <string name="settingsUsageReadoutModelsUsed">使用したモデル</string>
     <string name="settingsUsageReadoutRecordedModels">記録されたモデル</string>
@@ -9029,7 +9029,7 @@
     <string name="settingsUsageSortNewest">新しい順</string>
     <string name="settingsUsageSplitFor">価格のある記録%1$s件のうち%2$s件はカテゴリ別に分かれています。</string>
     <string name="settingsUsageSubtotal">小計</string>
-    <string name="settingsUsageSummary">%2$s トークン · %1$s</string>
+    <string name="settingsUsageSummary">%2$s トークン\u2003%1$s</string>
     <string name="settingsUsageTaskColumn">タスク</string>
     <string name="settingsUsageTaskCountAll">全%1$s件のタスクを表示</string>
     <string name="settingsUsageTaskCountOne">1件のタスクを表示</string>
@@ -9093,7 +9093,7 @@
     <string name="settingsUsageWrappedSaveFailed">画像を保存できませんでした。もう一度お試しください。</string>
     <string name="settingsUsageWrappedSaved">%1$sとして保存しました。</string>
     <string name="settingsUsageWrappedShowHere">ここに表示</string>
-    <string name="settingsVersionNoNewChanges">· 新しい変更はありません</string>
+    <string name="settingsVersionNoNewChanges">新しい変更はありません</string>
     <string name="settingsVersionNoNotes">%1$s。リリースノートはまだありません。</string>
     <string name="settingsVersionNotes">%1$s。表示されたリリースノートは、どれも表示されたときのまま再び開けます。</string>
     <string name="settingsVersionReading">バージョンを読み込み中…</string>
@@ -9166,7 +9166,7 @@
     <string name="settleBranchOpenElsewhere">マージ先のブランチが別のフォルダで開かれています - 先にそのフォルダを別のブランチに切り替えてください</string>
     <string name="settleCannotMerge">マージできません：%1$s</string>
     <string name="settleCare">慎重さ：%1$s</string>
-    <string name="settleChangeDraft">ドラフト · クリックで準備完了にします</string>
+    <string name="settleChangeDraft">ドラフト、クリックで準備完了にします</string>
     <string name="settleChangeDraftAgain">プルリクエストが再びドラフトになっています</string>
     <string name="settleChangeDraftUnanswered">準備完了にする要求に応答がなく、まだドラフトのままです</string>
     <string name="settleChecksLabel">チェック</string>
@@ -9265,7 +9265,7 @@
     <string name="shareNotesHeading">メモ</string>
     <string name="shareNotesShow">メモを表示、%1$s</string>
     <plurals name="shareNotesTab">
-        <item quantity="other">メモ · %1$s</item>
+        <item quantity="other">メモ\u2003%1$s</item>
     </plurals>
     <string name="shareOpenLink">開く</string>
     <string name="sharePausedHeading">このページは一時停止中です</string>
@@ -9352,7 +9352,7 @@
     <string name="shellCardSearchWaitsForMerge">変更がマージされると戻ります</string>
     <string name="shellCardShowPanels">パネルを表示</string>
     <string name="shellCardTaskRecord">タスクの記録</string>
-    <string name="shellCommandSearchHint">矢印キーで選択 · Enter で実行 · Escape で戻る</string>
+    <string name="shellCommandSearchHint">矢印キーで選択\u2003Enter で実行\u2003Escape で戻る</string>
     <string name="shellCommandSearchLabel">コマンド、カード、設定を検索</string>
     <string name="shellCommandSearchList">コマンド、カード、設定</string>
     <string name="shellCommandSearchNoMatch">一致する項目がありません</string>
@@ -9427,7 +9427,7 @@
     <string name="shellMainMessageConnectFirst">先にサブスクリプションを接続してください</string>
     <string name="shellMainMessagePickingKey">設定が音声入力のキーを待っています</string>
     <string name="shellMainMessageRecording">録音中です</string>
-    <string name="shellNextKeysHint">Esc で取り消し · 他のキーは通常どおり動作</string>
+    <string name="shellNextKeysHint">Esc で取り消し\u2003他のキーは通常どおり動作</string>
     <string name="shellNextKeysLabel">次のキー</string>
     <string name="shellNextKeysThen">続けて</string>
     <string name="shellProjectAll">すべてのプロジェクト</string>
@@ -9438,7 +9438,7 @@
         <item quantity="other">ほか%1$s件のプロジェクト</item>
     </plurals>
     <string name="shellProjectMoreMenu">その他のプロジェクト</string>
-    <string name="shellProjectPillWords">%2$s · %3$s件があなた待ち · %4$s件が作業中 · %1$s件がアイドル</string>
+    <string name="shellProjectPillWords">%2$s\u2003%3$s件があなた待ち\u2003%4$s件が作業中\u2003%1$s件がアイドル</string>
     <string name="shellProjectShowAll">すべてのプロジェクトを表示</string>
     <plurals name="shellProjectWaitingElsewhere">
         <item quantity="other">ほかに%1$s件があなた待ち</item>
@@ -9473,7 +9473,7 @@
     <string name="shellReducedMotionWaveformSubject">音声の波形</string>
     <string name="shellReducedMotionWaveformText">は話している間も静止します。</string>
     <string name="shellSettingSearchGroup">設定</string>
-    <string name="shellSettingSearchHint">矢印キーで選択 · Enter で開く · Escape で戻る</string>
+    <string name="shellSettingSearchHint">矢印キーで選択\u2003Enter で開く\u2003Escape で戻る</string>
     <string name="shellSettingSearchLabel">設定を検索</string>
     <string name="shellTopBarBack">戻る</string>
     <string name="shellTopBarCloseWindow">ウインドウを閉じる</string>
@@ -9611,7 +9611,7 @@
     <string name="taskFilesOpenPicture">画像を開く: %1$s</string>
     <string name="taskFilesPlayRecording">録画を再生: %1$s</string>
     <string name="taskGroupBacklog">バックログ</string>
-    <string name="taskGroupLanded">完了 · 7日</string>
+    <string name="taskGroupLanded">完了、過去7日間</string>
     <string name="taskGroupPutOffByYou">あなたが後回し</string>
     <string name="taskGroupQueued">待機中</string>
     <string name="taskGroupWaiting">あなた待ち</string>
@@ -9709,9 +9709,9 @@
     <string name="taskStatusStepBackOnEvent">%1$s の後にカードが表示されます</string>
     <string name="taskStatusStepBackOnTag">%1$s に一致するタグに作業が含まれるとカードが表示されます</string>
     <string name="taskStatusStepBackOnWork">この作業が終わるとカードが表示されます: %1$s</string>
-    <string name="taskStatusStepPutOff">後回し · カードを戻す設定はありません</string>
-    <string name="taskStatusStoppedByCrewmate">担当の乗組員が停止 · %1$s</string>
-    <string name="taskStatusStoppedByReview">レビュー %1$s が停止 · %2$s</string>
+    <string name="taskStatusStepPutOff">後回し。カードを戻す設定はありません</string>
+    <string name="taskStatusStoppedByCrewmate">担当の乗組員が停止：%1$s</string>
+    <string name="taskStatusStoppedByReview">レビュー %1$s が停止：%2$s</string>
     <string name="taskStatusSwitchingModel">モデルを切り替え中</string>
     <string name="taskStatusWithFirstmate">一等航海士が担当中</string>
     <string name="taskTabActivity">アクティビティ</string>
@@ -9745,14 +9745,14 @@
     <string name="taskTimeUnderMinute">1分未満</string>
     <string name="taskTimeWholeClosed">作成から終了まで %1$s</string>
     <string name="taskTimeWholeOpen">作成から現在まで %1$s（まだ終了していません）</string>
-    <string name="taskWaitBackgroundRunningSince">バックグラウンド処理 · %1$s から実行中</string>
-    <string name="taskWaitChainUntil">%2$s 待ち · %1$s は %3$s まで待機</string>
-    <string name="taskWaitChainUpdate">%2$s 待ち · %1$s はアプリのアップデート待ち</string>
-    <string name="taskWaitChainVia">%2$s 待ち · その先は %1$s 待ち</string>
+    <string name="taskWaitBackgroundRunningSince">バックグラウンド処理、%1$s から実行中</string>
+    <string name="taskWaitChainUntil">%2$s 待ち。%1$s は %3$s まで待機</string>
+    <string name="taskWaitChainUpdate">%2$s 待ち。%1$s はアプリのアップデート待ち</string>
+    <string name="taskWaitChainVia">%2$s 待ち、その先は %1$s 待ち</string>
     <string name="taskWaitNotStarted">%1$s(未開始)</string>
     <string name="taskWaitOn">%1$s 待ち</string>
-    <string name="taskWaitOnUntil">%1$s 待ち · %2$s まで待機</string>
-    <string name="taskWaitOnUpdate">%1$s 待ち · アプリのアップデート待ち</string>
+    <string name="taskWaitOnUntil">%1$s 待ち。%2$s まで待機</string>
+    <string name="taskWaitOnUpdate">%1$s 待ち。アプリのアップデート待ち</string>
     <string name="terminalStepClose">結果はステップのカードに送られました。このウインドウを閉じるには Return キーを押してください。</string>
     <string name="terminalStepCommand">実行されるとおりのコマンド:</string>
     <string name="terminalStepExited">完了。終了ステータス:</string>
@@ -9801,7 +9801,7 @@
     <string name="uiCallEnd">通話を終了</string>
     <string name="uiCallMute">ミュート</string>
     <string name="uiCallMuted">ミュート中</string>
-    <string name="uiCallMutedKey">ミュート中 · 右 %1$s でマイクが入ります</string>
+    <string name="uiCallMutedKey">ミュート中、右 %1$s でマイクが入ります</string>
     <string name="uiCallSpoken">通話で話した言葉</string>
     <string name="uiCallStart">一等航海士に電話をかける</string>
     <string name="uiCallUnmute">ミュートを解除</string>
@@ -9832,7 +9832,7 @@
     <string name="uiCardNextQuestion">次の質問</string>
     <string name="uiCardPreviousQuestion">前の質問</string>
     <string name="uiCardPutEveryCardAside">すべてのカードを脇に置く</string>
-    <string name="uiCardPutEveryCardAsideRest">すべてのカードを脇に置く · 各カードはタスクで待機し、変化があると戻ります</string>
+    <string name="uiCardPutEveryCardAsideRest">すべてのカードを脇に置く\u2003各カードはタスクで待機し、変化があると戻ります</string>
     <string name="uiCardRestore">カードを元に戻す</string>
     <string name="uiCardStackMarkShownRead">このカードを既読にする</string>
     <plurals name="uiCardStackNew">
@@ -9868,9 +9868,9 @@
     <string name="uiPictureViewerCopyPicture">画像をコピー</string>
     <string name="uiPictureViewerDemoFrom">%1$s のデモ</string>
     <string name="uiPictureViewerFitToWindow">ウインドウに合わせる</string>
-    <string name="uiPictureViewerHintFitted">%1$s · 画面に合わせて表示 · クリックまたは Z で 1:1</string>
-    <string name="uiPictureViewerHintOne">%1$s · 1:1 · ドラッグまたはスクロールで移動</string>
-    <string name="uiPictureViewerHintOwn">%1$s · 元のサイズで表示</string>
+    <string name="uiPictureViewerHintFitted">%1$s\u2003画面に合わせて表示\u2003クリックまたは Z で 1:1</string>
+    <string name="uiPictureViewerHintOne">%1$s\u20031:1\u2003ドラッグまたはスクロールで移動</string>
+    <string name="uiPictureViewerHintOwn">%1$s\u2003元のサイズで表示</string>
     <string name="uiPictureViewerMenu">画像の操作</string>
     <string name="uiPictureViewerNext">次の画像</string>
     <string name="uiPictureViewerPartFrom">%1$s（全画面）</string>
@@ -9920,7 +9920,7 @@
     <string name="uiTaskFactsPlanCount">%1$s/%2$s</string>
     <string name="uiTaskFactsPlanDotsName">進捗：%2$s件中%1$s件完了</string>
     <plurals name="uiTaskFactsPlanSkipped">
-        <item quantity="other">· %1$s件スキップ</item>
+        <item quantity="other">%1$s件スキップ</item>
     </plurals>
     <string name="uiTaskFactsPriority">優先度</string>
     <string name="uiTaskFactsProgress">進捗</string>
@@ -9932,7 +9932,7 @@
     <string name="uiTaskFactsReasoning">推論</string>
     <string name="uiTaskFactsResets">%1$s にリセット</string>
     <string name="uiTaskFactsReview">レビュー</string>
-    <string name="uiTaskFactsShowEarlier">以前の項目を表示 · %1$s</string>
+    <string name="uiTaskFactsShowEarlier">以前の項目を表示\u2003%1$s</string>
     <string name="uiTaskFactsSkipped">スキップ</string>
     <string name="uiTaskFactsTask">タスク</string>
     <string name="uiTaskPriorityHigh">高</string>
@@ -9940,14 +9940,14 @@
     <string name="uiTaskPriorityNormal">通常</string>
     <string name="uiTaskPriorityUrgent">緊急</string>
     <string name="uiTaskResourceRun">実行</string>
-    <string name="uiTaskResourceRunDisk">ディスクの空き待ち · 空き %1$s GB</string>
+    <string name="uiTaskResourceRunDisk">ディスクの空き待ち\u2003空き %1$s GB</string>
     <plurals name="uiTaskResourceRunFree">
-        <item quantity="other">次に実行 · 空き %2$s プロセッサ・%1$s GB</item>
+        <item quantity="other">次に実行\u2003空き %2$s プロセッサ、%1$s GB</item>
     </plurals>
     <string name="uiTaskResourceRunHigh">優先度高</string>
     <string name="uiTaskResourceRunLow">優先度低</string>
     <plurals name="uiTaskResourceRunProgramEnded">
-        <item quantity="other">%1$s でプログラム終了 · 残りのプロセス %2$s 個</item>
+        <item quantity="other">%1$s でプログラム終了\u2003残りのプロセス %2$s 個</item>
     </plurals>
     <string name="uiTaskResourceRunUnavailable">%1$s の実行状況を取得できません</string>
     <string name="uiTaskResourceRunUrgent">緊急</string>
@@ -10130,7 +10130,7 @@
     <string name="wrappedLabelTasks">完了したタスク</string>
     <string name="wrappedLabelTokens">トークン</string>
     <string name="wrappedModelShare">%1$s %2$s</string>
-    <string name="wrappedNameAndBrand">%2$s · %1$s</string>
+    <string name="wrappedNameAndBrand">%2$s\u2003%1$s</string>
     <string name="wrappedNoteCalls">私が下した判断</string>
     <string name="wrappedNoteCost">定価で推定</string>
     <string name="wrappedNoteCourse">私の判断のうち</string>
@@ -10145,7 +10145,7 @@
     <string name="wrappedOneLinePerDay">1日1本の線</string>
     <string name="wrappedOrbitLineOne">人の乗組員が</string>
     <string name="wrappedOrbitLineTwo">同時に稼働</string>
-    <string name="wrappedOrbitTitle">%1$s · %2$s</string>
+    <string name="wrappedOrbitTitle">%1$s\u2003%2$s</string>
     <string name="wrappedOtherModels">その他</string>
     <plurals name="wrappedRunUnit">
         <item quantity="other">日</item>

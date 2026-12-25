@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { FACT_GAP } from "./factGap.ts";
 import { formatNumber } from "./i18n/format.ts";
 import * as m from "./i18n/messages.generated.ts";
 import { staySchema } from "./workStay.ts";
@@ -294,11 +295,11 @@ export const loadOrders = {
 
 /** Reservations and observed Use have different names: a hold is not measured memory. */
 export function loadRunWords(run: LoadRun, computer: string): string {
-  const demand = `${run.demand.cpu} ${run.demand.cpu === 1 ? "processor" : "processors"} · ${(run.demand.memoryBytes / 1024 ** 3).toFixed(2)} GB declared`;
+  const demand = `${run.demand.cpu} ${run.demand.cpu === 1 ? "processor" : "processors"}${FACT_GAP}${(run.demand.memoryBytes / 1024 ** 3).toFixed(2)} GB declared`;
   if (run.state === "running")
     return run.processesLeft
-      ? `${m.uiTaskResourceRunProgramEnded({ computer, processes: run.processesLeft })} · ${demand}`
-      : `Running on ${computer} · ${demand}`;
+      ? `${m.uiTaskResourceRunProgramEnded({ computer, processes: run.processesLeft })}${FACT_GAP}${demand}`
+      : `Running on ${computer}${FACT_GAP}${demand}`;
   const reason =
     run.diskFreeBytes !== undefined
       ? m.uiTaskResourceRunDisk({ space: gigabytes(run.diskFreeBytes) })
@@ -314,7 +315,7 @@ export function loadRunWords(run: LoadRun, computer: string): string {
             : `${run.ahead} ahead`;
   const waited = run.ageMs === undefined ? undefined : loadWaitedWords(run.ageMs);
   const priority = loadPriorityWords(run.priority);
-  return `Waiting in line to run on ${computer} · ${priority ? `${priority} · ` : ""}${waited ? `${waited} · ` : ""}${reason} · ${demand}`;
+  return `Waiting in line to run on ${computer}${FACT_GAP}${priority ? `${priority}${FACT_GAP}` : ""}${waited ? `${waited}${FACT_GAP}` : ""}${reason}${FACT_GAP}${demand}`;
 }
 
 function gigabytes(bytes: number): string {

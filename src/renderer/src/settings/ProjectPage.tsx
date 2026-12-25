@@ -11,6 +11,7 @@ import {
   DEFAULT_CONTRIBUTOR_DISCLOSURE,
 } from "@shared/contributorDisclosure";
 import { DECISION_CARDS, DECISION_CARDS_WORDS, decisionCardsOf } from "@shared/decisionCards";
+import { FACT_GAP } from "@shared/factGap";
 import { forgeOf, hasChangeRequests } from "@shared/forge";
 import type { ForgesView } from "@shared/forges";
 import * as m from "@shared/i18n/messages.generated";
@@ -188,7 +189,7 @@ export function ProjectPage({
             personal ? null : m.settingsProjectsRepositoryCount({ count: members.length }),
           ]
             .filter(Boolean)
-            .join(" · ")}
+            .join(FACT_GAP)}
         </span>
       </div>
       {!personal && <ProjectFileFaults repoIds={members.map((repo) => repo.id)} />}
@@ -280,17 +281,15 @@ function Box({ children, data, name }: { children: ReactNode; data?: string; nam
   );
 }
 
-/** A group's label: small, spaced capitals, as the tab's own label. */
+/** A group's label, as the tab's own label. */
 function GroupLabel({ children }: { children: ReactNode }) {
   return (
     <div
       data-project-group-label=""
       style={{
         padding: "var(--space-3) 0 var(--space-2)",
-        fontSize: "var(--text-xs)",
+        fontSize: "var(--text-sm)",
         fontWeight: 500,
-        letterSpacing: "var(--tracking-label)",
-        textTransform: "uppercase",
         color: "var(--fg-3)",
       }}
     >

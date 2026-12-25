@@ -1,3 +1,4 @@
+import { FACT_GAP } from "./factGap.ts";
 import { sameRequestLink } from "./forge.ts";
 
 /**
@@ -440,7 +441,7 @@ export function overrideTakenBackWords(override: Pick<HoldOverride, "holds">): s
 
 /** The facts strip's override cell: each hold his words pass; a hold a later version retired keeps its place. */
 export function overrideCellWords(holds: readonly OverridableHold[]): string {
-  return holds.map((kind) => HOLDS[kind]?.name ?? "retired hold").join(" · ");
+  return holds.map((kind) => HOLDS[kind]?.name ?? "retired hold").join(FACT_GAP);
 }
 
 /**

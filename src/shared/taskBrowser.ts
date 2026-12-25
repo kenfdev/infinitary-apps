@@ -2,6 +2,7 @@ import { z } from "zod";
 import { CARD_REPLY_MAX_CHARS } from "./cards";
 import { CONNECTION_MAX_FRAME_BYTES } from "./connection";
 import { HERE } from "./deviceNames";
+import { FACT_GAP } from "./factGap.ts";
 import * as m from "./i18n/messages.generated.ts";
 
 /**
@@ -940,13 +941,13 @@ export function canOpenAgain(fact: TaskBrowserFact): boolean {
 }
 
 /** The foot line's caption: what this browser holds of the captain's own. */
-export const SIGN_IN_CAPTION = "temporary · none of your sign-ins";
+export const SIGN_IN_CAPTION = "temporary, none of your sign-ins";
 /** The caption while the captain drives: what returning control shares. */
-export const CAPTAIN_CAPTION = "temporary · returning control shares this page";
+export const CAPTAIN_CAPTION = "temporary, returning control shares this page";
 /** The caption on a browser his own click opened: no crewmate ever reads it. */
-export const OWN_CAPTION = "temporary · the crewmate never sees this page";
+export const OWN_CAPTION = "temporary, the crewmate never sees this page";
 /** The caption once he handed it back: what it holds of his, and for how long. */
-export const RETURNED_CAPTION = "temporary · keeps what you signed in to until it stops";
+export const RETURNED_CAPTION = "temporary, keeps what you signed in to until it stops";
 /** The caption while the captain holds it in the kept profile: what they sign in to stays. */
 export function keptCaptainCaption(place: FirstMatePlace = HERE): string {
   return `what you sign in to here stays on ${place.this}`;
@@ -959,7 +960,7 @@ export function keptReturnedCaption(place: FirstMatePlace = HERE): string {
 export function savedCaption(sites: readonly string[], place: FirstMatePlace = HERE): string {
   const named =
     sites.length > 1 ? `${sites.slice(0, -1).join(", ")} and ${sites.at(-1)}` : (sites[0] ?? "");
-  return `signed in on ${named} · kept on ${place.this}`;
+  return `signed in on ${named}, kept on ${place.this}`;
 }
 
 /**
@@ -1009,7 +1010,7 @@ export const ACTIVITY_TAB_LABEL = m.taskTabActivity();
  * page is a localhost port.
  */
 export function browserTabLabel(title: string | undefined): string {
-  return title ? `Browser · ${title}` : "Browser";
+  return title ? `Browser${FACT_GAP}${title}` : "Browser";
 }
 
 /**

@@ -6,6 +6,7 @@ import {
   diskReceiptSchema,
   diskResourcesSchema,
 } from "./diskResources";
+import { FACT_GAP } from "./factGap.ts";
 import * as m from "./i18n/messages.generated.ts";
 import { keptFilesOrders } from "./keptFiles";
 import { keptJobOrders } from "./keptJobs";
@@ -386,7 +387,7 @@ export function taskResourceWords(share: {
     share.residentBytes >= 1024 ** 3
       ? `${(share.residentBytes / 1024 ** 3).toFixed(2)} GB resident`
       : `${(share.residentBytes / 1024 ** 2).toFixed(1)} MB resident`;
-  return `${cpu} · ${memory} · ${share.processCount} ${share.processCount === 1 ? "process" : "processes"}`;
+  return `${cpu}${FACT_GAP}${memory}${FACT_GAP}${share.processCount} ${share.processCount === 1 ? "process" : "processes"}`;
 }
 
 export const TASK_USE_UNAVAILABLE = "Use unavailable";

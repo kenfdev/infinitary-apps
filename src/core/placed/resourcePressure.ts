@@ -1,3 +1,4 @@
+import { FACT_GAP } from "@shared/factGap";
 import { formatNumber } from "@shared/i18n/format";
 import * as m from "@shared/i18n/messages.generated";
 import type { LeftoversReport } from "@shared/leftoverPrograms";
@@ -200,7 +201,7 @@ export class ResourcePressure {
       computerId,
       label,
       pressure: "normal",
-      text: `${label} · Memory warning ended · Normal for ${MEMORY_WARNING_CLEAR_MS / 60_000} minutes`,
+      text: `${label}${FACT_GAP}Memory warning ended${FACT_GAP}Normal for ${MEMORY_WARNING_CLEAR_MS / 60_000} minutes`,
     });
   }
 
@@ -362,7 +363,7 @@ export function pressureLine(
   recordedLeftovers: PressureLeftover[] = [],
   daemon?: FseventsdReading,
 ): string {
-  const pressureHeading = `${label} · Memory pressure ${pressure}`;
+  const pressureHeading = `${label}${FACT_GAP}Memory pressure ${pressure}`;
   const runaway = daemon && daemon.footprintBytes > FSEVENTSD_NOTICE_BYTES;
   const heading = runaway
     ? m.fseventsdPressureLine({
@@ -382,18 +383,18 @@ export function pressureLine(
       ];
       return `${leftover.key}: ${names.join(", ")}`;
     });
-    return `${heading} · Leftovers recorded at close: ${names.join("; ")} · Current use unknown`;
+    return `${heading}${FACT_GAP}Leftovers recorded at close: ${names.join("; ")}${FACT_GAP}Current use unknown`;
   }
   const top = tasks.reduce<PressureTaskShare | undefined>(
     (most, task) => (most && most.residentBytes >= task.residentBytes ? most : task),
     undefined,
   );
-  if (!other) return `${heading} · Task use unavailable`;
+  if (!other) return `${heading}${FACT_GAP}Task use unavailable`;
   if (!runaway && other.residentBytes > (top?.residentBytes ?? 0))
-    return `${heading} · Programs not linked to open tasks use the most: ${taskResourceWords(other)}`;
+    return `${heading}${FACT_GAP}Programs not linked to open tasks use the most: ${taskResourceWords(other)}`;
   if (!top) return heading;
   const who = tasks.length === 1 ? top.key : `${top.key} uses the most of ${tasks.length} tasks`;
-  return `${heading} · ${who}: ${taskResourceWords(top)}`;
+  return `${heading}${FACT_GAP}${who}: ${taskResourceWords(top)}`;
 }
 
 type ProcessShare = Extract<ProcessResources, { status: "sampled" }>["other"];

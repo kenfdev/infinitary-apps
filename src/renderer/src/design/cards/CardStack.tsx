@@ -323,8 +323,8 @@ export function CardStack({
                   style={{
                     gridArea: "1 / 1",
                     visibility: listing ? "visible" : "hidden",
-                    fontFamily: "var(--font-mono)",
-                    fontSize: "var(--text-xs)",
+                    fontFamily: "var(--font-ui)",
+                    fontSize: "var(--text-sm)",
                     color: "var(--fg-3)",
                     lineHeight: "28px",
                     whiteSpace: "nowrap",
