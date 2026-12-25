@@ -158,6 +158,8 @@
   "uiTaskPriorityLow": "低",
   "uiTaskPriorityNormal": "普通",
   "uiTaskPriorityUrgent": "緊急",
+  "uiTaskResourceMemoryGb": "{size} GB 記憶體",
+  "uiTaskResourceMemoryMb": "{size} MB 記憶體",
   "uiTaskResourceRun": "執行",
   "uiTaskResourceRunDisk": "等待磁碟空間 · 閒置 {space} GB",
   "uiTaskResourceRunFree": {

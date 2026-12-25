@@ -9100,6 +9100,8 @@
 "uiTaskPriorityLow" = "Thấp";
 "uiTaskPriorityNormal" = "Bình thường";
 "uiTaskPriorityUrgent" = "Khẩn cấp";
+"uiTaskResourceMemoryGb" = "%1$@ GB bộ nhớ";
+"uiTaskResourceMemoryMb" = "%1$@ MB bộ nhớ";
 "uiTaskResourceRun" = "Lượt chạy";
 "uiTaskResourceRunDisk" = "đang chờ dung lượng đĩa · còn trống %1$@ GB";
 "uiTaskResourceRunHigh" = "ưu tiên cao";

@@ -9100,6 +9100,8 @@
 "uiTaskPriorityLow" = "低";
 "uiTaskPriorityNormal" = "通常";
 "uiTaskPriorityUrgent" = "緊急";
+"uiTaskResourceMemoryGb" = "メモリ %1$@ GB";
+"uiTaskResourceMemoryMb" = "メモリ %1$@ MB";
 "uiTaskResourceRun" = "実行";
 "uiTaskResourceRunDisk" = "ディスクの空き待ち · 空き %1$@ GB";
 "uiTaskResourceRunHigh" = "優先度高";

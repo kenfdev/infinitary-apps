@@ -6,6 +6,7 @@ import {
   diskReceiptSchema,
   diskResourcesSchema,
 } from "./diskResources";
+import { formatNumber } from "./i18n/format.ts";
 import * as m from "./i18n/messages.generated.ts";
 import { keptFilesOrders } from "./keptFiles";
 import { keptJobOrders } from "./keptJobs";
@@ -107,9 +108,17 @@ export const FSEVENTSD_AUTO_OFF_ORDER = "inf:computer:fseventsd-auto-off";
 export const fseventsdAutoOffResultSchema = z.enum(["off", "cancelled", "failed"]);
 export type FseventsdAutoOffResult = z.infer<typeof fseventsdAutoOffResultSchema>;
 
+/**
+ * What the programs hold by the kernel's own count, graphics and compressed
+ * memory included, which every reader takes over `residentBytes`
+ * (`memoryHeld`). Only a Mac reads it; absent elsewhere and from an older
+ * computer (`held-memory.md`).
+ */
+const heldBytesSchema = bytes.optional();
 const processShareSchema = z.object({
   processCount: z.number().int().nonnegative(),
   residentBytes: bytes,
+  heldBytes: heldBytesSchema,
   /** Processor equivalents from cumulative process-time deltas; omitted for new/unreadable processes. */
   cpuCores: z.number().nonnegative().optional(),
 });
@@ -127,6 +136,7 @@ const machineShareSchema = z.object({
   taskIds: z.array(z.string().min(1)).min(1).max(64),
   processCount: z.number().int().nonnegative(),
   residentBytes: bytes,
+  heldBytes: heldBytesSchema,
 });
 export type MachineShare = z.infer<typeof machineShareSchema>;
 export const processResourcesSchema = z.discriminatedUnion("status", [
@@ -371,10 +381,16 @@ function panelReading(reading: ComputerResourceReading): PanelComputerResourceRe
   };
 }
 
+/** The memory a share's programs hold: the kernel's count where the computer read one, else resident. */
+export function memoryHeld(share: { residentBytes: number; heldBytes?: number }): number {
+  return share.heldBytes ?? share.residentBytes;
+}
+
 /** The task record and pressure notice use the same literal, unit-labelled facts. */
 export function taskResourceWords(share: {
   cpuCores?: number;
   residentBytes: number;
+  heldBytes?: number;
   processCount: number;
 }): string {
   const used = share.cpuCores?.toFixed(2);
@@ -382,10 +398,20 @@ export function taskResourceWords(share: {
     used === undefined
       ? "Processor use unavailable"
       : `${used} ${used === "1.00" ? "processor" : "processors"}`;
+  const held = memoryHeld(share);
+  const large = held >= 1024 ** 3;
+  const digits = large ? 2 : 1;
+  const figure = held / 1024 ** (large ? 3 : 2);
+  const size = formatNumber(figure, {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+  });
   const memory =
-    share.residentBytes >= 1024 ** 3
-      ? `${(share.residentBytes / 1024 ** 3).toFixed(2)} GB resident`
-      : `${(share.residentBytes / 1024 ** 2).toFixed(1)} MB resident`;
+    share.heldBytes === undefined
+      ? `${figure.toFixed(digits)} ${large ? "GB" : "MB"} resident`
+      : large
+        ? m.uiTaskResourceMemoryGb({ size })
+        : m.uiTaskResourceMemoryMb({ size });
   return `${cpu} · ${memory} · ${share.processCount} ${share.processCount === 1 ? "process" : "processes"}`;
 }
 

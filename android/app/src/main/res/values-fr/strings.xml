@@ -10758,6 +10758,8 @@
     <string name="uiTaskPriorityLow">Basse</string>
     <string name="uiTaskPriorityNormal">Normale</string>
     <string name="uiTaskPriorityUrgent">Urgente</string>
+    <string name="uiTaskResourceMemoryGb">%1$s Go de mémoire</string>
+    <string name="uiTaskResourceMemoryMb">%1$s Mo de mémoire</string>
     <string name="uiTaskResourceRun">Exécution</string>
     <string name="uiTaskResourceRunDisk">en attente d’espace disque · %1$s Go libres</string>
     <plurals name="uiTaskResourceRunFree">

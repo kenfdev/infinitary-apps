@@ -20,6 +20,7 @@ import { type DiskComputerSample, DiskWarning } from "./diskWarning";
 import { finishedTask, LineBlocked, leftBehindReader } from "./leftBehindNotices";
 import { LineStoppedNotice } from "./lineStoppedNotice";
 import { LineWait } from "./lineWait";
+import { type OverAskFacts, OverAskNotice } from "./overAskNotice";
 import { recordedPressureLeftovers, resolveClearedLeftovers } from "./pressureLeftovers";
 import { QuietRun } from "./quietRun";
 import { ResourcePressure } from "./resourcePressure";
@@ -53,6 +54,8 @@ export function attachComputerNotices(
     notify: (wake: TypedWake) => unknown;
     /** Sends a task's crewmate a wake through the task's own lane. */
     steer: (taskId: string, wake: TypedWake) => unknown;
+    /** Tells a task's crewmate its run is past its ask, reaching one that waits on the run (`OverAskNotice`). */
+    steerOverAsk: (taskId: string, wake: TypedWake & { facts: OverAskFacts }) => unknown;
     /** Tells a task's crewmate the kernel held or stopped its programs (`CrewMemoryNotices`). */
     steerMemory?: (taskId: string, wake: TypedWake) => unknown;
     inbox: Pick<InboxStore, "wokenNames" | "recordOnce" | "woken">;
@@ -181,21 +184,17 @@ export function attachComputerNotices(
     notify: options.notify,
     heard,
   });
-  const quietRun = new QuietRun({
-    open: (id) => {
-      const status = tasks.get(id)?.status;
-      return status === "open" || status === "active";
-    },
-    woken: (taskId, once) => inbox.woken(taskId, once),
-    steer: options.steer,
-  });
+  const open = (id: string) => {
+    const status = tasks.get(id)?.status;
+    return status === "open" || status === "active";
+  };
+  const woken = (taskId: string, once: string) => inbox.woken(taskId, once);
+  const quietRun = new QuietRun({ open, woken, steer: options.steer });
+  const overAsk = new OverAskNotice({ open, woken, steer: options.steerOverAsk });
   const steerMemory = options.steerMemory;
   const crewMemory = steerMemory
     ? new CrewMemoryNotices({
-        open: (id) => {
-          const status = tasks.get(id)?.status;
-          return status === "open" || status === "active";
-        },
+        open,
         recordOnce: (taskId, once) => inbox.recordOnce(taskId, once),
         activity: (taskId, facts) => crewMemoryActivity(tasks, taskId, facts),
         steer: steerMemory,
@@ -238,6 +237,7 @@ export function attachComputerNotices(
     lineBlocked.observe(view);
     lineWait.observe(view);
     quietRun.observe(view);
+    overAsk.observe(view);
     crewMemory?.observe(view);
     diskWarning.observe(view);
     lineStopped.observe(view);

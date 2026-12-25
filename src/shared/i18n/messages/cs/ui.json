@@ -176,6 +176,8 @@
   "uiTaskPriorityLow": "Nízká",
   "uiTaskPriorityNormal": "Běžná",
   "uiTaskPriorityUrgent": "Naléhavá",
+  "uiTaskResourceMemoryGb": "{size} GB paměti",
+  "uiTaskResourceMemoryMb": "{size} MB paměti",
   "uiTaskResourceRun": "Běh",
   "uiTaskResourceRunDisk": "čeká na místo na disku · volno: {space} GB",
   "uiTaskResourceRunFree": {

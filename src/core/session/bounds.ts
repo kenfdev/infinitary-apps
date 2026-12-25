@@ -246,6 +246,10 @@ class WatchedSession implements ModelSession {
       : this.inner.steer(text, images);
   }
 
+  async backgroundCommands(): Promise<boolean> {
+    return (await this.inner.backgroundCommands?.()) ?? false;
+  }
+
   hasUnreadPrompt(): boolean {
     return this.inner.hasUnreadPrompt?.() ?? false;
   }

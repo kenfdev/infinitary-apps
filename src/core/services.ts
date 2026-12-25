@@ -1272,6 +1272,7 @@ export async function createServices(
     work: workDevices,
     notify: (wake) => notifyFirstmate(wake, "scheduled"),
     steer: (taskId, wake) => supervisor.steer.heavyRunQuiet(taskId, wake),
+    steerOverAsk: (taskId, wake) => supervisor.steer.heavyRunOverAsk(taskId, wake),
     steerMemory: (taskId, wake) => supervisor.steer.crewMemory(taskId, wake),
     inbox,
     observeDaemon: observeFseventsd,

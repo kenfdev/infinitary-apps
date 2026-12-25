@@ -9100,6 +9100,8 @@
 "uiTaskPriorityLow" = "Низкий";
 "uiTaskPriorityNormal" = "Обычный";
 "uiTaskPriorityUrgent" = "Срочно";
+"uiTaskResourceMemoryGb" = "%1$@ ГБ памяти";
+"uiTaskResourceMemoryMb" = "%1$@ МБ памяти";
 "uiTaskResourceRun" = "Запуск";
 "uiTaskResourceRunDisk" = "ждёт места на диске · свободно: %1$@ ГБ";
 "uiTaskResourceRunHigh" = "высокий приоритет";

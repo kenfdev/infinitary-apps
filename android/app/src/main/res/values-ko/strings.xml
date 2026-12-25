@@ -10096,6 +10096,8 @@
     <string name="uiTaskPriorityLow">낮음</string>
     <string name="uiTaskPriorityNormal">보통</string>
     <string name="uiTaskPriorityUrgent">긴급</string>
+    <string name="uiTaskResourceMemoryGb">메모리 %1$sGB</string>
+    <string name="uiTaskResourceMemoryMb">메모리 %1$sMB</string>
     <string name="uiTaskResourceRun">실행</string>
     <string name="uiTaskResourceRunDisk">디스크 공간 대기 중 · %1$sGB 여유</string>
     <plurals name="uiTaskResourceRunFree">

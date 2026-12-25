@@ -10096,6 +10096,8 @@
     <string name="uiTaskPriorityLow">低</string>
     <string name="uiTaskPriorityNormal">普通</string>
     <string name="uiTaskPriorityUrgent">紧急</string>
+    <string name="uiTaskResourceMemoryGb">%1$s GB 内存</string>
+    <string name="uiTaskResourceMemoryMb">%1$s MB 内存</string>
     <string name="uiTaskResourceRun">运行</string>
     <string name="uiTaskResourceRunDisk">等待磁盘空间 · 空闲 %1$s GB</string>
     <plurals name="uiTaskResourceRunFree">

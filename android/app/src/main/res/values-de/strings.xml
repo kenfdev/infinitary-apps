@@ -10427,6 +10427,8 @@
     <string name="uiTaskPriorityLow">Niedrig</string>
     <string name="uiTaskPriorityNormal">Normal</string>
     <string name="uiTaskPriorityUrgent">Dringend</string>
+    <string name="uiTaskResourceMemoryGb">%1$s GB Arbeitsspeicher</string>
+    <string name="uiTaskResourceMemoryMb">%1$s MB Arbeitsspeicher</string>
     <string name="uiTaskResourceRun">Lauf</string>
     <string name="uiTaskResourceRunDisk">wartet auf Speicherplatz · %1$s GB frei</string>
     <plurals name="uiTaskResourceRunFree">

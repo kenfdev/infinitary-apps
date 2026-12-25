@@ -113,6 +113,7 @@ export const OWN_WORK_ROWS: ReadonlySet<WakeFacts["kind"]> = new Set<WakeFacts["
   "job-exit",
   "job-bound",
   "heavy-run-quiet",
+  "heavy-run-over-ask",
   "crew-memory",
   "check-back-ask",
   "check-back-bound",
