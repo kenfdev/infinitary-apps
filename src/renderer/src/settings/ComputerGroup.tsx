@@ -1,3 +1,4 @@
+import { sentenceCase } from "@shared/sentenceCase";
 import type { ReactNode } from "react";
 
 /**
@@ -28,7 +29,7 @@ export function ComputerGroup({
     <section className="fm-forges-group" data-forge-group={id} aria-label={label}>
       <div className="fm-forges-group-head">
         <div className="fm-forges-group-label" data-forge-group-label="">
-          {label}
+          {sentenceCase(label)}
         </div>
         <p className="fm-forges-group-line">{line}</p>
       </div>
