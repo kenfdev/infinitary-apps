@@ -6302,6 +6302,7 @@ settingsDevicesAbilities
 settingsDevicesAbilityControl		
 settingsDevicesAbilityControlLine		
 settingsDevicesAbilityControlNamed	device	
+settingsDevicesAbilityControlNamedHere		
 settingsDevicesAbilityFixedAnotherUser	device	
 settingsDevicesAbilityFixedJoinedBefore		
 settingsDevicesAbilityFixedNoOtherComputer		
@@ -6319,16 +6320,19 @@ settingsDevicesAbilityRun
 settingsDevicesAbilityRunHereLine		
 settingsDevicesAbilityRunLine		
 settingsDevicesAbilityRunNamed	device	
+settingsDevicesAbilityRunNamedHere		
 settingsDevicesAbilityRuns		
 settingsDevicesAbilityRunsHereLine		
 settingsDevicesAbilityRunsLine		
 settingsDevicesAbilityRunsNamed	device	
+settingsDevicesAbilityRunsNamedHere		
 settingsDevicesAbilityRunsOn	device	
 settingsDevicesAbilityTurnOff		
 settingsDevicesAbilityUnreadable		
 settingsDevicesAbilityWork		
 settingsDevicesAbilityWorkLine		
 settingsDevicesAbilityWorkNamed	device	
+settingsDevicesAbilityWorkNamedHere		
 settingsDevicesAdd		
 settingsDevicesAddByAddress		
 settingsDevicesAddByAddressNamed	device	
@@ -6349,6 +6353,7 @@ settingsDevicesAddedLabel
 settingsDevicesAddedRemoveFailed		
 settingsDevicesAddedRemoveNamed	address	
 settingsDevicesAddedSay	home	
+settingsDevicesAddedSayHere		
 settingsDevicesAddingDetail	address	
 settingsDevicesAddressAddSay	sshOn	
 settingsDevicesAddressAddSayAs	sshOn,user	
@@ -6373,6 +6378,7 @@ settingsDevicesBringingWorkOf	projects
 settingsDevicesCancel		
 settingsDevicesCarryAsk	count,to	count
 settingsDevicesCarryAskNone		
+settingsDevicesCarryAskOnThis	count	count
 settingsDevicesCarryConfirm		
 settingsDevicesCarryEarlier	count	count
 settingsDevicesCarryEarlierProjects		
@@ -6382,9 +6388,11 @@ settingsDevicesCarryHereNamed	device
 settingsDevicesCarryLeft	from	
 settingsDevicesCarryPick	device	
 settingsDevicesCarryThen	from,to	
+settingsDevicesCarryThenOnThis	from	
 settingsDevicesCarryTo		
 settingsDevicesCarryToNamed	device	
 settingsDevicesCarrying	to	
+settingsDevicesCarryingToThis		
 settingsDevicesChangeAddress		
 settingsDevicesChangeAddressFailed		
 settingsDevicesChangeAddressNamed	device	
@@ -6557,6 +6565,7 @@ settingsDevicesRenameOwn	device
 settingsDevicesRenameSave		
 settingsDevicesRenameSay		
 settingsDevicesRowActions	device	
+settingsDevicesRowActionsHere		
 settingsDevicesRunOffAsk	device,home	
 settingsDevicesRunningAs	user	
 settingsDevicesRuns	projects	
