@@ -1,6 +1,5 @@
-import { createRequire } from "node:module";
 import { Worker } from "node:worker_threads";
-import { unpackedAsarPath } from "../plainFs";
+import { threadModulePath } from "../plainFs";
 import type { SessionFileLook, SessionFileRead } from "./sessionReader";
 
 /**
@@ -171,16 +170,6 @@ parentPort.on("message", ({ id, ask }) => {
 });
 `;
 
-/**
- * better-sqlite3's entry on disk. In a packaged app it resolves inside
- * app.asar, which a thread's `require` cannot load a native module from, so
- * the thread takes the unpacked copy the package ships beside it.
- */
-function sqliteEntry(): string {
-  const resolved = createRequire(import.meta.url).resolve("better-sqlite3");
-  return unpackedAsarPath(resolved) ?? resolved;
-}
-
 class SqliteWorker implements SqliteThread, LogFolding {
   private worker: Worker | undefined;
   private id = 0;
@@ -226,7 +215,10 @@ class SqliteWorker implements SqliteThread, LogFolding {
 
   private started(): Worker {
     if (this.worker) return this.worker;
-    const worker = new Worker(THREAD, { eval: true, workerData: { sqlite: sqliteEntry() } });
+    const worker = new Worker(THREAD, {
+      eval: true,
+      workerData: { sqlite: threadModulePath("better-sqlite3") },
+    });
     worker.on("message", (answer: Answer) => {
       const waiter = this.waiting.get(answer.id);
       if (!waiter) return;
