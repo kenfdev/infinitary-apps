@@ -11,8 +11,8 @@
  * `wakes.words.firstmate.test.ts` the rest of `FirstmateWakeKind`, and
  * `wakes.words.crewmate.test.ts` every other kind `WakeFacts` declares but
  * `SavedOnlyWakeKind` and the kinds below that have files of their own;
- * `wakes.words.crewmate.forge.test.ts` and `wakes.words.crewmate.checks.test.ts`
- * hold the crewmate kinds named below. Each
+ * `wakes.words.crewmate.forge.test.ts`, `wakes.words.crewmate.checks.test.ts` and
+ * `wakes.words.crewmate.runs.test.ts` hold the crewmate kinds named below. Each
  * file's table is keyed by its kinds, so a kind with no case does not compile.
  */
 import { describe, expect, it } from "vitest";
@@ -223,10 +223,16 @@ export type CrewmateChecksWakeKind = Extract<
   "repair-assessed" | "main-check-observed" | "checks-settled" | "run-watch" | "job-exit"
 >;
 
+/** The crewmate kinds about its heavy runs and its programs' memory: `wakes.words.crewmate.runs.test.ts`. */
+export type CrewmateRunsWakeKind = Extract<
+  CrewmateWakeKind,
+  "heavy-run-quiet" | "heavy-run-over-ask" | "crew-memory"
+>;
+
 /** The crewmate kinds `wakes.words.crewmate.test.ts` keeps. */
 export type CrewmateOtherWakeKind = Exclude<
   CrewmateWakeKind,
-  CrewmateForgeWakeKind | CrewmateChecksWakeKind
+  CrewmateForgeWakeKind | CrewmateChecksWakeKind | CrewmateRunsWakeKind
 >;
 
 /** One wake as a lane holds it, and the words it is served as. */

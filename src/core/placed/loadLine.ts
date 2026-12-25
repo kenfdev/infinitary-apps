@@ -24,7 +24,7 @@ import { z } from "zod";
 import { type StepRunner, unstepped } from "../freeze/passSteps";
 import type { JobStop } from "../jobs/jobManager";
 import { hostPlatform } from "../platform";
-import { addProgram, type MemorySize } from "./heldMemory";
+import { groupSize, type MemorySize } from "./heldMemory";
 import { DiskHold, type LineDisk } from "./lineDisk";
 import {
   CALLER_GONE,
@@ -62,18 +62,11 @@ import {
   type RunPeak,
 } from "./loadRunCalls";
 import { awaitsLinux, memoryUsedBytes } from "./memoryUsed";
-import {
-  type MemoryStretch,
-  nextMemoryStretch,
-  nextProcessorWindow,
-  overAsk,
-  type ProcessorWindow,
-} from "./overAsk";
 import { type ProcessReading, readProcesses } from "./processResources";
 import { processRoots } from "./processRoots";
-import { nextQuietStretch, type QuietStretch } from "./quietStretch";
 import { emptyCapacity, pressureBlocksAdmission, resourceCapacity } from "./resourceCapacity";
 import type { CpuWindow, ProcessWindow } from "./resourceSampler";
+import { heldGroups, RunStretches } from "./runStretches";
 import { windowsJobs } from "./windowsProcesses";
 
 export { JOURNAL_FILE, JOURNAL_MAX_BYTES } from "./loadJournal";
@@ -278,13 +271,7 @@ export class LoadLine {
    * Each running hold's peak and readings (`RunPeak`). In memory only: after a restart a run counts from its first reading.
    */
   private readonly peaks = new Map<string, RunPeak>();
-  /** Each running hold's quiet stretch; in memory only, so a restart starts each again. */
-  private readonly quiet = new Map<string, QuietStretch>();
-  /** How long each running hold has been over its ask (`overAsk`); in memory only, as `quiet` is. */
-  private readonly over = new Map<
-    string,
-    { memory?: MemoryStretch; processors?: ProcessorWindow }
-  >();
+  private readonly stretches = new RunStretches();
   /** Running holds that left the line, kept until `until` so their wrapper can read their peak. */
   private leftRuns: (LoadPeak & {
     taskId: string;
@@ -713,26 +700,10 @@ export class LoadLine {
       this.measuredMemory.clear();
       this.memoryMeasured = !!processes && observation.status === "sampled";
       if (processes && observation.status === "sampled") {
-        const owners = new Map(
-          processes.flatMap((row) => {
-            const held = this.held.find((held) => held.pid === row.group);
-            return held ? [[row.pid, held.id] as const] : [];
-          }),
-        );
         // Memory is a reading of this table alone; processor use needs a window.
-        const groups = new Map<string, ProcessReading[]>();
-        for (const row of processes) {
-          const id = owners.get(row.pid);
-          if (!id) continue;
-          const size = this.measuredMemory.get(id) ?? { residentBytes: 0 };
-          addProgram(size, row);
-          this.measuredMemory.set(id, size);
-          const rows = groups.get(id);
-          if (rows) rows.push(row);
-          else groups.set(id, [row]);
-        }
-        this.measureQuiet(groups, this.latest.at);
-        this.measureOver(groups, this.latest.at);
+        const groups = heldGroups(this.held, processes);
+        for (const [id, rows] of groups) this.measuredMemory.set(id, groupSize(rows));
+        this.measureStretches(groups, this.latest.at);
         for (const held of this.held) {
           const size = this.measuredMemory.get(held.id);
           if (held.state !== "running" || this.uncollected.has(held.id) || size === undefined)
@@ -745,7 +716,7 @@ export class LoadLine {
           addReading(peak.reads, bytes);
           this.peaks.set(held.id, peak);
         }
-      } else this.measureOver(undefined, this.latest.at);
+      } else this.measureStretches(undefined, this.latest.at);
       for (const held of this.held) {
         if (!this.exited.has(held.id) || this.journaledExits.has(held.id)) continue;
         this.journaledExits.add(held.id);
@@ -779,39 +750,20 @@ export class LoadLine {
     this.commit(this.held.map((held) => (over(held) ? { ...held, over: true as const } : held)));
   }
 
-  /** Moves each running hold's quiet stretch on by one process table (`nextQuietStretch`). */
-  private measureQuiet(groups: ReadonlyMap<string, ProcessReading[]>, at: number): void {
-    const live = new Set<string>();
-    for (const held of this.held) {
-      if (held.state !== "running" || this.exited.has(held.id)) continue;
-      const next = nextQuietStretch(this.quiet.get(held.id), groups.get(held.id) ?? [], at);
-      if (!next) continue;
-      live.add(held.id);
-      this.quiet.set(held.id, next);
+  /** Moves each running hold's stretches on by one reading, or, with no groups, by one that measured none. */
+  private measureStretches(groups: Map<string, ProcessReading[]> | undefined, at: number): void {
+    const running = this.held.filter((held) => held.state === "running");
+    if (groups) {
+      const working = running.filter((held) => !this.exited.has(held.id));
+      this.stretches.readQuiet(working, groups, at);
     }
-    for (const id of this.quiet.keys()) if (!live.has(id)) this.quiet.delete(id);
-  }
-
-  /**
-   * Moves each running hold's time over its ask on by one reading, or, with no
-   * groups, by a reading that measured none. A run that left what its program
-   * started still counts: those processes hold the memory, and its cancel stops them.
-   */
-  private measureOver(groups: ReadonlyMap<string, ProcessReading[]> | undefined, at: number): void {
-    const live = new Set<string>();
-    for (const held of this.held) {
-      if (held.state !== "running" || this.uncollected.has(held.id)) continue;
-      live.add(held.id);
-      const last = this.over.get(held.id);
-      const size = groups && this.measuredMemory.get(held.id);
-      const memory = nextMemoryStretch(last?.memory, held.demand, size, at);
-      const processors = nextProcessorWindow(last?.processors, groups?.get(held.id) ?? [], at);
-      this.over.set(held.id, {
-        ...(memory ? { memory } : {}),
-        ...(processors ? { processors } : {}),
-      });
-    }
-    for (const id of this.over.keys()) if (!live.has(id)) this.over.delete(id);
+    // A run that left what its program started still counts as over its ask: those
+    // processes hold the memory, and its cancel stops them.
+    this.stretches.readOver(
+      running.filter((held) => !this.uncollected.has(held.id)),
+      groups && { groups, memory: this.measuredMemory },
+      at,
+    );
   }
 
   /** The home may refresh recorded overrides without collecting another resource sample. */
@@ -872,11 +824,8 @@ export class LoadLine {
     };
     return {
       runs: this.held.map((held): LoadRun => {
-        const quiet = this.quiet.get(held.id);
         if (held.state === "running") {
           const left = this.exited.get(held.id);
-          const measured = this.over.get(held.id);
-          const over = overAsk(held.demand, measured?.memory, measured?.processors);
           return {
             id: held.id,
             taskId: held.taskId,
@@ -886,9 +835,8 @@ export class LoadLine {
             ...level(held),
             ...age(held),
             ...(held.admitted === undefined ? {} : { runningMs: elapsed(held.admitted) }),
-            ...(quiet?.worked ? { quietMs: Math.floor(quiet.at - quiet.since) } : {}),
+            ...this.stretches.of(held),
             ...(left ? { processesLeft: left } : {}),
-            ...(over ? { overAsk: over } : {}),
           };
         }
         // Not in line until its wrapper asks again, so no run behind it counts it.
