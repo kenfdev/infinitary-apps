@@ -23,12 +23,6 @@
   "nowPanelBoardDragStarted": "Arraste para uma coluna. Cada uma diz o que soltar ali faria.",
   "nowPanelBoardDropAsks": "Abandonar tarefa pergunta uma vez. Cancelar não grava nada.",
   "nowPanelBoardDropChanged": "{key} mudou. Olhe de novo antes de soltá-la.",
-  "nowPanelBoardDroppedToggle": {
-    "plural": "count",
-    "one": "Abandonadas · {count}",
-    "many": "Abandonadas · {count}",
-    "other": "Abandonadas · {count}"
-  },
   "nowPanelBoardEarlierCapped": "A busca para nos resultados mais recentes. Digite mais de uma chave ou de um título para refinar.",
   "nowPanelBoardEarlierReading": "Procurando tarefas anteriores…",
   "nowPanelBoardEarlierUnavailable": "Os resultados anteriores não estão disponíveis agora. Concluídas · 7 d ainda lista as desta semana.",
@@ -41,7 +35,6 @@
   "nowPanelBoardEmptyWorking": "Nada em andamento",
   "nowPanelBoardFindLabel": "Buscar no quadro de tarefas",
   "nowPanelBoardFindPlaceholder": "Buscar uma tarefa",
-  "nowPanelBoardHint": "Setas movem · {enter} abre · {space} menu",
   "nowPanelBoardKeyList": "{keys} e {last}",
   "nowPanelBoardLabel": "Quadro de tarefas",
   "nowPanelBoardLandedAsks": "O bloco foi solto e pergunta uma vez. Cancelar o devolve.",
@@ -135,7 +128,6 @@
   "nowPanelBoardViewLanded": "Concluídas · 7 d",
   "nowPanelBoardViews": "Visualizações do quadro de tarefas",
   "nowPanelBoardWaitRecorded": "Espera registrada {when}",
-  "nowPanelBoardWaitingNote": "Cartões aguardando você",
   "nowPanelCloseSearch": "Fechar busca",
   "nowPanelFilterLabel": "Filtrar tarefas",
   "nowPanelFilterPlaceholder": "chave ou título",

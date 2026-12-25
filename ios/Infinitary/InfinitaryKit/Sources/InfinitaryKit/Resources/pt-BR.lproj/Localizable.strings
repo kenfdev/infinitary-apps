@@ -2271,7 +2271,7 @@
 "feedPullOpened" = "Abriu uma solicitação de pull";
 "feedReleased" = "Publicada fora desta tarefa";
 "feedRemembered" = "Imediato · lembrou: %1$@";
-"feedReported" = "Relatou: %1$@";
+"feedReported" = "%1$@";
 "feedReportedBare" = "Relatou";
 "feedRepositoryMoved" = "Movida para o repositório %1$@";
 "feedRepositoryRestarted" = "Movida para o repositório %1$@ antes do primeiro commit; começa de novo lá";
@@ -3182,7 +3182,6 @@
 "nowPanelBoardEmptyWorking" = "Nada em andamento";
 "nowPanelBoardFindLabel" = "Buscar no quadro de tarefas";
 "nowPanelBoardFindPlaceholder" = "Buscar uma tarefa";
-"nowPanelBoardHint" = "Setas movem · %1$@ abre · %2$@ menu";
 "nowPanelBoardKeyList" = "%1$@ e %2$@";
 "nowPanelBoardLabel" = "Quadro de tarefas";
 "nowPanelBoardLandedAsks" = "O bloco foi solto e pergunta uma vez. Cancelar o devolve.";
@@ -3252,7 +3251,6 @@
 "nowPanelBoardViewLanded" = "Concluídas · 7 d";
 "nowPanelBoardViews" = "Visualizações do quadro de tarefas";
 "nowPanelBoardWaitRecorded" = "Espera registrada %1$@";
-"nowPanelBoardWaitingNote" = "Cartões aguardando você";
 "nowPanelCloseSearch" = "Fechar busca";
 "nowPanelFilterLabel" = "Filtrar tarefas";
 "nowPanelFilterPlaceholder" = "chave ou título";
@@ -8718,6 +8716,7 @@
 "taskQueueWaitPlanParts" = "Aguardando a criação das partes do plano";
 "taskQueueWaitSince" = "%2$@ · desde %1$@";
 "taskQueueWaitSinceUnrecorded" = "%1$@ · início da espera não registrado";
+"taskQueueWaitStarts" = "Começa em %1$@";
 "taskQueueWaitTag" = "Aguardando uma tag que contenha %1$@";
 "taskQueueWaitTagApart" = "Não pode iniciar sozinha: nenhuma tag contém sozinha trabalho mesclado em mais de um projeto (%1$@; o resto em %2$@)";
 "taskQueueWaitTagApartIn" = "%2$@ em %1$@";

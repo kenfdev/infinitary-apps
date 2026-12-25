@@ -2862,7 +2862,7 @@
         <item quantity="many">%1$s попыток исправления не помогли пройти проверки — ваш старпом спросит вас, что делать</item>
         <item quantity="other">%1$s попытки исправления не помогли пройти проверки — ваш старпом спросит вас, что делать</item>
     </plurals>
-    <string name="feedReported">Отчёт: %1$s</string>
+    <string name="feedReported">%1$s</string>
     <string name="feedReportedBare">Отчёт отправлен</string>
     <string name="feedRepositoryMoved">Перенесена в репозиторий %1$s</string>
     <string name="feedRepositoryRestarted">Перенесена в репозиторий %1$s до первого коммита; там она начнётся заново</string>
@@ -3917,12 +3917,6 @@
     <string name="nowPanelBoardDragStarted">Перетащите в столбец. Каждый подскажет, что произойдёт.</string>
     <string name="nowPanelBoardDropAsks">«Снять задачу» спросит один раз. «Отменить» ничего не записывает.</string>
     <string name="nowPanelBoardDropChanged">Задача %1$s изменилась. Посмотрите на неё ещё раз, прежде чем снимать.</string>
-    <plurals name="nowPanelBoardDroppedToggle">
-        <item quantity="one">Снято · %1$s</item>
-        <item quantity="few">Снято · %1$s</item>
-        <item quantity="many">Снято · %1$s</item>
-        <item quantity="other">Снято · %1$s</item>
-    </plurals>
     <string name="nowPanelBoardEarlierCapped">Поиск показывает только самые новые совпадения. Введите номер или название подробнее, чтобы сузить их.</string>
     <string name="nowPanelBoardEarlierReading">Поиск более ранних задач…</string>
     <string name="nowPanelBoardEarlierUnavailable">Более ранние результаты сейчас недоступны. В «Готово · 7 д» по-прежнему есть задачи этой недели.</string>
@@ -3935,7 +3929,6 @@
     <string name="nowPanelBoardEmptyWorking">В работе пусто</string>
     <string name="nowPanelBoardFindLabel">Поиск по доске задач</string>
     <string name="nowPanelBoardFindPlaceholder">Найти задачу</string>
-    <string name="nowPanelBoardHint">Стрелки — перемещение · %1$s — открыть · %2$s — меню</string>
     <string name="nowPanelBoardKeyList">%1$s и %2$s</string>
     <string name="nowPanelBoardLabel">Доска задач</string>
     <string name="nowPanelBoardLandedAsks">Плитка опущена и спросит один раз. «Отменить» вернёт её.</string>
@@ -4029,7 +4022,6 @@
     <string name="nowPanelBoardViewLanded">Готово · 7 д</string>
     <string name="nowPanelBoardViews">Виды доски задач</string>
     <string name="nowPanelBoardWaitRecorded">Ожидание записано %1$s</string>
-    <string name="nowPanelBoardWaitingNote">Карточки, которые ждут вас</string>
     <string name="nowPanelCloseSearch">Закрыть поиск</string>
     <string name="nowPanelFilterLabel">Фильтр задач</string>
     <string name="nowPanelFilterPlaceholder">номер или название</string>
@@ -10641,6 +10633,7 @@
     <string name="taskQueueWaitPlanParts">Ждёт, пока будут созданы части плана</string>
     <string name="taskQueueWaitSince">%2$s · с %1$s</string>
     <string name="taskQueueWaitSinceUnrecorded">%1$s · начало ожидания не записано</string>
+    <string name="taskQueueWaitStarts">Начнётся %1$s</string>
     <string name="taskQueueWaitTag">Ждёт тега, в который войдёт работа: %1$s</string>
     <string name="taskQueueWaitTagApart">Не запустится сама: ни один тег не содержит работу, слитую в нескольких проектах (%1$s; остальное в %2$s)</string>
     <string name="taskQueueWaitTagApartIn">%2$s в %1$s</string>

@@ -3299,7 +3299,6 @@ public enum PhoneMessages {
     public static func `nowPanelBoardDragStarted`() -> String { PhoneWords.format("nowPanelBoardDragStarted", []) }
     public static func `nowPanelBoardDropAsks`() -> String { PhoneWords.format("nowPanelBoardDropAsks", []) }
     public static func `nowPanelBoardDropChanged`(`key`: String) -> String { PhoneWords.format("nowPanelBoardDropChanged", [`key`]) }
-    public static func `nowPanelBoardDroppedToggle`(`count`: Int) -> String { PhoneWords.format("nowPanelBoardDroppedToggle", [`count`]) }
     public static func `nowPanelBoardEarlierCapped`() -> String { PhoneWords.format("nowPanelBoardEarlierCapped", []) }
     public static func `nowPanelBoardEarlierReading`() -> String { PhoneWords.format("nowPanelBoardEarlierReading", []) }
     public static func `nowPanelBoardEarlierUnavailable`() -> String { PhoneWords.format("nowPanelBoardEarlierUnavailable", []) }
@@ -3312,7 +3311,6 @@ public enum PhoneMessages {
     public static func `nowPanelBoardEmptyWorking`() -> String { PhoneWords.format("nowPanelBoardEmptyWorking", []) }
     public static func `nowPanelBoardFindLabel`() -> String { PhoneWords.format("nowPanelBoardFindLabel", []) }
     public static func `nowPanelBoardFindPlaceholder`() -> String { PhoneWords.format("nowPanelBoardFindPlaceholder", []) }
-    public static func `nowPanelBoardHint`(`enter`: String, `space`: String) -> String { PhoneWords.format("nowPanelBoardHint", [`enter`, `space`]) }
     public static func `nowPanelBoardKeyList`(`keys`: String, `last`: String) -> String { PhoneWords.format("nowPanelBoardKeyList", [`keys`, `last`]) }
     public static func `nowPanelBoardLabel`() -> String { PhoneWords.format("nowPanelBoardLabel", []) }
     public static func `nowPanelBoardLandedAsks`() -> String { PhoneWords.format("nowPanelBoardLandedAsks", []) }
@@ -3386,7 +3384,6 @@ public enum PhoneMessages {
     public static func `nowPanelBoardViewLanded`() -> String { PhoneWords.format("nowPanelBoardViewLanded", []) }
     public static func `nowPanelBoardViews`() -> String { PhoneWords.format("nowPanelBoardViews", []) }
     public static func `nowPanelBoardWaitRecorded`(`when`: String) -> String { PhoneWords.format("nowPanelBoardWaitRecorded", [`when`]) }
-    public static func `nowPanelBoardWaitingNote`() -> String { PhoneWords.format("nowPanelBoardWaitingNote", []) }
     public static func `nowPanelCloseSearch`() -> String { PhoneWords.format("nowPanelCloseSearch", []) }
     public static func `nowPanelFilterLabel`() -> String { PhoneWords.format("nowPanelFilterLabel", []) }
     public static func `nowPanelFilterPlaceholder`() -> String { PhoneWords.format("nowPanelFilterPlaceholder", []) }
@@ -9043,6 +9040,7 @@ public enum PhoneMessages {
     public static func `taskQueueWaitPlanParts`() -> String { PhoneWords.format("taskQueueWaitPlanParts", []) }
     public static func `taskQueueWaitSince`(`since`: String, `wait`: String) -> String { PhoneWords.format("taskQueueWaitSince", [`since`, `wait`]) }
     public static func `taskQueueWaitSinceUnrecorded`(`wait`: String) -> String { PhoneWords.format("taskQueueWaitSinceUnrecorded", [`wait`]) }
+    public static func `taskQueueWaitStarts`(`time`: String) -> String { PhoneWords.format("taskQueueWaitStarts", [`time`]) }
     public static func `taskQueueWaitTag`(`tasks`: String) -> String { PhoneWords.format("taskQueueWaitTag", [`tasks`]) }
     public static func `taskQueueWaitTagApart`(`apart`: String, `project`: String) -> String { PhoneWords.format("taskQueueWaitTagApart", [`apart`, `project`]) }
     public static func `taskQueueWaitTagApartIn`(`project`: String, `tasks`: String) -> String { PhoneWords.format("taskQueueWaitTagApartIn", [`project`, `tasks`]) }
@@ -12793,7 +12791,6 @@ extension PhoneWords {
         "nowPanelBoardDragStarted": [],
         "nowPanelBoardDropAsks": [],
         "nowPanelBoardDropChanged": ["key"],
-        "nowPanelBoardDroppedToggle": ["count"],
         "nowPanelBoardEarlierCapped": [],
         "nowPanelBoardEarlierReading": [],
         "nowPanelBoardEarlierUnavailable": [],
@@ -12806,7 +12803,6 @@ extension PhoneWords {
         "nowPanelBoardEmptyWorking": [],
         "nowPanelBoardFindLabel": [],
         "nowPanelBoardFindPlaceholder": [],
-        "nowPanelBoardHint": ["enter", "space"],
         "nowPanelBoardKeyList": ["keys", "last"],
         "nowPanelBoardLabel": [],
         "nowPanelBoardLandedAsks": [],
@@ -12880,7 +12876,6 @@ extension PhoneWords {
         "nowPanelBoardViewLanded": [],
         "nowPanelBoardViews": [],
         "nowPanelBoardWaitRecorded": ["when"],
-        "nowPanelBoardWaitingNote": [],
         "nowPanelCloseSearch": [],
         "nowPanelFilterLabel": [],
         "nowPanelFilterPlaceholder": [],
@@ -18537,6 +18532,7 @@ extension PhoneWords {
         "taskQueueWaitPlanParts": [],
         "taskQueueWaitSince": ["since", "wait"],
         "taskQueueWaitSinceUnrecorded": ["wait"],
+        "taskQueueWaitStarts": ["time"],
         "taskQueueWaitTag": ["tasks"],
         "taskQueueWaitTagApart": ["apart", "project"],
         "taskQueueWaitTagApartIn": ["project", "tasks"],
@@ -19115,7 +19111,6 @@ extension PhoneWords {
         "knowledgePanelSourceCount": "count",
         "localYesCliEnded": "count",
         "modelWhyUnplaced": "count",
-        "nowPanelBoardDroppedToggle": "count",
         "nowPanelBoardListLabel": "count",
         "nowPanelBoardNewCount": "count",
         "nowPanelBoardPartsFinished": "count",

@@ -2271,7 +2271,7 @@
 "feedPullOpened" = "Einen Pull Request erstellt";
 "feedReleased" = "Außerhalb dieser Aufgabe veröffentlicht";
 "feedRemembered" = "Erster Offizier · gemerkt: %1$@";
-"feedReported" = "Berichtet: %1$@";
+"feedReported" = "%1$@";
 "feedReportedBare" = "Berichtet";
 "feedRepositoryMoved" = "In das Repository %1$@ verschoben";
 "feedRepositoryRestarted" = "Vor dem ersten Commit in das Repository %1$@ verschoben; beginnt dort neu";
@@ -3182,7 +3182,6 @@
 "nowPanelBoardEmptyWorking" = "Nichts in Arbeit";
 "nowPanelBoardFindLabel" = "Auf dem Aufgabenboard suchen";
 "nowPanelBoardFindPlaceholder" = "Aufgabe suchen";
-"nowPanelBoardHint" = "Pfeile bewegen · %1$@ öffnet · %2$@ Menü";
 "nowPanelBoardKeyList" = "%1$@ und %2$@";
 "nowPanelBoardLabel" = "Aufgabenboard";
 "nowPanelBoardLandedAsks" = "Die Kachel wurde abgelegt und fragt einmal. Abbrechen bringt sie zurück.";
@@ -3252,7 +3251,6 @@
 "nowPanelBoardViewLanded" = "Fertig · 7 T.";
 "nowPanelBoardViews" = "Ansichten des Aufgabenboards";
 "nowPanelBoardWaitRecorded" = "Warten erfasst %1$@";
-"nowPanelBoardWaitingNote" = "Karten, die auf dich warten";
 "nowPanelCloseSearch" = "Suche schließen";
 "nowPanelFilterLabel" = "Aufgaben filtern";
 "nowPanelFilterPlaceholder" = "Schlüssel oder Titel";
@@ -8718,6 +8716,7 @@
 "taskQueueWaitPlanParts" = "Wartet, bis die Teile des Plans angelegt sind";
 "taskQueueWaitSince" = "%2$@ · seit %1$@";
 "taskQueueWaitSinceUnrecorded" = "%1$@ · Beginn der Wartezeit nicht erfasst";
+"taskQueueWaitStarts" = "Startet am %1$@";
 "taskQueueWaitTag" = "Wartet auf ein Tag, das %1$@ enthält";
 "taskQueueWaitTagApart" = "Kann nicht von selbst starten: Kein einzelnes Tag enthält Arbeit, die in mehr als einem Projekt zusammengeführt wurde (%1$@; der Rest in %2$@)";
 "taskQueueWaitTagApartIn" = "%2$@ in %1$@";
