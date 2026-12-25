@@ -106496,6 +106496,10 @@
                     "type": "boolean",
                     "const": true
                   },
+                  "canHide": {
+                    "type": "boolean",
+                    "const": true
+                  },
                   "saved": {
                     "minItems": 1,
                     "maxItems": 8,
@@ -113953,6 +113957,10 @@
               },
               "automatic": {
                 "type": "boolean"
+              },
+              "hidePage": {
+                "type": "boolean",
+                "const": true
               }
             }
           }
@@ -178230,6 +178238,10 @@
                             "type": "boolean",
                             "const": true
                           },
+                          "canHide": {
+                            "type": "boolean",
+                            "const": true
+                          },
                           "saved": {
                             "minItems": 1,
                             "maxItems": 8,
@@ -218565,6 +218577,10 @@
                             "type": "boolean",
                             "const": true
                           },
+                          "canHide": {
+                            "type": "boolean",
+                            "const": true
+                          },
                           "saved": {
                             "minItems": 1,
                             "maxItems": 8,
@@ -219607,6 +219623,10 @@
                     "site",
                     "automatic"
                   ]
+                },
+                "hidePage": {
+                  "type": "boolean",
+                  "const": true
                 },
                 "remember": {
                   "type": "object",
