@@ -1064,7 +1064,15 @@ test("the Windows installer installs for this person, offers Git, starts the com
 
       // The home removes it: the run forgets the grant and takes its task away.
       home.remove(device?.id ?? "");
-      await expect.poll(() => runTask(label), { timeout: 120_000 }).toBe(null);
+      await expect
+        .poll(
+          () => {
+            slow(4_000);
+            return runTask(label);
+          },
+          { timeout: 120_000 },
+        )
+        .toBe(null);
       await expect.poll(() => new JoinedHome(workDir).read(), { timeout: 60_000 }).toBeNull();
       await expect.poll(() => workRunProcesses().length, { timeout: 60_000 }).toBe(0);
     } finally {
@@ -1136,7 +1144,15 @@ test("the Windows installer installs for this person, offers Git, starts the com
         });
 
       home.remove(device?.id ?? "");
-      await expect.poll(() => runTask(label), { timeout: 120_000 }).toBe(null);
+      await expect
+        .poll(
+          () => {
+            slow(4_000);
+            return runTask(label);
+          },
+          { timeout: 120_000 },
+        )
+        .toBe(null);
       await expect.poll(() => new JoinedHome(workDir).read(), { timeout: 60_000 }).toBeNull();
       await expect.poll(() => workRunProcesses().length, { timeout: 60_000 }).toBe(0);
       // The window, a view of that home since the join, hears it was removed
@@ -1246,7 +1262,15 @@ test("the Windows installer installs for this person, offers Git, starts the com
       if (evidence) screenshot(join(evidence, "address-joined.png"));
 
       home.remove(device?.id ?? "");
-      await expect.poll(() => runTask(label), { timeout: 120_000 }).toBe(null);
+      await expect
+        .poll(
+          () => {
+            slow(4_000);
+            return runTask(label);
+          },
+          { timeout: 120_000 },
+        )
+        .toBe(null);
       await expect.poll(() => new JoinedHome(workDir).read(), { timeout: 60_000 }).toBeNull();
       await expect.poll(() => workRunProcesses().length, { timeout: 60_000 }).toBe(0);
       await expect
@@ -1465,7 +1489,9 @@ async function standInHome(
   });
   const reached: string[] = [];
   connection.onWorkDevice((contact) => {
-    if (contact.contact === "in-reach") reached.push(contact.deviceId);
+    if (contact.contact !== "in-reach") return;
+    reached.push(contact.deviceId);
+    slow(1_300);
   });
   await connection.settled();
   return {
@@ -1640,4 +1666,9 @@ async function suspendedRunForce(): Promise<void> {
   } finally {
     if (stillRunning([pid]).length > 0) run.kill();
   }
+}
+
+/** Diagnostic only: a slow machine, which holds this process and the home in it. */
+function slow(ms: number): void {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 }
