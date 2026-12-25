@@ -68,10 +68,6 @@ import { windowsJobs } from "./windowsProcesses";
 
 export { JOURNAL_FILE, JOURNAL_MAX_BYTES } from "./loadJournal";
 
-// i18n-exempt: a journal line for reading later, never shown in the window
-const MOVING_WHY = "its task is moving to another computer";
-// i18n-exempt: a journal line for reading later, never shown in the window
-const CLOSED_WHY = "its task closed or is closing";
 /**
  * How long a run that fits may start ahead of a bigger run first in line,
  * counted from when that run became first (INF-9271, the captain's 5 minutes).
@@ -493,7 +489,7 @@ export class LoadLine {
       now: () => this.now(),
       wallNow: () => this.wallNow(),
       held: () => this.held,
-      commit: (next, why) => this.commit(next, why),
+      commit: (next, why, keep, ending, moving) => this.commit(next, why, keep, ending, moving),
       journal: (entry) => this.journal(entry),
       admit: () => this.admit(),
       watch: () => this.watch(),
@@ -507,7 +503,6 @@ export class LoadLine {
       keptPlace: (taskId, demand) => this.keptPlace(taskId, demand),
       priorityOf: (taskId) => this.priorityOf(taskId),
       aheadOf: (run) => this.aheadOf(run),
-      leaveForStays: () => this.leaveForStays(),
       listeners: this.listeners,
       left: this.left,
       used: this.used,
@@ -948,35 +943,6 @@ export class LoadLine {
     return (this.options.processes ?? readProcesses)();
   }
 
-  /** Takes every moving or closing task's runs that no wrapper was told to start out of the line. */
-  private leaveForStays(): void {
-    const closing = this.options.closing?.();
-    const closed = closing
-      ? this.held.filter((held) => !this.granted.has(held.id) && closing.has(held.taskId))
-      : [];
-    if (closed.length)
-      this.commit(
-        this.held.filter((held) => !closed.includes(held)),
-        CLOSED_WHY,
-        false,
-      );
-    const moving = this.options.moving?.();
-    if (!moving?.size) return;
-    const leaving = this.held.filter(
-      (held) => !this.granted.has(held.id) && moving.has(held.taskId),
-    );
-    // Only a waiting run keeps its place: an admission no wrapper collected
-    // was never started, and leaves as any other uncollected admission does.
-    if (leaving.length)
-      this.commit(
-        this.held.filter((held) => !leaving.includes(held)),
-        MOVING_WHY,
-        false,
-        undefined,
-        new Set(leaving.filter((held) => held.state === "waiting").map((held) => held.id)),
-      );
-  }
-
   /**
    * Places the home gives back to this line after their task's move ended
    * with the task here (docs/heavy-runs.md, "A task that moves"): each waits
@@ -1201,7 +1167,7 @@ export class LoadLine {
           "refused",
         );
     }
-    this.leaveForStays();
+    this.claims.leaveForStays();
     // Read once for the whole pass: its commits only take runs out or start them.
     const priorities = this.priorities();
     this.markFront(priorities);
