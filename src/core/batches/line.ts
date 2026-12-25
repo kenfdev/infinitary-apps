@@ -1590,9 +1590,8 @@ export function rebuildVersions(record: BatchRecord, taskId: string): string[] {
  * a fix was built on. Only versions that carry other changes and none of
  * its own, whichever of these names one: a version carrying an earlier
  * version of the change would hide that change's own files when its
- * difference is read from it. A batch that closes unmerged takes its
- * versions with it (`reopened`), so from then on only a tell or the mark
- * itself says what a marked version carried.
+ * difference is read from it. Once a batch closes unmerged (`reopened`),
+ * only a tell or the mark itself says what a marked version carried.
  */
 export function builtOnVersions(record: BatchRecord, taskId: string): string[] {
   const told = record.rebuilds?.find((entry) => entry.taskId === taskId);
@@ -1669,14 +1668,11 @@ export function readingBatchBases(record: BatchRecord, taskId: string): string[]
 
 /**
  * The batch version a repair declared as its new base, as the line carries
- * it (`BatchChange.onBatch`): the version its crewmate was told to rebuild
- * on, or one the open batch's branch carried, with every change that version
- * carried when it was first saved, in commit order. The change's own earlier
- * version is among them where the version carried one: its files are under
- * the change there, so the combine puts them back into what the change
- * carries (`ownWork`, `./ownEarlier`). Undefined for a version that carried
- * no other change, and for any other version, such as a commit of the
- * default branch.
+ * it (`BatchChange.onBatch`): one its crewmate was told to rebuild on or the
+ * open batch's branch carried, with every change it carried, in commit order.
+ * The change's own earlier version stays among them, since the combine reads
+ * that version's files from there (`ownWork`, `./ownEarlier`). Undefined for
+ * any other version, and for one that carried no other change.
  */
 export function builtOnBatch(
   record: BatchRecord,
